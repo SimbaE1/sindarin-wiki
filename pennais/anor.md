@@ -31,6 +31,8 @@ words:
   - [perna-, to turn, N, ""]
   - [harna-, to wound, A, "→ charna (soft)"]
   - [hen, eye, A, "pl. hîn → i chîn"]
+  - [elchith, "star-cloud; galaxy", N, "Ellanto"]
+  - [firatha, "will fade", A, "future of fir-"]
 ---
 
 **Anor** gil. Amar renia os Anor, ah Anor anna galad a vôr na Amar. Pân i guia, cuia trî galad Anor.
@@ -46,6 +48,10 @@ Calad Anor dôl na Amar mi doloth luig.
 Ilaurui Anor eria mi amrûn a dhanna mi annûn. Amar perna; i bernad gâr aur a dhû.
 
 Amar renia os Anor mi în. Se i în.
+
+## Anor mi Ilu
+
+Anor gil erui mi elchith vín. Anor iaur: os 4 600 000 000 în. Ab laew meneg meneg meneg în, Anor firatha.
 
 ## Avo díro na Anor!
 
@@ -65,6 +71,9 @@ The light of the Sun comes to Earth in eight minutes.
 Every day the Sun rises in the east and sets in the west. Earth turns; the turning makes day and night.
 
 Earth wanders around the Sun in a year. That is the year.
+
+### The Sun in the universe
+The Sun is a single star in our galaxy. The Sun is old: about 4,600,000,000 years. After many thousand thousand thousand years, the Sun will fade.
 
 ### Don't look at the Sun!
 The light of the Sun wounds the eyes. Don't look at the Sun.

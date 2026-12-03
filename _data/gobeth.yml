@@ -11,6 +11,12 @@
   note: 'prefix: aderia ''rises again'''
   pages:
   - nen
+- sindarin: adar
+  english: father
+  tag: A
+  note: ''
+  pages:
+  - lam
 - sindarin: aedh
   english: nest
   tag: E
@@ -28,6 +34,7 @@
   tag: A
   note: ''
   pages:
+  - hal
   - sir
 - sindarin: aes
   english: cooked food
@@ -47,6 +54,7 @@
   note: Elaran
   pages:
   - agladvalt
+  - gwae
 - sindarin: agladvalt
   english: electricity (lit. 'lightning-force')
   tag: C
@@ -55,6 +63,12 @@
   - agladvalt
   - cair
   - gonodaud
+- sindarin: alagos
+  english: storm (of wind)
+  tag: A
+  note: ''
+  pages:
+  - gwae
 - sindarin: Amar
   english: Earth, the world
   tag: A
@@ -100,6 +114,7 @@
   note: ''
   pages:
   - amar
+  - ang
 - sindarin: aníra-
   english: to desire, need
   tag: A
@@ -160,10 +175,11 @@
   - agladvalt
   - lungthaes
 - sindarin: bâr
-  english: house
+  english: house, home
   tag: A
-  note: '[mb-] pl. bair; mi + soft → mi mair'
+  note: '[mb-] pl. bair; mi mâr, object mair'
   pages:
+  - bar
   - draug
   - sir
 - sindarin: baran
@@ -230,6 +246,12 @@
   note: → vrassen (after noun)
   pages:
   - anor
+- sindarin: brôg
+  english: bear
+  tag: A
+  note: pl. bruig
+  pages:
+  - taur
 - sindarin: caeth
   english: cause, reason
   tag: E
@@ -275,12 +297,14 @@
   tag: A
   note: pl. cerain
   pages:
+  - ang
   - loth
 - sindarin: caras
   english: city
   tag: A
   note: → i 'aras
   pages:
+  - bar
   - naurorod
   - sir
 - sindarin: cared
@@ -302,6 +326,12 @@
   pages:
   - amar
   - galadh
+- sindarin: celeb
+  english: silver
+  tag: A
+  note: ''
+  pages:
+  - malt
 - sindarin: celeth
   english: stream
   tag: A
@@ -321,6 +351,12 @@
   pages:
   - gonodaud
   - teithad
+- sindarin: cerf
+  english: knife
+  tag: N
+  note: Vyacheslav Stepanov
+  pages:
+  - ang
 - sindarin: cevembast
   english: earthquake
   tag: N
@@ -435,6 +471,12 @@
   note: ''
   pages:
   - sir
+- sindarin: echad-
+  english: to shape, make
+  tag: A
+  note: ''
+  pages:
+  - ang
 - sindarin: echuia-
   english: to wake
   tag: N
@@ -464,9 +506,16 @@
 - sindarin: elchith
   english: nebula, star-cloud; galaxy
   tag: N
-  note: Ellanto; 'galaxy' sense used here
+  note: Ellanto
   pages:
+  - anor
   - ilu
+- sindarin: emel
+  english: mother
+  tag: A
+  note: ''
+  pages:
+  - lam
 - sindarin: enedh
   english: middle, centre
   tag: A
@@ -530,9 +579,16 @@
 - sindarin: fara-
   english: to hunt
   tag: A
-  note: ''
+  note: pl. farar
   pages:
   - draug
+  - hal
+- sindarin: fend
+  english: door
+  tag: A
+  note: ''
+  pages:
+  - bar
 - sindarin: fir-
   english: to fade, die
   tag: A
@@ -542,6 +598,12 @@
   - lui-in
   - naur
   - ross
+- sindarin: firatha
+  english: will fade
+  tag: A
+  note: future of fir-
+  pages:
+  - anor
 - sindarin: firith
   english: late autumn, 'fading'
   tag: A
@@ -568,6 +630,18 @@
   note: → i 'aearon
   pages:
   - gaearon
+- sindarin: gaes
+  english: steel
+  tag: E
+  note: Gnomish
+  pages:
+  - ang
+- sindarin: gail
+  english: bright
+  tag: A
+  note: → 'ail (soft)
+  pages:
+  - malt
 - sindarin: gala-
   english: to grow
   tag: A
@@ -595,6 +669,18 @@
   - gonodaud
   - linnas
   - teithad
+- sindarin: gelia-
+  english: to learn
+  tag: N
+  note: pl. geliar → 'eliar
+  pages:
+  - lam
+- sindarin: ger
+  english: ore, unrefined metal
+  tag: E
+  note: Gnomish; → 'er (object)
+  pages:
+  - ang
 - sindarin: gil
   english: star
   tag: A
@@ -686,9 +772,10 @@
 - sindarin: gwae
   english: wind
   tag: A
-  note: ''
+  note: → i 'wae
   pages:
   - gaearon
+  - gwae
   - orod
 - sindarin: gwaith
   english: people, group
@@ -730,6 +817,7 @@
   note: pl. hail
   pages:
   - gaearon
+  - hal
   - sir
 - sindarin: hallas
   english: height
@@ -773,6 +861,12 @@
   note: from hesta- 'command' (N); pl. hist
   pages:
   - gonodaud
+- sindarin: hir-
+  english: to find
+  tag: A
+  note: pl. hirir → chirir
+  pages:
+  - ang
 - sindarin: hortha-
   english: to drive, urge on
   tag: A
@@ -881,6 +975,12 @@
   note: ''
   pages:
   - lui-in
+- sindarin: lam
+  english: tongue; language
+  tag: A
+  note: pl. lem
+  pages:
+  - lam
 - sindarin: langan
   english: lute, guitar
   tag: N
@@ -930,6 +1030,7 @@
   tag: A
   note: pl. lhuin
   pages:
+  - gwae
   - linnas
 - sindarin: lim
   english: quick, quickly
@@ -968,6 +1069,12 @@
   pages:
   - naur
   - naurorod
+- sindarin: lor-
+  english: to sleep
+  tag: E
+  note: pl. lerir
+  pages:
+  - bar
 - sindarin: loss
   english: snow
   tag: A
@@ -1059,6 +1166,19 @@
   note: pl. melin
   pages:
   - loth
+  - malt
+- sindarin: malt
+  english: gold
+  tag: A
+  note: ''
+  pages:
+  - malt
+- sindarin: malthen
+  english: golden, of gold
+  tag: A
+  note: ''
+  pages:
+  - malt
 - sindarin: math
   english: food
   tag: E
@@ -1108,6 +1228,13 @@
   pages:
   - bas
   - ithil
+  - lam
+- sindarin: mîr
+  english: jewel
+  tag: A
+  note: → vîr (object)
+  pages:
+  - malt
 - sindarin: mith
   english: grey
   tag: A
@@ -1115,6 +1242,12 @@
   pages:
   - draug
   - roch
+- sindarin: moe
+  english: soft
+  tag: A
+  note: ''
+  pages:
+  - ang
 - sindarin: morn
   english: black
   tag: A
@@ -1227,8 +1360,9 @@
 - sindarin: nor-
   english: to run
   tag: A
-  note: pl. nerir
+  note: 3sg nôr
   pages:
+  - gwae
   - roch
 - sindarin: norad
   english: running
@@ -1311,6 +1445,12 @@
   note: gerund of padra-
   pages:
   - hun
+- sindarin: paethas
+  english: grammar
+  tag: N
+  note: Ellanto
+  pages:
+  - lam
 - sindarin: pân
   english: all
   tag: A
@@ -1318,12 +1458,19 @@
   pages:
   - ilu
   - lungthaes
+- sindarin: panas
+  english: floor
+  tag: A
+  note: a + soft → a banas
+  pages:
+  - bar
 - sindarin: pant
-  english: full
+  english: money
   tag: A
   note: Ithil Bant 'full moon' (soft after noun)
   pages:
   - ithil
+  - malt
 - sindarin: parch
   english: dry
   tag: A
@@ -1361,6 +1508,7 @@
   note: 3sg pêd → bêd
   pages:
   - gonodaud
+  - lam
 - sindarin: pen
   english: without
   tag: A
@@ -1377,9 +1525,10 @@
 - sindarin: perna-
   english: to turn
   tag: N
-  note: ''
+  note: → berna (after subject)
   pages:
   - anor
+  - lam
 - sindarin: pess
   english: feather
   tag: N
@@ -1393,12 +1542,24 @@
   pages:
   - linnas
   - teithad
+- sindarin: pruin
+  english: charcoal
+  tag: E
+  note: Gnomish
+  pages:
+  - ang
 - sindarin: râd
   english: path, road
   tag: A
   note: ''
   pages:
   - sir
+- sindarin: ram
+  english: wall
+  tag: A
+  note: pl. rem
+  pages:
+  - bar
 - sindarin: randir
   english: planet (lit. 'wanderer')
   tag: C
@@ -1418,11 +1579,12 @@
   pages:
   - gonodaud
 - sindarin: renia-
-  english: to wander
+  english: to wander, travel
   tag: E
   note: Amar renia 'Earth wanders'
   pages:
   - anor
+  - hal
 - sindarin: reniar
   english: (they) wander, travel
   tag: E
@@ -1479,6 +1641,12 @@
   - nen
   - orod
   - ross
+- sindarin: rostaur
+  english: rainforest
+  tag: N
+  note: Elaran
+  pages:
+  - taur
 - sindarin: roval
   english: winged
   tag: A
@@ -1507,8 +1675,9 @@
 - sindarin: sereg
   english: blood
   tag: A
-  note: → hereg (object), i hereg
+  note: mi + soft → mi hereg
   pages:
+  - ang
   - hun
 - sindarin: sing
   english: salt
@@ -1539,6 +1708,18 @@
   note: + soft
   pages:
   - hun
+- sindarin: sûl
+  english: (strong) wind, gust
+  tag: A
+  note: ''
+  pages:
+  - gwae
+- sindarin: tân
+  english: smith
+  tag: A
+  note: → i dân
+  pages:
+  - ang
 - sindarin: taphaen
   english: twenty
   tag: N
@@ -1549,16 +1730,18 @@
 - sindarin: taur
   english: forest
   tag: A
-  note: ''
+  note: pl. toer; mi + soft → mi daur
   pages:
   - draug
   - galadh
+  - taur
 - sindarin: tawar
   english: wood (material)
   tag: A
-  note: ''
+  note: a + soft → a dawar
   pages:
   - naur
+  - taur
 - sindarin: teitha-
   english: to write
   tag: A
@@ -1576,6 +1759,7 @@
   tag: A
   note: pl. tîw
   pages:
+  - lam
   - teithad
 - sindarin: thaes
   english: attraction, pull
@@ -1604,6 +1788,13 @@
   note: ''
   pages:
   - amar
+  - ang
+- sindarin: theinas
+  english: law, rule
+  tag: N
+  note: ''
+  pages:
+  - lam
 - sindarin: thent
   english: short
   tag: A
@@ -1631,6 +1822,7 @@
   pages:
   - anorgared
   - galadh
+  - hal
 - sindarin: thuiol
   english: lungs (lit. 'breathing [thing]')
   tag: C
@@ -1649,6 +1841,12 @@
   note: ''
   pages:
   - agladvalt
+- sindarin: tinc
+  english: metal
+  tag: E
+  note: ''
+  pages:
+  - malt
 - sindarin: tiniath
   english: constellation, star cluster
   tag: N
@@ -1668,6 +1866,12 @@
   pages:
   - gaearon
   - naurorod
+- sindarin: tobas
+  english: roof
+  tag: A
+  note: a + soft → a dobas
+  pages:
+  - bar
 - sindarin: tofn
   english: low, deep
   tag: A
