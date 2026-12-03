@@ -115,6 +115,7 @@
   pages:
   - amar
   - ang
+  - sereg
 - sindarin: aníra-
   english: to desire, need
   tag: A
@@ -393,6 +394,7 @@
   pages:
   - hun
   - roch
+  - sereg
 - sindarin: cor
   english: ring, circle
   tag: A
@@ -841,6 +843,12 @@
   note: Fiona Jallings; pl. gwilir → 'wilir
   pages:
   - aew
+- sindarin: gwilwen
+  english: wild
+  tag: '?'
+  note: after noun → 'wilwen; tentative
+  pages:
+  - roch
 - sindarin: hae
   english: far
   tag: A
@@ -920,6 +928,7 @@
   pages:
   - agladvalt
   - hun
+  - sereg
 - sindarin: host
   english: gross (144)
   tag: A
@@ -932,12 +941,14 @@
   note: pl. hui
   pages:
   - draug
+  - hu
 - sindarin: hûn
   english: heart (the organ)
   tag: A
   note: → i chûn
   pages:
   - hun
+  - sereg
 - sindarin: iâf
   english: fruit
   tag: N
@@ -1052,6 +1063,7 @@
   tag: A
   note: ''
   pages:
+  - hu
   - hun
   - nestad
 - sindarin: laud
@@ -1102,9 +1114,10 @@
 - sindarin: linna-
   english: to sing
   tag: A
-  note: ''
+  note: pl. linnar
   pages:
   - aew
+  - linnas
 - sindarin: linnas
   english: music
   tag: N
@@ -1211,6 +1224,12 @@
   - anorgared
   - orod
   - roch
+- sindarin: mae
+  english: well
+  tag: A
+  note: dae + soft → dae vae
+  pages:
+  - hu
 - sindarin: maenas
   english: craft, art
   tag: A
@@ -1257,8 +1276,9 @@
 - sindarin: mellon
   english: friend
   tag: A
-  note: pl. mellyn → na vellyn
+  note: pl. mellyn
   pages:
+  - hu
   - loth
 - sindarin: meneg
   english: thousand
@@ -1363,6 +1383,7 @@
   note: naur + orod; pl. naureryd
   pages:
   - naurorod
+  - tol
 - sindarin: nedia-
   english: to count
   tag: A
@@ -1532,11 +1553,12 @@
   pages:
   - orod
 - sindarin: os
-  english: around
+  english: about, around
   tag: A
   note: no mutation
   pages:
   - anor
+  - tol
 - sindarin: osp
   english: smoke
   tag: A
@@ -1712,9 +1734,10 @@
 - sindarin: rhond
   english: body
   tag: A
-  note: ''
+  note: rhond bân 'the whole body'
   pages:
   - hun
+  - sereg
 - sindarin: rîn
   english: (crowned) queen
   tag: A
@@ -1791,6 +1814,7 @@
   pages:
   - ang
   - hun
+  - sereg
 - sindarin: sing
   english: salt
   tag: E
@@ -1943,6 +1967,7 @@
   note: thuia- + -ol
   pages:
   - hun
+  - sereg
 - sindarin: thûl
   english: breath
   tag: A
@@ -1970,8 +1995,9 @@
 - sindarin: tir-
   english: to watch, look at
   tag: A
-  note: 3sg tîr → dîr
+  note: pl. tirir → dirir
   pages:
+  - hu
   - nestad
 - sindarin: toba-
   english: to cover, roof over
@@ -2006,6 +2032,7 @@
   note: → tol garnen
   pages:
   - naurorod
+  - tol
 - sindarin: toloth
   english: eight
   tag: A

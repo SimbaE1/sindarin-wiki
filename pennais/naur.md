@@ -36,7 +36,7 @@ Naur aníra neledh: tawar, gwelu a vôr. Pen 'welu, naur fîr. O naur, osp eria,
 
 ## Naur ah Edain
 
-O lû anann, Edain istar naur. Naur anna bôr a galad an Edain. Mi naur, Edain gerir aes.
+O lû anann, Edain istar naur. Naur anna vôr a galad an Edain. Mi naur, Edain gerir aes.
 
 ## Erynor
 

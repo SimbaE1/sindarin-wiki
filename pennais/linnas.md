@@ -29,6 +29,7 @@ words:
   - [semp, "flute, pipe", N, "Fiona Jallings"]
   - [glass, joy, A, "→ 'lass (object)"]
   - [nîr, tears, A, ""]
+  - [linna-, to sing, A, "pl. linnar"]
 ---
 
 **Linnas** maenas lhôn. Linnas dôl o glim, egor o goed linnas. Gwaith bân mi Amar gâr linnas.
@@ -44,6 +45,10 @@ Lind: linnas a bith.
 ## Goed Linnas
 
 Laew goed linnas: cungan, langan, semp, a laew goed egil.
+
+## Linnas Iaur
+
+O lû anann, Edain linnar. Semp vinui dae iaur: os 40 000 în.
 
 ## Linnas ah Edain
 
@@ -62,6 +67,9 @@ A song: music and words.
 
 ### Musical instruments
 There are many musical instruments: the harp, the lute, the flute, and many other instruments.
+
+### Old music
+For a long time, people have sung. The first flute is very old: about 40,000 years.
 
 ### Music and people
 Music gives joy and tears.
