@@ -1,0 +1,37 @@
+---
+layout: article
+title: Toss
+english: Bush
+permalink: /pennais/toss/
+icon: "🌳"
+category: Galas
+level: tithen
+order: 97
+facts:
+  - [Mi Ingles, Bush, shrub]
+words:
+  - [toss, "bush, low tree", A, "mi + soft → mi doss"]
+  - [aedh, nest, N, ""]
+---
+
+**Toss** galadh mîw.
+
+## Toss a Lyth
+
+Laew toss gerir lyth ah iâf.
+
+## Toss a Levain
+
+Aewin gerir aedh mi doss.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**A bush** is a small tree.
+
+### Bushes and flowers
+Many bushes make flowers and fruit.
+
+### Bushes and animals
+Birds make nests in a bush.
+</details>

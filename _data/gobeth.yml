@@ -39,6 +39,7 @@
   - aew
   - ethuil
   - thoron
+  - toss
 - sindarin: aegas
   english: mountain peak
   tag: E
@@ -155,6 +156,12 @@
   pages:
   - anorgared
   - nen
+- sindarin: annon
+  english: great door, gate
+  tag: A
+  note: ''
+  pages:
+  - fend
 - sindarin: annûn
   english: sunset, west
   tag: A
@@ -368,8 +375,9 @@
 - sindarin: car-
   english: to make
   tag: A
-  note: past pl. agorer
+  note: a + soft → a gerir
   pages:
+  - cuil
   - norn
   - teithad
 - sindarin: caran
@@ -493,8 +501,9 @@
 - sindarin: cor
   english: ring, circle
   tag: A
-  note: ''
+  note: cor bân 'every ring'
   pages:
+  - gelaidh-iaur
   - norn
 - sindarin: corn
   english: round
@@ -524,6 +533,7 @@
   note: → guil (object)
   pages:
   - amar
+  - cuil
 - sindarin: cungan
   english: harp, bowed instrument
   tag: N
@@ -565,6 +575,7 @@
   - aglad
   - hith
   - hun
+  - lond
   - orod
 - sindarin: doll
   english: head
@@ -768,6 +779,7 @@
   note: ''
   pages:
   - bar
+  - fend
 - sindarin: fir-
   english: to fade, die
   tag: A
@@ -837,8 +849,9 @@
 - sindarin: gala-
   english: to grow
   tag: A
-  note: Ithil 'ala
+  note: relative → i 'alar
   pages:
+  - cuil
   - ithil
 - sindarin: galadh
   english: tree
@@ -846,6 +859,7 @@
   note: pl. gelaidh; i 'aladh
   pages:
   - galadh
+  - gelaidh-iaur
 - sindarin: galas
   english: plant, growth
   tag: A
@@ -1059,6 +1073,7 @@
   tag: N
   note: Fiona Jallings
   pages:
+  - gelaidh-iaur
   - orod
 - sindarin: harad
   english: south
@@ -1264,6 +1279,8 @@
   note: past istant
   pages:
   - agladvalt
+  - cuil
+  - gelaidh-iaur
   - naur
 - sindarin: Ithil
   english: the Moon
@@ -1423,6 +1440,12 @@
   pages:
   - naur
   - naurorod
+- sindarin: lond
+  english: harbour, haven
+  tag: A
+  note: ''
+  pages:
+  - lond
 - sindarin: lor-
   english: to sleep
   tag: E
@@ -2460,6 +2483,7 @@
   note: pl. tolir → dolir
   pages:
   - ethuil
+  - fend
   - lhyg-iaur
 - sindarin: toloth
   english: eight
@@ -2474,6 +2498,12 @@
   note: ''
   pages:
   - noss
+- sindarin: toss
+  english: bush, low tree
+  tag: A
+  note: mi + soft → mi doss
+  pages:
+  - toss
 - sindarin: uil-
   english: to rain
   tag: E
