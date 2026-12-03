@@ -23,6 +23,7 @@
   note: ''
   pages:
   - lam
+  - noss
 - sindarin: aedh
   english: nest
   tag: E
@@ -49,6 +50,7 @@
   tag: A
   note: ''
   pages:
+  - math
   - naur
 - sindarin: aew
   english: (small) bird
@@ -229,6 +231,7 @@
   pages:
   - amar
   - nestad
+  - noss
 - sindarin: beriad
   english: vaccine (lit. 'protecting')
   tag: C
@@ -366,6 +369,7 @@
   - amar
   - galadh
   - lhug
+  - math
 - sindarin: celeb
   english: silver
   tag: A
@@ -593,6 +597,7 @@
   note: ''
   pages:
   - lam
+  - noss
 - sindarin: enedh
   english: middle, centre
   tag: A
@@ -669,6 +674,7 @@
   pages:
   - draug
   - hal
+  - math
   - muig
 - sindarin: fend
   english: door
@@ -975,6 +981,12 @@
   pages:
   - anor
   - hen
+- sindarin: hên
+  english: child
+  tag: A
+  note: pl. hîn
+  pages:
+  - noss
 - sindarin: hest
   english: command, instruction
   tag: C
@@ -987,6 +999,7 @@
   note: pl. hirir → chirir
   pages:
   - ang
+  - math
   - rem-amar
 - sindarin: hortha-
   english: to drive, urge on
@@ -1050,6 +1063,12 @@
   note: ''
   pages:
   - lur
+- sindarin: iell
+  english: daughter
+  tag: A
+  note: ''
+  pages:
+  - noss
 - sindarin: ilaurui
   english: daily
   tag: A
@@ -1083,6 +1102,12 @@
   pages:
   - lui-in
   - nen
+- sindarin: ion
+  english: son
+  tag: A
+  note: ''
+  pages:
+  - noss
 - sindarin: ist
   english: knowledge
   tag: A
@@ -1166,6 +1191,7 @@
   note: ''
   pages:
   - lur
+  - math
   - nestad
 - sindarin: lhôn
   english: sound
@@ -1354,6 +1380,7 @@
   note: ''
   pages:
   - bas
+  - math
 - sindarin: maul
   english: flour
   tag: N
@@ -1366,6 +1393,7 @@
   note: pl. melir → velir
   pages:
   - muig
+  - noss
 - sindarin: mellon
   english: friend
   tag: A
@@ -1579,6 +1607,12 @@
   note: pl. nyrn
   pages:
   - norn
+- sindarin: noss
+  english: family, house, clan
+  tag: A
+  note: ''
+  pages:
+  - noss
 - sindarin: nui
   english: before
   tag: '?'
@@ -2061,6 +2095,12 @@
   note: ''
   pages:
   - lam
+- sindarin: thêl
+  english: sister
+  tag: A
+  note: ''
+  pages:
+  - noss
 - sindarin: thent
   english: short
   tag: A
@@ -2179,6 +2219,12 @@
   pages:
   - amar
   - rendir
+- sindarin: tôr
+  english: brother
+  tag: A
+  note: ''
+  pages:
+  - noss
 - sindarin: uil-
   english: to rain
   tag: E

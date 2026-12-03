@@ -1,0 +1,39 @@
+---
+layout: article
+title: Noss
+english: Family
+permalink: /pennais/noss/
+icon: "👪"
+category: Rhond
+level: tithen
+order: 63
+facts:
+  - [Mi Ingles, Family]
+  - [Mi noss, "adar, emel, hîn"]
+words:
+  - [noss, "family, house, clan", A, ""]
+  - [adar, father, A, ""]
+  - [emel, mother, A, ""]
+  - [hên, child, A, "pl. hîn"]
+  - [ion, son, A, ""]
+  - [iell, daughter, A, ""]
+  - [tôr, brother, A, ""]
+  - [thêl, sister, A, ""]
+  - [mel-, to love, A, "pl. melir → velir"]
+  - [beria-, to protect, A, "a + soft → a veriar"]
+---
+
+**Noss**: adar, emel a hîn. Ion ah iell: hîn. Tôr a thêl: hîn o adar ah emel.
+
+## Noss ah Edain
+
+Mi noss, Edain velir hîn a veriar hîn.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**A family**: father, mother and children. Son and daughter: children. Brother and sister: children of a father and mother.
+
+### Family and people
+In a family, people love children and protect children.
+</details>
