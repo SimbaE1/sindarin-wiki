@@ -26,7 +26,7 @@ words:
 
 ## I 'Waith
 
-Mi 'waith, mîn rîn. I rîn anna ych. I nîw egil cerir 'lî a mair.
+Mi 'waith, mîn rîn. I rîn anna ych. I nîw egil gerir 'lî a mair.
 
 ## Nîw a Lyth
 

@@ -18,6 +18,12 @@ SUBJ = r"\b(Edain|Hîn|Rych|Hui|Droeg|Aewin|Hail|Lhŷg|Gelaidh|Galas|Levain|Gono
 PREP = r"\b([Mm]i|[Nn]a|[Oo]r|[Tt]rî|[Aa]b|[Pp]en|[Ss]ui)"
 WORD = r"\s+([" + MUTABLE + r"][\wâêîôûŷ']*)"
 
+# Generic: any word followed by a plural verb (-ir/-ar) starting with c/p/t,
+# which cannot be a soft-mutated form, so is suspicious right after a subject.
+GEN = r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*(?:ir|ar))\b"
+GEN_SKIP_PREV = {'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
+NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
+
 def body(path):
     s = open(path, encoding="utf-8").read().split('---', 2)[2]
     return s.split('<details')[0]
@@ -33,3 +39,7 @@ for f in files:
                 if w.lower() in SKIP or w[0].isupper() and kind != 'verb':
                     continue
                 print(f"{f}\t{kind}\t{m.group(0)}")
+        for m in re.finditer(GEN, line):
+            if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
+                continue
+            print(f"{f}\tverb?\t{m.group(0)}")

@@ -112,6 +112,7 @@
   note: ''
   pages:
   - anor
+  - rhyn
 - sindarin: an
   english: for, to
   tag: A
@@ -148,6 +149,7 @@
   note: ''
   pages:
   - anor
+  - rhyn
 - sindarin: Anor
   english: the Sun
   tag: A
@@ -646,6 +648,12 @@
   pages:
   - galadh
   - iaf
+- sindarin: eria-
+  english: to rise
+  tag: A
+  note: ''
+  pages:
+  - rhyn
 - sindarin: erui
   english: single, alone
   tag: A
@@ -729,6 +737,7 @@
   pages:
   - gli
   - ithil
+  - lhyg-iaur
   - lui-in
   - naur
   - ross
@@ -752,6 +761,7 @@
   - aew
   - gil
   - nil
+  - rhyn
 - sindarin: gaear
   english: sea
   tag: A
@@ -814,6 +824,7 @@
   note: pl. geliar → 'eliar
   pages:
   - lam
+  - lhyg-iaur
 - sindarin: ger
   english: ore, unrefined metal
   tag: E
@@ -1001,6 +1012,7 @@
   pages:
   - aew
   - loss
+  - rhyn
 - sindarin: harna-
   english: to wound
   tag: A
@@ -1046,6 +1058,7 @@
   note: pl. hirir → chirir
   pages:
   - ang
+  - lhyg-iaur
   - math
   - rem-amar
   - tinc
@@ -1284,6 +1297,12 @@
   note: pl. lhŷg; also 'dragon'
   pages:
   - lhug
+- sindarin: lhûg iaur
+  english: dinosaur (lit. 'old dragon')
+  tag: C
+  note: pl. lhŷg iaur
+  pages:
+  - lhyg-iaur
 - sindarin: lim
   english: quick, quickly
   tag: A
@@ -1985,6 +2004,12 @@
   - hun
   - rhond
   - sereg
+- sindarin: rhyn
+  english: directions, regions (here)
+  tag: '?'
+  note: tentative plural of rhân 'region'
+  pages:
+  - rhyn
 - sindarin: rîn
   english: (crowned) queen
   tag: A
@@ -2319,6 +2344,12 @@
   pages:
   - naurorod
   - tol
+- sindarin: tol-
+  english: to come
+  tag: A
+  note: pl. tolir → dolir
+  pages:
+  - lhyg-iaur
 - sindarin: toloth
   english: eight
   tag: A
