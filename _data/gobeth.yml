@@ -11,6 +11,12 @@
   note: 'prefix: aderia ''rises again'''
   pages:
   - nen
+- sindarin: adan
+  english: human, person
+  tag: A
+  note: pl. edain
+  pages:
+  - edain
 - sindarin: adar
   english: father
   tag: A
@@ -23,6 +29,7 @@
   note: pl. aedh
   pages:
   - aew
+  - thoron
 - sindarin: aegas
   english: mountain peak
   tag: E
@@ -54,6 +61,7 @@
   tag: N
   note: Elaran
   pages:
+  - aglad
   - agladvalt
   - gwae
 - sindarin: agladvalt
@@ -69,6 +77,7 @@
   tag: A
   note: ''
   pages:
+  - aglad
   - gwae
 - sindarin: Amar
   english: Earth, the world
@@ -329,9 +338,10 @@
 - sindarin: caras
   english: city
   tag: A
-  note: → i 'aras
+  note: pl. ceraid; mi + soft → mi geraid
   pages:
   - bar
+  - edain
   - naurorod
   - sir
 - sindarin: cared
@@ -484,8 +494,9 @@
 - sindarin: dartha-
   english: to remain, wait
   tag: A
-  note: ú-dhartha
+  note: avo + soft → avo dhartho
   pages:
+  - aglad
   - hun
   - orod
 - sindarin: doll
@@ -500,6 +511,7 @@
   note: '[nd-]'
   pages:
   - bas
+  - edain
   - ross
 - sindarin: draug
   english: wolf
@@ -893,6 +905,7 @@
   note: Fiona Jallings; pl. gwilir → 'wilir
   pages:
   - aew
+  - thoron
 - sindarin: gwilwen
   english: wild
   tag: '?'
@@ -1155,6 +1168,7 @@
   tag: A
   note: pl. lhuin
   pages:
+  - aglad
   - gwae
   - linnas
 - sindarin: lhûg
@@ -1608,6 +1622,7 @@
   tag: A
   note: a + vowel → ah orchal
   pages:
+  - aglad
   - linnas
   - orod
 - sindarin: oreth
@@ -1724,8 +1739,9 @@
 - sindarin: ped-
   english: to say, speak
   tag: A
-  note: 3sg pêd → bêd
+  note: pl. pedir → bedir
   pages:
+  - edain
   - gonodaud
   - lam
   - rem-amar
@@ -1950,6 +1966,12 @@
   note: pen + soft → pen dâl
   pages:
   - lhug
+- sindarin: talion
+  english: strong
+  tag: A
+  note: → thalion (soft)
+  pages:
+  - thoron
 - sindarin: tân
   english: smith
   tag: A
@@ -2053,6 +2075,7 @@
   pages:
   - aew
   - hen
+  - thoron
 - sindarin: thuia-
   english: to breathe
   tag: A
