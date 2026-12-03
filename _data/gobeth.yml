@@ -30,6 +30,7 @@
   note: ''
   pages:
   - eiliant
+  - gwath
 - sindarin: aedh
   english: nest
   tag: E
@@ -110,8 +111,9 @@
 - sindarin: amon
   english: hill
   tag: A
-  note: ''
+  note: pl. emyn
   pages:
+  - amon
   - orod
 - sindarin: amrûn
   english: sunrise, east
@@ -165,6 +167,12 @@
   note: ''
   pages:
   - anor
+- sindarin: Anordhû
+  english: solar eclipse (lit. 'sun-night')
+  tag: C
+  note: Anor + dû (soft → dhû)
+  pages:
+  - gwath
 - sindarin: Anorgared
   english: photosynthesis (lit. 'sun-making')
   tag: C
@@ -698,6 +706,7 @@
   tag: A
   note: pl. estar
   pages:
+  - gwath
   - rendir
 - sindarin: esta-
   english: to name, call
@@ -885,6 +894,7 @@
   tag: A
   note: → 'lae (soft)
   pages:
+  - amon
   - roch
 - sindarin: glass
   english: joy
@@ -991,6 +1001,7 @@
   tag: A
   note: trî + soft → trî 'wath
   pages:
+  - gwath
   - lu
 - sindarin: gwelu
   english: air (as a substance)
@@ -1205,6 +1216,12 @@
   note: Paul Strack
   pages:
   - ilu
+- sindarin: imbe
+  english: between
+  tag: A
+  note: ''
+  pages:
+  - gwath
 - sindarin: în
   english: year
   tag: A
@@ -1409,6 +1426,7 @@
   pages:
   - bar
   - lur
+  - rhiw
 - sindarin: loss
   english: snow
   tag: A
@@ -1432,6 +1450,7 @@
   - hun
   - ilu
   - lu
+  - rhiw
 - sindarin: lûath
   english: times, seasons
   tag: C
@@ -2072,9 +2091,10 @@
 - sindarin: rhîw
   english: winter
   tag: A
-  note: ''
+  note: mi + soft → mi rhîw
   pages:
   - lui-in
+  - rhiw
 - sindarin: rhond
   english: body
   tag: A
