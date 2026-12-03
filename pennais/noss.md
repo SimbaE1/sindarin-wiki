@@ -27,7 +27,7 @@ words:
 
 ## Noss ah Edain
 
-Mi noss, Edain velir hîn a veriar hîn.
+Mi noss, Edain velir chîn a veriar chîn.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

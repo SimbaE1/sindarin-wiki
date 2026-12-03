@@ -20,7 +20,7 @@ words:
 
 ## Tuilinn ah Ethuil
 
-Mi rhîw, tuilinn renia na harad. Mi ethuil, tuilinn dôl na forod.
+Mi rhîw, tuilinn renia na charad. Mi ethuil, tuilinn dôl na forod.
 
 ## Cuil Tuilinn
 

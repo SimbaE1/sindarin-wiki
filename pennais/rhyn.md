@@ -25,9 +25,9 @@ Mi Amar, canad rhyn: **forod**, **harad**, **amrûn** ah **annûn**.
 
 Ilaurui Anor eria mi amrûn a dhanna mi annûn. *Amrûn*: "eria"; *annûn*: "dhanna".
 
-## Forod a Harad
+## Forod a Charad
 
-I ñil forod (Polaris) mi forod. Mi forod a vi harad Amar, heleg ilaurui.
+I ñil forod (Polaris) mi forod. Mi forod a vi charad Amar, heleg ilaurui.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

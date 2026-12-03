@@ -25,9 +25,9 @@ Anor orchal mi venel.
 
 Galas 'ala, ah iâf 'ala.
 
-## Laer mi Harad
+## Laer mi Charad
 
-Io laer mi Forod Amar, rhîw mi Harad Amar.
+Io laer mi Forod Amar, rhîw mi Charad Amar.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

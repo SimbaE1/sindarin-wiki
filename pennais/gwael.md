@@ -20,7 +20,7 @@ words:
 
 ## Cuil Gwael
 
-Gwael fara hail. Gwael 'wîl or felf.
+Gwael fara chail. Gwael 'wîl or felf.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

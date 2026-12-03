@@ -1,0 +1,47 @@
+---
+layout: article
+title: China Iaur
+english: Ancient China
+permalink: /pennais/china/
+icon: "🏯"
+category: Curu a Ist
+level: beleg
+order: 124
+facts:
+  - [Mi Ingles, Ancient China]
+  - [Ram China, "os 21 000 km"]
+words:
+  - [gwaith, "a people", A, ""]
+  - [ram, wall, A, ""]
+  - [têw, "letter, sign", A, "pl. tîw"]
+  - [parf, "book; paper", A, "'paper' sense used here"]
+---
+
+**China Iaur**: gwaith veleg, os 4000 în nui hí.
+
+## Tîw China
+
+Edain China deithar mi laew meneg tîw. Têw bân: peth.
+
+## Parf
+
+Edain China agorer barf vinui, os 2000 în nui hí.
+
+## Ram China
+
+Edain China agorer ram dae anann: os 21 000 km.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**Ancient China**: a great people, about 4000 years before now.
+
+### Chinese characters
+The people of China write in many thousand signs. Every sign: a word.
+
+### Paper
+The people of China made the first paper, about 2000 years before now.
+
+### The Wall of China
+The people of China made a very long wall: about 21,000 km.
+</details>

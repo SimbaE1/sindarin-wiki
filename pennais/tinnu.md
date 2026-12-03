@@ -9,7 +9,7 @@ level: tithen
 order: 101
 facts:
   - [Mi Ingles, Twilight, dusk]
-  - [Imbe, "aur a dû"]
+  - [Imbe, "aur a dhû"]
 words:
   - [tinnu, "dusk, twilight", A, "mi + soft → mi dinnu"]
   - [uial, twilight, A, ""]
@@ -17,7 +17,7 @@ words:
   - [imbe, between, A, ""]
 ---
 
-**Tinnu**: i lû imbe aur a dû.
+**Tinnu**: i lû imbe aur a dhû.
 
 ## Menel mi Dinnu
 

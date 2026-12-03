@@ -27,9 +27,9 @@ words:
 
 Mi rhîw, loss dhanna, a cheleg doba i ael.
 
-## Forod a Harad
+## Forod a Charad
 
-Mi forod Amar a vi harad Amar, heleg ilaurui. Heleg doba nôr veleg: Antarctica.
+Mi forod Amar a vi charad Amar, heleg ilaurui. Heleg doba nôr veleg: Antarctica.
 
 ## Glosta
 

@@ -21,7 +21,7 @@ words:
 
 ## Cuil Eilph
 
-Eilph vedir 'alas mi nen. Mi rhîw, laew eilph reniar na harad.
+Eilph vedir 'alas mi nen. Mi rhîw, laew eilph reniar na charad.
 
 ## Eilph Vyrn
 

@@ -51,7 +51,7 @@ Mi Sindarin, eneg lûath: ethuil, laer, iavas, firith, rhîw ah echuir. Firith: 
 
 ## Harad a Forod
 
-Io laer mi Forod Amar, rhîw mi Harad Amar.
+Io laer mi Forod Amar, rhîw mi Charad Amar.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

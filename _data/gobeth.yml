@@ -530,6 +530,12 @@
   note: ''
   pages:
   - anor
+- sindarin: craban
+  english: crow
+  tag: A
+  note: pl. crebain
+  pages:
+  - craban
 - sindarin: crui
   english: colour
   tag: E
@@ -1047,6 +1053,7 @@
   tag: A
   note: mi + soft → mi 'waith
   pages:
+  - china
   - draug
   - egypt
   - greece
@@ -1341,6 +1348,12 @@
   - cuil
   - gelaidh-iaur
   - naur
+- sindarin: istui
+  english: learned, knowing
+  tag: A
+  note: 'dae + soft: dae istui'
+  pages:
+  - craban
 - sindarin: Ithil
   english: the Moon
   tag: A
@@ -1849,6 +1862,12 @@
   note: ''
   pages:
   - calad
+- sindarin: nem
+  english: nose
+  tag: A
+  note: ''
+  pages:
+  - nem
 - sindarin: nen
   english: water
   tag: A
@@ -2086,10 +2105,11 @@
   pages:
   - ross
 - sindarin: parf
-  english: book
+  english: book; paper
   tag: A
-  note: → barf (object)
+  note: '''paper'' sense used here'
   pages:
+  - china
   - lungthaes
   - teithad
 - sindarin: partham
@@ -2176,6 +2196,7 @@
   note: pl. rem
   pages:
   - bar
+  - china
   - ram
 - sindarin: randir
   english: planet (lit. 'wanderer')
@@ -2427,8 +2448,9 @@
 - sindarin: têw
   english: letter, sign
   tag: A
-  note: pl. tîw; mi + soft → mi dîw
+  note: pl. tîw
   pages:
+  - china
   - egypt
   - greece
   - lam
@@ -2510,6 +2532,7 @@
   - anorgared
   - galadh
   - hal
+  - nem
 - sindarin: thuiad
   english: breathing
   tag: A

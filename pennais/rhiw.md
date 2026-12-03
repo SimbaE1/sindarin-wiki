@@ -24,11 +24,11 @@ Loss dhanna, a cheleg doba i ael.
 
 ## Levain mi Rhîw
 
-Bruig lerir. Laew aewin reniar na harad.
+Bruig lerir. Laew aewin reniar na charad.
 
-## Rhîw mi Harad
+## Rhîw mi Charad
 
-Io rhîw mi Forod Amar, laer mi Harad Amar.
+Io rhîw mi Forod Amar, laer mi Charad Amar.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

@@ -21,9 +21,9 @@ words:
 
 Mi aur ring, hîth or ael a hîr. Anor ora i 'welu, a hîth fîr.
 
-## Mi Hîth
+## Mi Chîth
 
-Mi hîth, ú-genif hae.
+Mi chîth, ú-genif hae.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

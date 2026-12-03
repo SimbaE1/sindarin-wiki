@@ -10,7 +10,7 @@ Usage: python3 scripts/check_mutations.py [pennais/foo.md ...]
 """
 import glob, re, sys
 
-MUTABLE = "bcdgmptsBCDGMPTS"
+MUTABLE = "bcdghmptsBCDGHMPTS"
 SKIP = {'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
         'pae', 'meneg', 'toloth', 'taphaen', 'bain', 'bân', 'perin', 'laew', 'i', 'in'}
 VERBS = r"(vâd|mâd|gâr|gerir|aníra|anírar|anna|annar|nâb|nebir|thâg|thegir|vedir|genir|gên|cenif|deithar|agor|agorer|echad|chirir|farar|fara|gelir|gôl|velir|veriar|veria|doba|dobant|ora|nesta|nestar|dîr|lasta|lastar)"

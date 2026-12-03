@@ -17,7 +17,7 @@ words:
   - [ista-, to know, A, "pl. istar"]
 ---
 
-**Cuil**: naid i 'alar, a vedir, a gerir hîn.
+**Cuil**: naid i 'alar, a vedir, a gerir chîn.
 
 ## Cuil Vinui
 

@@ -33,7 +33,7 @@ words:
 
 Aewin gerir aedh mi 'elaidh. Hîn aewin delir o ych. Laew aewin linnar.
 
-Mi iavas, laew aewin reniar na Harad; mi ethuil, telir na Forod.
+Mi iavas, laew aewin reniar na Charad; mi ethuil, telir na Forod.
 
 ## Thoron
 
