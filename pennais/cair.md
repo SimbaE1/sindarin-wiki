@@ -15,6 +15,8 @@ words:
   - [cair, ship, A, "→ i gair, mi gair"]
   - [cirion, sailor, N, "David Salo"]
   - [cirias, fleet, N, ""]
+  - [lunt, boat, A, "pl. lynt"]
+  - [tawar, "wood (material)", A, "o: no mutation"]
   - [iaur, old, A, ""]
   - [agladvalt, electricity, C, "see Agladvalt"]
 ---
@@ -29,6 +31,10 @@ Cair iaur aníra 'wae: gwae thâg i gair. Cair cîw aníra agladvalt egor naur.
 
 Laew cair: cirias.
 
+## Lynt Iaur
+
+Os 10 000 în nui hí, Edain agorer lynt vinui o tawar. Lunt: cair vîw.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -39,4 +45,7 @@ An old ship needs wind: wind pulls the ship. A new ship needs electricity or fir
 
 ### Fleet
 Many ships: a fleet.
+
+### Old boats
+About 10,000 years before now, people made the first boats from wood. A boat: a small ship.
 </details>

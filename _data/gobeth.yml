@@ -317,6 +317,7 @@
   pages:
   - anorgared
   - crui
+  - lass
 - sindarin: canad
   english: four
   tag: A
@@ -345,6 +346,7 @@
   pages:
   - ang
   - crui
+  - lass
   - loth
 - sindarin: caras
   english: city
@@ -377,6 +379,7 @@
   - galadh
   - lhug
   - math
+  - nil
 - sindarin: celeb
   english: silver
   tag: A
@@ -568,6 +571,7 @@
   tag: A
   note: ''
   pages:
+  - nil
   - sir
 - sindarin: echad-
   english: to shape, make
@@ -743,10 +747,11 @@
 - sindarin: forod
   english: north
   tag: A
-  note: ''
+  note: na + soft → na forod
   pages:
   - aew
   - gil
+  - nil
 - sindarin: gaear
   english: sea
   tag: A
@@ -1214,6 +1219,7 @@
   note: pl. lais
   pages:
   - galadh
+  - lass
 - sindarin: lasta-
   english: to listen
   tag: A
@@ -1387,6 +1393,12 @@
   note: lung 'heavy' + thaes 'pull'
   pages:
   - lungthaes
+- sindarin: lunt
+  english: boat
+  tag: A
+  note: pl. lynt
+  pages:
+  - cair
 - sindarin: lûr
   english: sleep
   tag: E
@@ -1428,12 +1440,14 @@
   note: → vaer
   pages:
   - naurorod
+  - nil
 - sindarin: malen
   english: yellow
   tag: A
   note: pl. melin
   pages:
   - crui
+  - lass
   - loth
   - malt
 - sindarin: malt
@@ -2063,6 +2077,7 @@
   pages:
   - ael
   - nen
+  - nil
   - orod
   - sir
 - sindarin: siria-
@@ -2124,8 +2139,9 @@
 - sindarin: tawar
   english: wood (material)
   tag: A
-  note: a + soft → a dawar
+  note: 'o: no mutation'
   pages:
+  - cair
   - naur
   - taur
 - sindarin: teitha-
