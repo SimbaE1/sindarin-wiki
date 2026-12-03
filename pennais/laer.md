@@ -1,0 +1,45 @@
+---
+layout: article
+title: Laer
+english: Summer
+permalink: /pennais/laer/
+icon: "🌻"
+category: Amar a Gaear
+level: tithen
+order: 93
+facts:
+  - [Mi Ingles, Summer]
+  - [Lû, "born (hot)"]
+words:
+  - [laer, summer, A, ""]
+  - [orchal, high, A, ""]
+---
+
+**Laer**: i lû born mi în. Mi laer, aur anann a dhû thent.
+
+## Anor mi Laer
+
+Anor orchal mi venel.
+
+## Galas mi Laer
+
+Galas 'ala, ah iâf 'ala.
+
+## Laer mi Harad
+
+Io laer mi Forod Amar, rhîw mi Harad Amar.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**Summer**: the hot time in the year. In summer, the day is long and the night short.
+
+### The Sun in summer
+The Sun is high in the sky.
+
+### Plants in summer
+Plants grow, and fruit grows.
+
+### Summer in the south
+When it is summer in the north of Earth, it is winter in the south of Earth.
+</details>

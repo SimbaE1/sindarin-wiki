@@ -37,6 +37,7 @@
   note: pl. aedh
   pages:
   - aew
+  - ethuil
   - thoron
 - sindarin: aegas
   english: mountain peak
@@ -720,6 +721,7 @@
   note: ''
   pages:
   - aew
+  - ethuil
   - lui-in
 - sindarin: falf
   english: wave, foam
@@ -1187,9 +1189,10 @@
 - sindarin: iavas
   english: autumn
   tag: A
-  note: ''
+  note: from iâf 'fruit'
   pages:
   - galadh
+  - iavas
   - lui-in
 - sindarin: îdh
   english: rest, repose
@@ -1280,6 +1283,7 @@
   tag: A
   note: ''
   pages:
+  - laer
   - lui-in
 - sindarin: lam
   english: tongue; language
@@ -1671,6 +1675,7 @@
   - anorgared
   - galadh
   - gwelu
+  - iavas
   - thuiol
 - sindarin: nad
   english: thing
@@ -1864,6 +1869,7 @@
   note: a + vowel → ah orchal
   pages:
   - aglad
+  - laer
   - lhon
   - linnas
   - orod
@@ -2453,6 +2459,7 @@
   tag: A
   note: pl. tolir → dolir
   pages:
+  - ethuil
   - lhyg-iaur
 - sindarin: toloth
   english: eight
