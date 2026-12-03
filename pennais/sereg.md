@@ -31,7 +31,7 @@ I chûn chortha i hereg trî rhond. Sereg gôl 'welu o thuiol na rhond bân.
 
 Sereg caran trî ang. Ang mi hereg gôl i 'welu.
 
-## Pen Sereg
+## Pen Hereg
 
 Io sereg ú-hiria, rhond fîr. Athor anna hereg o adan na adan egel.
 

@@ -17,7 +17,7 @@ words:
   - [gaud, "device, tool", A, "pl. goed → 'oed (object)"]
 ---
 
-**Mâb** sath rhond. Mi mâb, leben lebid.
+**Mâb** sath rhond. Mi vâb, leben lebid.
 
 ## Mîf ah Edain
 

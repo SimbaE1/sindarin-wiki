@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Heuristic mutation linter for Parf Ist articles.
+
+Prints lines worth a second look: unmutated objects after common verbs,
+unmutated verbs after noun subjects, and unmutated words after soft-mutating
+prepositions. Many hits are correct (names, numbers, already-mutated forms,
+historically nasal words like bâr/dôr/gil): read each one, don't auto-fix.
+
+Usage: python3 scripts/check_mutations.py [pennais/foo.md ...]
+"""
+import glob, re, sys
+
+MUTABLE = "bcdgmptsBCDGMPTS"
+SKIP = {'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
+        'pae', 'meneg', 'toloth', 'taphaen', 'bain', 'bân', 'perin', 'laew', 'i', 'in'}
+VERBS = r"(gâr|gerir|aníra|anírar|anna|annar|nâb|nebir|thâg|thegir|vedir|genir|gên|cenif|deithar|agor|agorer|echad|chirir|farar|fara|gelir|gôl|velir|veriar|veria|doba|dobant|ora|nesta|nestar|dîr|lasta|lastar)"
+SUBJ = r"\b(Edain|Hîn|Rych|Hui|Droeg|Aewin|Hail|Lhŷg|Gelaidh|Galas|Levain|Gonodoed|Lais|Thoron|Muig|Hû|Draug|Roch|Anor|Ithil|Amar|Nîw|Athor|Sereg|Nen|Gwae|Aglad|Calad|Naur|Hûn|Gwelu)"
+PREP = r"\b([Mm]i|[Nn]a|[Oo]r|[Tt]rî|[Aa]b|[Pp]en|[Ss]ui)"
+WORD = r"\s+([" + MUTABLE + r"][\wâêîôûŷ']*)"
+
+def body(path):
+    s = open(path, encoding="utf-8").read().split('---', 2)[2]
+    return s.split('<details')[0]
+
+files = sys.argv[1:] or sorted(glob.glob('pennais/*.md'))
+for f in files:
+    for n, line in enumerate(body(f).split('\n'), 1):
+        if line.startswith(('|', '`')):
+            continue
+        for kind, pat in (('object', VERBS + WORD), ('verb', SUBJ + WORD), ('prep', PREP + WORD)):
+            for m in re.finditer(pat, line):
+                w = m.group(2)
+                if w.lower() in SKIP or w[0].isupper() and kind != 'verb':
+                    continue
+                print(f"{f}\t{kind}\t{m.group(0)}")

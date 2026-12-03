@@ -381,8 +381,15 @@
   tag: A
   note: a + soft → a geleb
   pages:
+  - celeb
   - malt
   - pant
+- sindarin: celebrin
+  english: silver-like, silvery
+  tag: A
+  note: ''
+  pages:
+  - celeb
 - sindarin: celeth
   english: stream
   tag: A
@@ -698,6 +705,12 @@
   - hal
   - math
   - muig
+- sindarin: felf
+  english: wave
+  tag: N
+  note: ''
+  pages:
+  - lhon
 - sindarin: fend
   english: door
   tag: A
@@ -1239,6 +1252,12 @@
   - lur
   - math
   - nestad
+- sindarin: lhaw
+  english: ears (pair)
+  tag: A
+  note: mi + soft → mi law
+  pages:
+  - lhon
 - sindarin: lhôn
   english: sound
   tag: A
@@ -1246,6 +1265,7 @@
   pages:
   - aglad
   - gwae
+  - lhon
   - linnas
 - sindarin: lhûg
   english: snake, serpent
@@ -1486,8 +1506,9 @@
 - sindarin: mîr
   english: jewel
   tag: A
-  note: → vîr (object)
+  note: object → vîr
   pages:
+  - celeb
   - malt
 - sindarin: mith
   english: grey
@@ -1718,6 +1739,7 @@
   note: a + vowel → ah orchal
   pages:
   - aglad
+  - lhon
   - linnas
   - orod
 - sindarin: oreth
@@ -2256,6 +2278,7 @@
   note: dae + soft → dae dofn
   pages:
   - ael
+  - lhon
   - linnas
   - lui-in
 - sindarin: tog-

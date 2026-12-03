@@ -33,7 +33,7 @@ Calad Anor nim, ach mi galad nim, laew crui. Io calad Anor dhanna trî ross, cen
 
 ## Cenedril
 
-Calad nella or cenedril. Mi genedril, cenif gent vín.
+Calad nella or genedril. Mi genedril, cenif gent vín.
 
 ## Calad a Guil
 

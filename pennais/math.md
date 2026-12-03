@@ -35,7 +35,7 @@ Mi naur, Edain gerir aes. Aes ú-lhaew.
 
 ## Math a Rhond
 
-Rhond aníra vath. Pen math, rhond lhaew a fîr.
+Rhond aníra vath. Pen vath, rhond lhaew a fîr.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

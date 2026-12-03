@@ -31,7 +31,7 @@ words:
 
 ## Ang mi Amar
 
-Mi enedh Amar, ang vorn. Edain chirir 'er mi gond, a gerir ang o ger mi naur.
+Mi enedh Amar, ang vorn. Edain chirir 'er mi 'ond, a gerir ang o ger mi naur.
 
 ## Tân
 

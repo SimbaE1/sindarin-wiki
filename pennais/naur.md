@@ -40,7 +40,7 @@ O lû anann, Edain istar naur. Naur anna vôr a galad an Edain. Mi naur, Edain g
 
 ## Erynor
 
-Erynor: naur mi taur. Erynor nâg laew gelaidh.
+Erynor: naur mi daur. Erynor nâg laew gelaidh.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
