@@ -49,6 +49,7 @@
   note: ''
   pages:
   - ael
+  - alph
   - hal
   - sir
 - sindarin: aes
@@ -87,6 +88,12 @@
   pages:
   - aglad
   - gwae
+- sindarin: alph
+  english: swan
+  tag: A
+  note: pl. eilph
+  pages:
+  - alph
 - sindarin: Amar
   english: Earth, the world
   tag: A
@@ -125,6 +132,7 @@
   tag: A
   note: ''
   pages:
+  - alph
   - linnas
   - lui-in
   - roch
@@ -635,6 +643,7 @@
   pages:
   - amar
   - lungthaes
+  - naur-anor
 - sindarin: eneg
   english: six
   tag: A
@@ -707,6 +716,7 @@
   - anor
   - anorgared
   - gwelu
+  - naur-anor
   - nen
   - rendir
 - sindarin: fara-
@@ -747,6 +757,7 @@
   note: future of fir-
   pages:
   - anor
+  - naur-anor
 - sindarin: firith
   english: late autumn, 'fading'
   tag: A
@@ -787,6 +798,7 @@
   note: → 'ail (soft)
   pages:
   - malt
+  - mir
   - tinc
 - sindarin: gala-
   english: to grow
@@ -1060,6 +1072,7 @@
   - ang
   - lhyg-iaur
   - math
+  - mir
   - rem-amar
   - tinc
 - sindarin: hîth
@@ -1396,9 +1409,10 @@
 - sindarin: lung
   english: heavy
   tag: A
-  note: pl. lyng
+  note: dae + soft → dae lung
   pages:
   - lungthaes
+  - naur-anor
   - ross
 - sindarin: lungas
   english: weight
@@ -1542,12 +1556,13 @@
   - ithil
   - lam
 - sindarin: mîr
-  english: jewel
+  english: jewel, gem
   tag: A
   note: object → vîr
   pages:
   - celeb
   - malt
+  - mir
 - sindarin: mith
   english: grey
   tag: A
@@ -1566,8 +1581,9 @@
 - sindarin: morn
   english: black
   tag: A
-  note: pl. myrn → a vyrn
+  note: 'egor: no mutation'
   pages:
+  - alph
   - crui
   - draug
   - roch
@@ -1801,6 +1817,7 @@
   tag: E
   note: ''
   pages:
+  - naur-anor
   - naur
 - sindarin: orod
   english: mountain
@@ -2212,11 +2229,12 @@
 - sindarin: tharn
   english: hard, rigid
   tag: A
-  note: ''
+  note: dae + soft → dae tharn
   pages:
   - amar
   - ang
   - gond
+  - mir
 - sindarin: theinas
   english: law, rule
   tag: N
