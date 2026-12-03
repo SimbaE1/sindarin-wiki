@@ -41,7 +41,7 @@ O lû anann, rych gelir Edain. Rochben: adan mi roch.
 Roch guia os taphaen a leben în. Laew crui mi rych: baran, mith, nim a vorn.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **The horse** is a large and swift animal. Horses run fast, and eat grass.
 

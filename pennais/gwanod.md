@@ -52,7 +52,7 @@ Tâd a dâd: canad. Neledh a neledh: eneg. Pae a bae: taphaen.
 Gwanod pen vethed.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **A number** is a word for counting things. We count in numbers.
 

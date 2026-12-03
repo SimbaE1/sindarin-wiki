@@ -49,7 +49,7 @@ Mi în 1945, gonodaud beleg sui mâr. Hí, gonodaud mîw: Edain gelir 'onodaud m
 Laew gonodoed mi rem veleg: i Rem Amar. Trî Rem Amar, gonodaud bêd na 'onodaud egel.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **A computer** ("reckoning-device") is a device that counts and keeps knowledge. A computer needs electricity (the force of lightning).
 

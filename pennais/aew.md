@@ -40,7 +40,7 @@ Mi iavas, laew aewin reniar na Harad; mi ethuil, telir na Forod.
 Thoron aew veleg a thalion. Thoron 'wîl orchal mi venel.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **A bird** is a winged animal. Birds fly in the sky. Many feathers are on a bird's body.
 

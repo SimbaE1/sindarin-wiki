@@ -52,7 +52,7 @@ Amar renia os Anor mi în. Se i în.
 Calad Anor charna chîn. Avo díro na Anor.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **The Sun** is a star. Earth wanders around the Sun, and the Sun gives light and heat to Earth. All that lives, lives through the light of the Sun.
 

@@ -41,7 +41,7 @@ Lith, ab lû anann, câr gef vaer a ngalas. Hawai'i tol garnen o naurorod.
 Mi în 79, lith Vesuvius dobant i 'aras Pompeii.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **A volcano** is a mountain of fire. In a volcano, molten rock ("flowing stone") rises from the centre of Earth. Molten rock: hot and liquid stone.
 

@@ -53,7 +53,7 @@ Gwelu os Amar. I 'welu veria ven, ah i 'welu anna ammen thûl.
 Amar dae iaur: os 4 500 000 000 în. Erui mi Amar istof guil.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **Earth** is a planet, and the third planet from the Sun. On Earth, people, animals and plants live.
 

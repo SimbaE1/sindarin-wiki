@@ -45,7 +45,7 @@ Io nen ring, heleg. Io nen born, fanu. Nen, heleg a fanu: mîn nad mi neledh cen
 Anor ora i nen mi 'aear, ah i nen eria na venel. Mi venel, i nen gâr fain. O fain, ross dhanna na Amar. I nen siria mi sîr na 'aear, ah i nen aderia.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **Water** is a liquid without colour. All that lives needs water.
 

@@ -36,7 +36,7 @@ Mi dhû, droeg nallar. Droeg mith, berain a vyrn.
 Hui pân telir o droeg. O lû anann, hui guiar mi mair Edain.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **The wolf** is a dog of the forest. Wolves live in groups, and hunt animals.
 

@@ -37,7 +37,7 @@ Edain gerir mas o lû anann. Bas brant mi vothol.
 Mi laew dôr, bas i math vinui.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **Bread** is food made from flour, water and salt. Flour is made from wheat or grain.
 

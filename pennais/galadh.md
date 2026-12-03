@@ -46,7 +46,7 @@ Gelaidh annar ammen i 'welu i thuiof. Laew gelaidh guiar meneg în. Laew gelaidh
 Mi iavas, laew lais dhannar o gelaidh.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **A tree** is a large plant. A tree grows from a seed, and lives many years.
 

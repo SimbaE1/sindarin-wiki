@@ -38,7 +38,7 @@ Mi aegas orod, loss dhartha ilaurui. Mi orod orchal, i 'welu ring. Laew sîr del
 Everest (Chomolungma) i orod orchal mi Amar. Hallas dín 8849 m. Edain estar Everest "aran eryd Amar".
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **A mountain** is a big and high hill. Mountains grow over a long time, and wind and rain eat the mountains.
 

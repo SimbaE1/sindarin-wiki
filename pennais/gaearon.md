@@ -40,7 +40,7 @@ Laew levain guiar mi 'aearon: hail a levain velig. I 'aearon nûr, ah i nen ring
 Edain reniar or i 'aearon mi gair.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **The ocean** is a great sea. The ocean covers a large part of Earth. Salt is in the water of the ocean.
 

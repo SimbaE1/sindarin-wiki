@@ -43,7 +43,7 @@ O lû anann, Edain istar naur. Naur anna bôr a galad an Edain. Mi naur, Edain g
 Erynor: naur mi taur. Erynor nâg laew gelaidh.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **Fire** is heat and light. Fire burns wood.
 

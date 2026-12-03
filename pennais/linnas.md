@@ -50,7 +50,7 @@ Laew goed linnas: cungan, langan, semp, a laew goed egil.
 Linnas anna 'lass a nîr.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **Music** is the art of sound. Music comes from the voice, or from musical instruments. Every people on Earth makes music.
 

@@ -47,7 +47,7 @@ Ithil thâg i 'aear. I thaes gâr i laud: ilaurui i 'aear eria a dhanna.
 Mi în 1969, Edain badrasser mi Ithil. Neil Armstrong i adan vinui mi Ithil.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **The Moon** wanders around Earth. The Moon is stone, not fire: the light of the Moon is the light of the Sun. The Sun gives light to the Moon, and the Moon gives the light to Earth.
 

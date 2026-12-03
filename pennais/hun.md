@@ -58,7 +58,7 @@ Padrad a norad gerir chûn thalion. Athor lasta i chûn.
 Mi Sindarin, *hûn* i chûn rhond; *gûr* i chûn ind.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **The heart** is the part of the body that drives blood through the whole body. The heart is in the middle of the body, and as big as a fist.
 

@@ -45,7 +45,7 @@ Levain vedir 'alas; Edain vedir 'alas a levain. Math bân dôl o Anor.
 Mi dhû, pen galad, galas ú-gâr anorgared.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **Photosynthesis** ("sun-making") is the making of food from the light of the Sun. A plant does photosynthesis in its leaves.
 

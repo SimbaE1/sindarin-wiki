@@ -16,7 +16,7 @@ Pi istog Sindarin, nesto i phennais!
 </div>
 
 <details class="en" markdown="1">
-<summary>English translation of the welcome text</summary>
+<summary markdown="span">English translation of the welcome text</summary>
 
 **Parf Ist** ("Book of Knowledge") is the book of knowledge in the Elvish tongue. Now there are {{ arts.size }} articles here. The articles are about the world: the Sun, water, trees, animals, computers and many other things.
 

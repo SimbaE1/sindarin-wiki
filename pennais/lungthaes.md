@@ -51,7 +51,7 @@ Anor thâg Amar na enedh dín. Ach Amar nôr lim: ú-dhanna na Anor, ach renia o
 Lungas nad: i thaes Amar or nad. Ithil mîw, ah i thaes dín mîw. Mi Ithil, lungas bân mîw.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 **Gravity** ("heavy-pull") is the force that pulls things to other things. All things pull other things.
 

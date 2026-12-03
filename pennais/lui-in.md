@@ -54,7 +54,7 @@ Mi Sindarin, eneg lûath: ethuil, laer, iavas, firith, rhîw ah echuir. Firith: 
 Io laer mi Forod Amar, rhîw mi Harad Amar.
 
 <details class="en" markdown="1">
-<summary>English translation</summary>
+<summary markdown="span">English translation</summary>
 
 Earth wanders around the Sun in a year. In a year, **four seasons**: spring, summer, autumn and winter.
 
