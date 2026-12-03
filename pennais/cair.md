@@ -25,7 +25,7 @@ words:
 
 ## Gwae ah Agladvalt
 
-Cair iaur aníra 'wae: gwae thâg i gair. Cair cîw aníra agladvalt egor naur.
+Cair iaur aníra 'wae: gwae thâg i gair. Cair gîw aníra agladvalt egor naur.
 
 ## Cirias
 

@@ -22,6 +22,7 @@ WORD = r"\s+([" + MUTABLE + r"][\wâêîôûŷ']*)"
 # which cannot be a soft-mutated form, so is suspicious right after a subject.
 GEN = r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*(?:ir|ar))\b"
 GEN_SKIP_PREV = {'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
+NUMS = {'tâd', 'canad', 'leben', 'neledh', 'eneg', 'odog', 'toloth', 'neder', 'pae', 'laew', 'mîn', 'dae', 'ennas', 'se', 'imbe'}
 NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
@@ -55,6 +56,12 @@ for f in files:
             if m.group(1) == 'i' and m.group(2) in PLURAL_OK:
                 continue  # plural article 'i' + plural noun has no soft mutation
             print(f"{f}\tbase\t{m.group(0)}")
+        # Singular verbs with a long vowel (tôl, cên, tîr...) right after a noun.
+        if not line.startswith('#'):
+            for m in re.finditer(r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[^\s,.:;]*[âêîôû][^\s,.:;]*)", line):
+                if m.group(1).lower() in GEN_SKIP_PREV | NUMS or m.group(2).lower() in ('trî', 'tâd', 'tîw'):
+                    continue
+                print(f"{f}\tverb3?\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

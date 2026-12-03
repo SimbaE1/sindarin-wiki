@@ -20,7 +20,7 @@ words:
   - [lhôn, sound, A, ""]
 ---
 
-**Gwae** gwelu i nôr. Anor ora i 'welu. Gwelu vorn eria, a 'welu ring tôl. Se i 'wae.
+**Gwae** gwelu i nôr. Anor ora i 'welu. Gwelu vorn eria, a 'welu ring dôl. Se i 'wae.
 
 ## Sûl ah Alagos
 

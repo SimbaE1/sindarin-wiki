@@ -224,6 +224,7 @@
   tag: A
   note: pollen sense used here
   pages:
+  - ast
   - dor-parch
   - loth
   - niw
@@ -398,6 +399,7 @@
   note: pl. cent → gent (object)
   pages:
   - gil
+  - gonoded
   - ithil
   - nen
 - sindarin: car-
@@ -793,6 +795,7 @@
   tag: A
   note: ''
   pages:
+  - ast
   - falas
 - sindarin: falf
   english: wave, foam
@@ -1009,6 +1012,12 @@
   note: Fiona Jallings
   pages:
   - loss
+- sindarin: gobeth
+  english: dictionary, word list
+  tag: N
+  note: ''
+  pages:
+  - peth
 - sindarin: golf
   english: branch
   tag: A
@@ -1043,10 +1052,11 @@
   - agladvalt
   - gonodaud
 - sindarin: gonoded
-  english: counting, mathematics
+  english: counting, reckoning; mathematics
   tag: A
   note: David Salo
   pages:
+  - gonoded
   - greece
   - gwanod
 - sindarin: gûr
@@ -1087,6 +1097,7 @@
   note: pl. gwenyd
   pages:
   - gonodaud
+  - gonoded
   - gwanod
 - sindarin: gwath
   english: shadow
@@ -1361,6 +1372,7 @@
   note: ''
   pages:
   - gonodaud
+  - gonoded
   - greece
 - sindarin: ista-
   english: to know
@@ -1886,6 +1898,7 @@
   tag: A
   note: ''
   pages:
+  - gonoded
   - naur
 - sindarin: nella-
   english: to reflect
@@ -2208,6 +2221,7 @@
   note: pl. pith → a bith
   pages:
   - linnas
+  - peth
   - teithad
 - sindarin: pruin
   english: charcoal

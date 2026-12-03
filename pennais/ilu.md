@@ -29,7 +29,7 @@ Anor gil erui mi elchith veleg. Mi elchith vín, laew meneg meneg meneg gil. Mi 
 
 ## Calad o Giliath Chaer
 
-I galad nôr dae lim. Ach Ilu dae veleg: calad o giliath chaer tôl na Amar ab laew în. Io cenif ñil chaer, cenif i galad iaur.
+I galad nôr dae lim. Ach Ilu dae veleg: calad o giliath chaer dôl na Amar ab laew în. Io cenif ñil chaer, cenif i galad iaur.
 
 ## Ilu Iaur
 
