@@ -266,6 +266,7 @@
   - amar
   - nestad
   - noss
+  - ram
 - sindarin: beriad
   english: vaccine (lit. 'protecting')
   tag: C
@@ -610,6 +611,7 @@
   tag: E
   note: Gnomish; i dhrogol
   pages:
+  - noriod
   - norn
 - sindarin: dû
   english: night, darkness
@@ -1088,6 +1090,12 @@
   pages:
   - gelaidh-iaur
   - orod
+- sindarin: hammad
+  english: clothing
+  tag: A
+  note: object → chammad
+  pages:
+  - hammad
 - sindarin: harad
   english: south
   tag: A
@@ -1825,6 +1833,7 @@
   note: 3sg nôr
   pages:
   - gwae
+  - noriod
   - roch
 - sindarin: norad
   english: running
@@ -1837,6 +1846,7 @@
   tag: N
   note: Luinyelle
   pages:
+  - noriod
   - norn
   - rad
 - sindarin: norn
@@ -1954,6 +1964,7 @@
   pages:
   - naur
   - naurorod
+  - noriod
   - thuiol
 - sindarin: pad-
   english: to walk
@@ -2096,6 +2107,7 @@
   note: pl. rem
   pages:
   - bar
+  - ram
 - sindarin: randir
   english: planet (lit. 'wanderer')
   tag: C
@@ -2470,6 +2482,7 @@
   note: → doba (after subject)
   pages:
   - gaearon
+  - hammad
   - loss
   - naurorod
 - sindarin: tobas
