@@ -313,6 +313,12 @@
   pages:
   - cair
   - gaearon
+- sindarin: cair roval
+  english: airplane (lit. 'winged ship')
+  tag: C
+  note: mi gair roval
+  pages:
+  - rad
 - sindarin: calad
   english: light
   tag: A
@@ -1145,6 +1151,7 @@
   note: ''
   pages:
   - eiliant
+  - rad
 - sindarin: iau
   english: grain, corn
   tag: A

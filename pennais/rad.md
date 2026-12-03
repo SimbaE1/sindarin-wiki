@@ -13,7 +13,9 @@ facts:
 words:
   - [râd, "path, road", A, ""]
   - [noriod, "car", N, "Luinyelle"]
-  - [sîr, river, A, ""]
+  - [sîr, river, A, "or + soft → or hîr"]
+  - [ianu, bridge, A, ""]
+  - [cair roval, "airplane (lit. 'winged ship')", C, "mi gair roval"]
 ---
 
 **Râd**: nôr i reniar Edain ennas.
@@ -30,6 +32,14 @@ Edain Rome agorer laew râd o gond: os 80 000 km.
 
 Hí, laew noriod reniar or râd.
 
+## Ianu
+
+Io sîr or râd, Edain gerir ianu. Ianu: râd or nen.
+
+## Râd mi Venel
+
+Hí, Edain reniar mi venel mi gair roval.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -43,4 +53,10 @@ The people of Rome made many roads of stone: about 80,000 km.
 
 ### Cars
 Now many cars travel on roads.
+
+### Bridge
+When a river is on the road, people make a bridge. A bridge: a road over water.
+
+### Roads in the sky
+Now people travel in the sky in winged ships (airplanes).
 </details>

@@ -38,6 +38,14 @@ Hîn 'eliar lam o adar ah emel.
 
 J.R.R. Tolkien agor Sindarin a Quenya. Hí, laew Edain bedir a deithar Sindarin Gîw.
 
+## Lem Velig
+
+Lam i bedir laew Edain: Mandarin. Lem velig egil: Ingles, Hindi, Spanish.
+
+## Lem Firiol
+
+Laew lem firir: hîn ú-'eliar i lam.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -51,4 +59,10 @@ Children learn language from father and mother.
 
 ### The Elvish language
 J.R.R. Tolkien made Sindarin and Quenya. Now many people speak and write Neo-Sindarin.
+
+### Great languages
+The language that many people speak: Mandarin. Other great languages: English, Hindi, Spanish.
+
+### Dying languages
+Many languages die: children do not learn the language.
 </details>

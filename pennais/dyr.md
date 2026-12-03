@@ -31,6 +31,18 @@ Os 300 000 000 în nui hí, dŷr bain mîn dôr veleg: Pangaea.
 
 India renia na Asia, a Himalaya 'ala.
 
+## Dŷr a Gaearon
+
+Gaearon doba hath veleg Amar; dŷr i sath egel.
+
+## I Nôr Veleg
+
+Asia i nôr veleg mi Amar. Australia i nôr vîw.
+
+## Antarctica
+
+Heleg doba Antarctica. Ennas, Edain ú-guiar.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -44,4 +56,13 @@ About 300,000,000 years before now, all lands were one great land: Pangaea.
 
 ### Mountains
 India wanders to Asia, and the Himalaya grows.
+
+### Lands and ocean
+The ocean covers a great part of Earth; the lands are the other part.
+
+### The great land
+Asia is the great land on Earth. Australia is the small land.
+
+### Antarctica
+Ice covers Antarctica. There, people do not live.
 </details>

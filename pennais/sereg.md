@@ -35,6 +35,14 @@ Sereg caran trî ang. Ang mi hereg gôl i 'welu.
 
 Io sereg ú-hiria, rhond fîr. Athor anna hereg o adan na adan egel.
 
+## Sereg mi Rhond
+
+Mi rhond adan, os 5 litr sereg.
+
+## Sereg a Paw
+
+Sereg gôl i 'welu, ach sereg gôl baw na rhond bân. Athor dîr i hereg an ista i baw.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -48,4 +56,10 @@ Blood is red through iron. The iron in the blood carries the air.
 
 ### Without blood
 When blood does not flow, the body dies. A doctor gives blood from one person to another person.
+
+### Blood in the body
+In the body of a person, there are about 5 litres of blood.
+
+### Blood and sickness
+Blood carries the air, but blood carries sickness to the whole body. A doctor looks at the blood to know the sickness.
 </details>
