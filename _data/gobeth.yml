@@ -100,6 +100,7 @@
   note: '+ nasal: a ngalas ''for plants'''
   pages:
   - naurorod
+  - pant
 - sindarin: anann
   english: long (time)
   tag: A
@@ -332,9 +333,10 @@
 - sindarin: celeb
   english: silver
   tag: A
-  note: ''
+  note: a + soft → a geleb
   pages:
   - malt
+  - pant
 - sindarin: celeth
   english: stream
   tag: A
@@ -615,6 +617,7 @@
   pages:
   - draug
   - hal
+  - muig
 - sindarin: fend
   english: door
   tag: A
@@ -921,6 +924,7 @@
   note: pl. hirir → chirir
   pages:
   - ang
+  - rem-amar
 - sindarin: hortha-
   english: to drive, urge on
   tag: A
@@ -1129,6 +1133,7 @@
   tag: A
   note: ''
   pages:
+  - muig
   - roch
 - sindarin: lith
   english: ash
@@ -1273,6 +1278,12 @@
   note: ''
   pages:
   - bas
+- sindarin: mel-
+  english: to love
+  tag: A
+  note: pl. melir → velir
+  pages:
+  - muig
 - sindarin: mellon
   english: friend
   tag: A
@@ -1344,6 +1355,7 @@
   note: Fiona Jallings
   pages:
   - hen
+  - muig
 - sindarin: nab-
   english: to take, grab
   tag: E
@@ -1604,6 +1616,7 @@
   pages:
   - ithil
   - malt
+  - pant
 - sindarin: parch
   english: dry
   tag: A
@@ -1642,6 +1655,7 @@
   pages:
   - gonodaud
   - lam
+  - rem-amar
 - sindarin: pen
   english: without
   tag: A
@@ -1706,12 +1720,14 @@
   note: Noldorin
   pages:
   - gonodaud
+  - rem-amar
 - sindarin: Rem Amar
   english: the Internet (lit. 'Earth-net')
   tag: C
   note: ''
   pages:
   - gonodaud
+  - rem-amar
 - sindarin: renia-
   english: to wander, travel
   tag: E
@@ -1983,9 +1999,10 @@
 - sindarin: tinc
   english: metal
   tag: E
-  note: ''
+  note: pen + soft → pen dinc
   pages:
   - malt
+  - pant
 - sindarin: tiniath
   english: constellation, star cluster
   tag: N
@@ -2051,6 +2068,7 @@
   note: David Salo (marked uncertain by Eldamo)
   pages:
   - agladvalt
+  - rem-amar
 - sindarin: ylin
   english: liquid
   tag: N

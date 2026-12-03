@@ -33,7 +33,7 @@ Mi dhû, droeg nallar. Droeg mith, berain a vyrn.
 
 ## Droeg a Chui
 
-Hui pân telir o droeg. O lû anann, hui guiar mi mair Edain.
+Hui bain delir o droeg. O lû anann, hui guiar mi mair Edain.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

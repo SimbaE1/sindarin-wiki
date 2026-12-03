@@ -42,7 +42,7 @@ Io nen ring, heleg. Io nen born, fanu. Nen, heleg a fanu: mîn nad mi neledh cen
 
 ## I Gor Nen
 
-Anor ora i nen mi 'aear, ah i nen eria na venel. Mi venel, i nen gâr fain. O fain, ross dhanna na Amar. I nen siria mi sîr na 'aear, ah i nen aderia.
+Anor ora i nen mi 'aear, ah i nen eria na venel. Mi venel, i nen gâr fain. O fain, ross dhanna na Amar. I nen hiria mi hîr na 'aear, ah i nen aderia.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
