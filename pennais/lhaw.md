@@ -24,7 +24,7 @@ Hû lasta dae vae. Muig lasta dae vae.
 
 ## Lhaw ah Ind
 
-Lhôn dôl mi law, ah i lhaw annar ist na ind.
+Lhôn dôl mi lhaw, ah i lhaw annar ist na ind.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

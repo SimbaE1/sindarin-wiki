@@ -212,6 +212,7 @@
   tag: A
   note: pollen sense used here
   pages:
+  - dor-parch
   - loth
   - niw
 - sindarin: athae
@@ -621,6 +622,7 @@
   note: '[nd-]'
   pages:
   - bas
+  - dor-parch
   - dyr
   - edain
   - ross
@@ -652,6 +654,12 @@
   pages:
   - nil
   - sir
+- sindarin: ech
+  english: spine, thorn
+  tag: A
+  note: pl. aech
+  pages:
+  - meril
 - sindarin: echad-
   english: to shape, make
   tag: A
@@ -1058,6 +1066,7 @@
   - egypt
   - greece
   - linnas
+  - maya
   - rome
 - sindarin: gwanod
   english: number
@@ -1367,6 +1376,7 @@
   pages:
   - gonodaud
   - gwanod
+  - maya
 - sindarin: laer
   english: summer
   tag: A
@@ -1449,7 +1459,7 @@
 - sindarin: lhaw
   english: ears (pair)
   tag: A
-  note: mi + soft → mi law
+  note: mi + soft → mi lhaw
   pages:
   - lhaw
   - lhon
@@ -1719,6 +1729,12 @@
   note: na + soft → na venel
   pages:
   - nen
+- sindarin: meril
+  english: rose
+  tag: A
+  note: ''
+  pages:
+  - meril
 - sindarin: methed
   english: end
   tag: A
@@ -2103,6 +2119,7 @@
   tag: A
   note: ''
   pages:
+  - dor-parch
   - ross
 - sindarin: parf
   english: book; paper
@@ -2454,6 +2471,7 @@
   - egypt
   - greece
   - lam
+  - maya
   - teithad
 - sindarin: thaes
   english: attraction, pull
@@ -2653,6 +2671,7 @@
   tag: A
   note: mi + soft → mi doss
   pages:
+  - meril
   - toss
 - sindarin: tuilinn
   english: swallow (bird)

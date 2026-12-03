@@ -12,7 +12,7 @@ facts:
   - [Nôr trî, "gwelu, nen, gond"]
 words:
   - [lhôn, sound, A, "pl. lhuin"]
-  - [lhaw, "ears (pair)", A, "mi + soft → mi law"]
+  - [lhaw, "ears (pair)", A, "mi + soft → mi lhaw"]
   - [felf, wave, N, ""]
   - [orchal, high, A, ""]
   - [tofn, "deep, low", A, ""]
@@ -30,7 +30,7 @@ Lhôn nôr lim, ach calad nôr dae lim. Cenif aglad, a lastof lhôn ab lû.
 
 ## Lhaw
 
-Lhôn dôl mi law, ah i lhaw annar ist na ind.
+Lhôn dôl mi lhaw, ah i lhaw annar ist na ind.
 
 ## Lhôn Orchal a Lhôn Tofn
 
