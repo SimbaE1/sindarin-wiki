@@ -21,7 +21,7 @@ words:
 
 ## Galas a Levain
 
-Galas gâr math o galad Anor; levain vedir 'alas egor levain egil.
+Galas gâr vath o galad Anor; levain vedir 'alas egor levain egil.
 
 ## Mi Nen, mi Nôr, mi Venel
 

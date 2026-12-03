@@ -89,3 +89,8 @@ details.en h3 { font-size: 1.1rem; margin: 1rem 0 0.3rem; }
 
 .related ul{columns:2;padding-left:1.2em}
 .related li{margin:.15em 0}
+
+.featured{border:1px solid var(--line);border-left:4px solid var(--accent,#3d6b45);padding:.6em 1em;margin:1em 0;border-radius:4px}
+.featured-label{margin:0 0 .3em;font-size:.9em;opacity:.85}
+.featured p{margin:.2em 0}
+.featured-icon{font-size:1.4em;vertical-align:middle}

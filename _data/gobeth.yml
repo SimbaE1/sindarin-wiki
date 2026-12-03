@@ -499,11 +499,12 @@
   - levain
   - naur
 - sindarin: dartha-
-  english: to remain, wait
+  english: to stay, remain
   tag: A
   note: avo + soft → avo dhartho
   pages:
   - aglad
+  - hith
   - hun
   - orod
 - sindarin: doll
@@ -512,6 +513,7 @@
   note: mi + soft → mi dhol
   pages:
   - hen
+  - rhond
 - sindarin: dôr
   english: land
   tag: A
@@ -927,6 +929,7 @@
   note: ''
   pages:
   - hen
+  - hith
 - sindarin: haer
   english: far, remote
   tag: A
@@ -1001,6 +1004,12 @@
   - ang
   - math
   - rem-amar
+- sindarin: hîth
+  english: mist, fog
+  tag: A
+  note: ''
+  pages:
+  - hith
 - sindarin: hortha-
   english: to drive, urge on
   tag: A
@@ -1095,6 +1104,7 @@
   pages:
   - hen
   - hun
+  - rhond
 - sindarin: io
   english: when
   tag: N
@@ -1145,6 +1155,7 @@
   note: pl. lem
   pages:
   - lam
+  - rhond
 - sindarin: langan
   english: lute, guitar
   tag: N
@@ -1185,6 +1196,13 @@
   note: pl. lebid
   pages:
   - gwanod
+  - mab
+- sindarin: leben
+  english: five
+  tag: A
+  note: ''
+  pages:
+  - mab
 - sindarin: lhaew
   english: sick
   tag: A
@@ -1322,12 +1340,15 @@
   note: ''
   pages:
   - lur
+  - rhond
 - sindarin: mâb
   english: hand
   tag: A
   note: mi + soft → mi vâb
   pages:
   - gonodaud
+  - mab
+  - rhond
 - sindarin: mad-
   english: to eat
   tag: A
@@ -1884,6 +1905,7 @@
   note: rhond bân 'the whole body'
   pages:
   - hun
+  - rhond
   - sereg
 - sindarin: rîn
   english: (crowned) queen
@@ -2006,6 +2028,7 @@
   note: pen + soft → pen dâl
   pages:
   - lhug
+  - rhond
 - sindarin: talion
   english: strong
   tag: A

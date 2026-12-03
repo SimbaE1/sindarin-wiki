@@ -23,7 +23,7 @@ words:
 
 ## Math o Anor
 
-Math bân dôl o Anor: galas gâr math trî anorgared.
+Math bân dôl o Anor: galas gâr vath trî anorgared.
 
 ## Edain a Math
 
@@ -35,7 +35,7 @@ Mi naur, Edain gerir aes. Aes ú-lhaew.
 
 ## Math a Rhond
 
-Rhond aníra math. Pen math, rhond lhaew a fîr.
+Rhond aníra vath. Pen math, rhond lhaew a fîr.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
