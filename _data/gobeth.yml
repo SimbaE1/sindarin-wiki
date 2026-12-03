@@ -199,6 +199,7 @@
   tag: A
   note: pl. erain
   pages:
+  - egypt
   - orod
 - sindarin: ast
   english: dust; pollen
@@ -420,6 +421,7 @@
   note: → i gef
   pages:
   - amar
+  - egypt
   - galadh
   - lhug
   - math
@@ -937,6 +939,7 @@
   note: → 'lass (object)
   pages:
   - linnas
+  - nir
 - sindarin: glî
   english: honey; nectar
   tag: A
@@ -1023,6 +1026,7 @@
   note: mi + soft → mi 'waith
   pages:
   - draug
+  - egypt
   - linnas
 - sindarin: gwanod
   english: number
@@ -1743,6 +1747,12 @@
   pages:
   - lungthaes
   - nen
+- sindarin: naeth
+  english: woe, grief
+  tag: A
+  note: ''
+  pages:
+  - nir
 - sindarin: nail
   english: third
   tag: A
@@ -1783,6 +1793,12 @@
   note: gerund of nedia-
   pages:
   - gwanod
+- sindarin: nêl
+  english: tooth
+  tag: A
+  note: pl. nelig
+  pages:
+  - nelig
 - sindarin: neledh
   english: three
   tag: A
@@ -1827,6 +1843,7 @@
   note: ''
   pages:
   - linnas
+  - nir
 - sindarin: nîw
   english: bee
   tag: E
@@ -2236,6 +2253,7 @@
   tag: A
   note: trî + soft → trî halab
   pages:
+  - egypt
   - nestad
 - sindarin: sath
   english: part
@@ -2357,8 +2375,9 @@
 - sindarin: têw
   english: letter, sign
   tag: A
-  note: pl. tîw
+  note: pl. tîw; mi + soft → mi dîw
   pages:
+  - egypt
   - lam
   - teithad
 - sindarin: thaes
@@ -2393,6 +2412,7 @@
   - ang
   - gond
   - mir
+  - nelig
 - sindarin: theinas
   english: law, rule
   tag: N
