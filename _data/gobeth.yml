@@ -567,6 +567,12 @@
   note: → dhanna (after subject)
   pages:
   - calad
+- sindarin: dannad
+  english: falling, setting
+  tag: A
+  note: gerund of danna-
+  pages:
+  - tinnu
 - sindarin: dartha-
   english: to stay, remain
   tag: A
@@ -734,11 +740,18 @@
   - aew
   - ethuil
   - lui-in
+- sindarin: falas
+  english: beach, shore
+  tag: A
+  note: ''
+  pages:
+  - falas
 - sindarin: falf
   english: wave, foam
   tag: A
   note: pl. felf
   pages:
+  - falas
   - gaearon
 - sindarin: fân
   english: cloud
@@ -1240,6 +1253,7 @@
   note: ''
   pages:
   - gwath
+  - tinnu
 - sindarin: în
   english: year
   tag: A
@@ -1338,6 +1352,7 @@
   pages:
   - gaearon
   - ithil
+  - laud
 - sindarin: lavan
   english: animal
   tag: A
@@ -2326,6 +2341,7 @@
   note: Hialmr
   pages:
   - ithil
+  - laud
   - lungthaes
 - sindarin: thag-
   english: to draw, pull
@@ -2333,6 +2349,7 @@
   note: Hialmr
   pages:
   - ithil
+  - laud
   - lungthaes
 - sindarin: thalion
   english: strong
@@ -2434,6 +2451,12 @@
   note: Paul Strack
   pages:
   - gil
+- sindarin: tinnu
+  english: dusk, twilight
+  tag: A
+  note: mi + soft → mi dinnu
+  pages:
+  - tinnu
 - sindarin: tir-
   english: to watch, look at
   tag: A
@@ -2483,6 +2506,7 @@
   note: pl. tolir → dolir
   pages:
   - ethuil
+  - falas
   - fend
   - lhyg-iaur
 - sindarin: toloth
@@ -2504,6 +2528,12 @@
   note: mi + soft → mi doss
   pages:
   - toss
+- sindarin: uial
+  english: twilight
+  tag: A
+  note: ''
+  pages:
+  - tinnu
 - sindarin: uil-
   english: to rain
   tag: E
