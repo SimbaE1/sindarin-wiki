@@ -1,0 +1,55 @@
+# Parf Ist — working guide for Claude
+
+A Jekyll site on GitHub Pages: a small encyclopedia written in Neo-Sindarin about general real-world topics. Language rules are in `style-guide.md` (served at `/paethas/`). **Read it before writing or editing any Sindarin.** This file covers process.
+
+## Writing an article
+
+1. **Pick the vocabulary first.** Look each concept up in this order and stop at the first hit:
+   1. `_data/gobeth.yml` (words this wiki already uses; stay consistent)
+   2. Eldamo Neo-Sindarin vocabulary: https://eldamo.org/content/vocabulary-indexes/vocabulary-words-ns.html
+   3. Eldamo neologism indexes: https://eldamo.org/content/neologism-indexes/neologisms-ns.html
+   4. Coin a word following style-guide §9.1 and tag it **C**.
+2. **Write the English first**, in short encyclopedic sentences, then translate sentence by sentence. Rephrase the English when Sindarin lacks a construction (no "is", no "have", no passive voice).
+3. **Run the mutation check** on every sentence:
+   - article *i* / *in*; relative *i*
+   - adjective after noun
+   - direct object after verb
+   - verb directly after a noun subject (Eldamo 2026 rule)
+   - prepositions (*mi na or trî ab pen sui a* soft; *an* nasal; *o os egor* none)
+   - predicate after an omitted "is": **no** mutation
+   - historically nasal words: *bâr* [mb], *dôr* [nd], *gil* [ñ]
+4. **Plural agreement**: plural subject → *-r* verb, plural adjective.
+5. **Tag new words** in the article's `words:` front matter and add any new ones to `_data/gobeth.yml`.
+6. **The English translation must match the Sindarin**, meaning for meaning. Don't let it smooth over what the Sindarin actually says.
+
+## Article front matter
+
+```yaml
+layout: article
+title: Anor              # Sindarin title
+english: The Sun
+icon: "☀️"
+category: Menel          # Menel | Amar a Gaear | Galas | Levain | Rhond | Curu a Ist
+level: tithen            # tithen (simple) | beleg (advanced)
+facts:                   # infobox rows: [Sindarin label, value]
+  - [Eneth, Anor]
+words:                   # [sindarin, english, tag A/E/N/C/?, note]
+  - [gil, star, A, "[ñ-]"]
+```
+
+Body: Sindarin in markdown, then a `<details class="en" markdown="1">` block holding the English translation.
+
+## Known weak points (be careful)
+
+- Numeral placement (we put numbers before nouns; this is a house choice).
+- Prepositions' mutations other than *na, mi, an* are inferred, not attested.
+- *sui* "as, like" (attested in Tolkien's Sindarin Lord's Prayer), *nad* "thing" (?), *eneth* "name" (?).
+- No real word for "have", "become", "because". Rephrase instead.
+
+## Local preview
+
+`bundle exec jekyll serve` if Ruby/Jekyll is installed; otherwise push and check GitHub Pages.
+
+## Disclaimers that must stay
+
+The footer and About page say: written by Claude (AI), not reviewed by a fluent Sindarin writer, not affiliated with Wikipedia/Wikimedia or the Tolkien Estate. Keep them.

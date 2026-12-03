@@ -1,0 +1,68 @@
+---
+layout: article
+title: Linnas
+english: Music
+permalink: /pennais/linnas/
+icon: "🎵"
+category: Curu a Ist
+level: beleg
+order: 19
+facts:
+  - [Mi Ingles, Music]
+  - [Dôl o, "glim, goed linnas"]
+  - [Goed, "cungan, langan, semp"]
+words:
+  - [linnas, music, N, "lind + -as"]
+  - [maenas, "craft, art", A, ""]
+  - [lhôn, sound, A, "pl. lhuin"]
+  - [glim, voice, "?", ""]
+  - [gaud, "device, instrument", A, "pl. goed"]
+  - [gwaith, "a people", A, "gwaith bân 'every people'"]
+  - [orchal, high, A, ""]
+  - [tofn, "low, deep", A, ""]
+  - [anann, long, A, ""]
+  - [thent, short, A, ""]
+  - [lind, song, A, ""]
+  - [peth, word, A, "pl. pith → a bith"]
+  - [cungan, "harp, bowed instrument", N, Elaran]
+  - [langan, "lute, guitar", N, "Vyacheslav Stepanov"]
+  - [semp, "flute, pipe", N, "Fiona Jallings"]
+  - [glass, joy, A, "→ 'lass (object)"]
+  - [nîr, tears, A, ""]
+---
+
+**Linnas** maenas lhôn. Linnas dôl o glim, egor o goed linnas. Gwaith bân mi Amar gâr linnas.
+
+## Lhôn
+
+Mi linnas, lhôn orchal a lhôn tofn, lhôn anann a lhôn thent.
+
+## Lind
+
+Lind: linnas a bith.
+
+## Goed Linnas
+
+Laew goed linnas: cungan, langan, semp, a laew goed egil.
+
+## Linnas ah Edain
+
+Linnas anna 'lass a nîr.
+
+<details class="en" markdown="1">
+<summary>English translation</summary>
+
+**Music** is the art of sound. Music comes from the voice, or from musical instruments. Every people on Earth makes music.
+
+### Sound
+In music, there is high sound and low sound, long sound and short sound.
+
+### Song
+A song: music and words.
+
+### Musical instruments
+There are many musical instruments: the harp, the lute, the flute, and many other instruments.
+
+### Music and people
+Music gives joy and tears.
+</details>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sjn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}{% if page.english %} ({{ page.english }}){% endif %} · Parf Ist</title>
+  <meta name="description" content="Parf Ist, a small encyclopedia written in Neo-Sindarin (fan project, AI-drafted).">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="mark">✦</span>
+      <span><strong>Parf Ist</strong><em>i barf ist mi Lam Edhellen</em></span>
+    </a>
+  </header>
+  <div class="wrap">
+    <nav class="side">
+      <ul>
+        <li><a href="{{ '/' | relative_url }}">Annon <small>Main page</small></a></li>
+        <li><a href="{{ '/pennais/' | relative_url }}">Pennais <small>All articles</small></a></li>
+        <li><a href="{{ '/gobeth/' | relative_url }}">Gobeth <small>Word list</small></a></li>
+        <li><a href="{{ '/paethas/' | relative_url }}">Paethas <small>Style guide</small></a></li>
+        <li><a href="{{ '/os-i-pharf/' | relative_url }}">Os i Pharf <small>About</small></a></li>
+      </ul>
+    </nav>
+    <main class="content">
+      {{ content }}
+    </main>
+  </div>
+  <footer class="foot">
+    <p><strong>Parf Ist</strong> is a fan language project. The Neo-Sindarin text was drafted by Claude (an AI) and has <strong>not been reviewed by a fluent Sindarin writer</strong>. It will contain mistakes. It has no connection to Wikipedia, the Wikimedia Foundation, or the Tolkien Estate. Grammar and vocabulary are based on <a href="https://eldamo.org">Eldamo</a>; see the <a href="{{ '/paethas/' | relative_url }}">style guide</a>.</p>
+  </footer>
+</body>
+</html>

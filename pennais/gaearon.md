@@ -1,0 +1,55 @@
+---
+layout: article
+title: Gaearon
+english: Ocean
+permalink: /pennais/gaearon/
+icon: "🌊"
+category: Amar a Gaear
+level: tithen
+order: 8
+facts:
+  - [Mi Ingles, Ocean]
+  - [Nen, "sing (salt)"]
+  - [Nûr, "11 000 m"]
+words:
+  - [gaearon, "ocean, great sea", A, "→ i 'aearon"]
+  - [gaear, sea, A, ""]
+  - [toba-, "to cover, roof over", A, "→ doba (after subject)"]
+  - [sath, part, N, "Elaran; object → hath"]
+  - [sing, salt, E, ""]
+  - [nûr, deep, A, ""]
+  - [gwae, wind, A, ""]
+  - [falf, "wave, foam", A, "pl. felf"]
+  - [laud, tide, E, ""]
+  - [hâl, fish, A, "pl. hail"]
+  - [cair, ship, A, "mi + soft → mi gair"]
+---
+
+**Gaearon** gaear veleg. Gaearon doba hath veleg Amar. Sing mi nen gaearon.
+
+## Felf a Laud
+
+Gwae gâr felf. Ithil thâg i 'aearon; i thaes gâr i laud.
+
+## Cuil mi 'Aearon
+
+Laew levain guiar mi 'aearon: hail a levain velig. I 'aearon nûr, ah i nen ring a vorn.
+
+## Edain or i 'Aearon
+
+Edain reniar or i 'aearon mi gair.
+
+<details class="en" markdown="1">
+<summary>English translation</summary>
+
+**The ocean** is a great sea. The ocean covers a large part of Earth. Salt is in the water of the ocean.
+
+### Waves and tide
+Wind makes waves. The Moon pulls the ocean; the pull makes the tide.
+
+### Life in the ocean
+Many animals live in the ocean: fish and great animals. The ocean is deep, and the water is cold and dark.
+
+### People on the ocean
+People travel over the ocean in ships.
+</details>

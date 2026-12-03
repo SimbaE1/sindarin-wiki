@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<article class="article">
+  <p class="crumb">{{ page.category }} · {% if page.level == "beleg" %}Pennas veleg <small>(advanced)</small>{% else %}Pennas dithen <small>(simple)</small>{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="english-title">{{ page.english }}</p>
+
+  <aside class="infobox">
+    <div class="ib-icon" aria-hidden="true">{{ page.icon }}</div>
+    <div class="ib-title">{{ page.title }}</div>
+    {% if page.facts %}
+    <table>
+      {% for f in page.facts %}<tr><th>{{ f[0] }}</th><td>{{ f[1] }}</td></tr>{% endfor %}
+    </table>
+    {% endif %}
+  </aside>
+
+  <div class="body">
+    {{ content }}
+  </div>
+
+  {% if page.words %}
+  <section class="words">
+    <h2>Pith <small>— Words in this article</small></h2>
+    <table>
+      <thead><tr><th>Sindarin</th><th>English</th><th>Source</th><th>Note</th></tr></thead>
+      <tbody>
+      {% for w in page.words %}
+        <tr><td lang="sjn"><em>{{ w[0] }}</em></td><td>{{ w[1] }}</td><td><span class="tag tag-{{ w[2] | replace: '?', 'q' }}" title="{% case w[2] %}{% when 'A' %}Attested (Tolkien){% when 'E' %}Adapted from Tolkien's early writings{% when 'N' %}Community neologism{% when 'C' %}Coined in this wiki{% else %}Uncertain meaning{% endcase %}">{{ w[2] }}</span></td><td>{{ w[3] }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="legend"><span class="tag tag-A">A</span> attested · <span class="tag tag-E">E</span> early Tolkien, adapted · <span class="tag tag-N">N</span> community neologism · <span class="tag tag-C">C</span> coined here · <span class="tag tag-q">?</span> uncertain meaning</p>
+  </section>
+  {% endif %}
+</article>

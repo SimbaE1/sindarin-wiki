@@ -1,0 +1,18 @@
+title: Parf Ist
+description: A small encyclopedia written in Neo-Sindarin.
+lang: sjn
+baseurl: /sindarin-wiki
+markdown: kramdown
+kramdown:
+  parse_block_html: true
+exclude:
+  - CLAUDE.md
+  - README.md
+  - scripts
+categories_order:
+  - [Menel, Sky]
+  - [Amar a Gaear, Earth and Sea]
+  - [Galas, Plants]
+  - [Levain, Animals]
+  - [Rhond, The Body]
+  - [Curu a Ist, Craft and Knowledge]
