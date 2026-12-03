@@ -25,6 +25,10 @@ Laew ceraid 'alar na lond.
 
 Lond veleg mi Amar: Shanghai.
 
+## Lond a Hîr
+
+Laew lond na hîr veleg.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +39,7 @@ Many cities grow by a harbour.
 
 ### The great harbour
 The great harbour on Earth: Shanghai.
+
+### Harbour and river
+Many harbours are by a great river.
 </details>

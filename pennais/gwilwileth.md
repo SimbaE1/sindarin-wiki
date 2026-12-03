@@ -25,6 +25,10 @@ Gwilwileth vâd 'lî o lyth. Gwilwileth: laew crui.
 
 Gwilwileth Monarch renia 4000 km.
 
+## Gwilwileth Gîw
+
+Gwilwileth 'ala o lavan mîw ah anann (caterpillar).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +39,7 @@ A butterfly eats nectar from flowers. Butterflies: many colours.
 
 ### Monarch
 The Monarch butterfly travels 4000 km.
+
+### The new butterfly
+A butterfly grows from a small and long animal (caterpillar).
 </details>

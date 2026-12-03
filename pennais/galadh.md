@@ -35,7 +35,7 @@ words:
 
 ## Saith Galadh
 
-Mi galadh: thond, golf, lais, lyth ah iâf.
+Mi 'aladh: thond, golf, lais, lyth ah iâf.
 
 I thynd degir nen o cef. I lais nebir galad Anor. O nen, gwelu a galad, i lais gerir vath i 'aladh. Se [Anorgared](../anorgared/).
 

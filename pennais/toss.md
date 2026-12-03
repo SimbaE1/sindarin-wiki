@@ -24,6 +24,10 @@ Laew toss gerir lyth ah iâf.
 
 Aewin gerir aedh mi doss.
 
+## Toss mi Amar
+
+Mi nôr parch, laew toss.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -34,4 +38,7 @@ Many bushes make flowers and fruit.
 
 ### Bushes and animals
 Birds make nests in a bush.
+
+### Bushes on Earth
+In dry land, there are many bushes.
 </details>

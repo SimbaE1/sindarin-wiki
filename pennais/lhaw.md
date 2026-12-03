@@ -22,6 +22,10 @@ words:
 
 Hû lasta dae vae. Muig lasta dae vae.
 
+## Lhaw ah Ind
+
+Lhôn dôl mi law, ah i lhaw annar ist na ind.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +33,7 @@ Hû lasta dae vae. Muig lasta dae vae.
 
 ### The ears of animals
 A dog hears very well. A cat hears very well.
+
+### Ears and mind
+Sound comes into the ears, and the ears give knowledge to the mind.
 </details>
