@@ -169,6 +169,12 @@
   pages:
   - hun
   - nestad
+- sindarin: aur
+  english: day, morning
+  tag: A
+  note: ''
+  pages:
+  - aur
 - sindarin: balt
   english: force
   tag: A
@@ -281,6 +287,12 @@
   note: pl. celin; i galen 'the green' (chlorophyll)
   pages:
   - anorgared
+- sindarin: canad
+  english: four
+  tag: A
+  note: a + soft → a ganad
+  pages:
+  - aur
 - sindarin: cant
   english: shape, form
   tag: A
@@ -330,6 +342,7 @@
   pages:
   - amar
   - galadh
+  - lhug
 - sindarin: celeb
   english: silver
   tag: A
@@ -489,8 +502,9 @@
 - sindarin: dû
   english: night, darkness
   tag: A
-  note: mi + soft → mi dhû
+  note: a + soft → a dhû
   pages:
+  - aur
   - calad
   - draug
 - sindarin: duin
@@ -576,6 +590,12 @@
   note: Ambar Eldaron
   pages:
   - naur
+- sindarin: es-
+  english: to name, call
+  tag: A
+  note: pl. estar
+  pages:
+  - rendir
 - sindarin: esta-
   english: to name, call
   tag: A
@@ -610,6 +630,7 @@
   - anor
   - anorgared
   - nen
+  - rendir
 - sindarin: fara-
   english: to hunt
   tag: A
@@ -1103,11 +1124,18 @@
   pages:
   - gwae
   - linnas
+- sindarin: lhûg
+  english: snake, serpent
+  tag: A
+  note: pl. lhŷg; also 'dragon'
+  pages:
+  - lhug
 - sindarin: lim
   english: quick, quickly
   tag: A
   note: ''
   pages:
+  - lhug
   - roch
 - sindarin: lind
   english: song
@@ -1374,9 +1402,10 @@
 - sindarin: nail
   english: third
   tag: A
-  note: ''
+  note: 'after noun, soft: i randir nail'
   pages:
   - amar
+  - rendir
 - sindarin: nalla-
   english: to cry (out)
   tag: A
@@ -1545,6 +1574,7 @@
   tag: N
   note: Elaran, Hialmr; pl. orith
   pages:
+  - aur
   - lur
 - sindarin: orf
   english: apple
@@ -1666,8 +1696,9 @@
 - sindarin: perin
   english: half
   tag: A
-  note: a + soft → a berin
+  note: or + soft → or berin
   pages:
+  - aur
   - ithil
 - sindarin: perna-
   english: to turn
@@ -1714,6 +1745,7 @@
   note: attested 'wanderer'; planet sense coined here, like Greek planētēs. pl. rendir
   pages:
   - amar
+  - rendir
 - sindarin: rem
   english: net, mesh
   tag: A
@@ -1867,6 +1899,12 @@
   note: ''
   pages:
   - gwae
+- sindarin: tâl
+  english: foot
+  tag: A
+  note: pen + soft → pen dâl
+  pages:
+  - lhug
 - sindarin: tân
   english: smith
   tag: A
@@ -2056,6 +2094,7 @@
   note: ''
   pages:
   - amar
+  - rendir
 - sindarin: uil-
   english: to rain
   tag: E

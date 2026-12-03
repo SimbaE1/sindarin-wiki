@@ -1,0 +1,49 @@
+---
+layout: article
+title: Rendir
+english: The Planets
+permalink: /pennais/rendir/
+icon: "🪐"
+category: Menel
+level: beleg
+order: 51
+facts:
+  - [Mi Ingles, Planets]
+  - [Rendir os Anor, "toloth (8)"]
+  - [Randir veleg, "Jupiter"]
+words:
+  - [randir, "wanderer; planet", C, "'planet' sense coined here; pl. rendir"]
+  - [toloth, eight, A, ""]
+  - [nail, third, A, "after noun, soft: i randir nail"]
+  - [fanu, "gas, vapour", N, ""]
+  - [es-, "to name, call", A, "pl. estar"]
+---
+
+**Rendir** naid veleg i reniar os Anor. Os Anor, toloth rendir.
+
+## Rendir o Gond
+
+Mercury, Venus, Amar, Mars: rendir o gond, mîw. Amar i randir nail o Anor.
+
+## Rendir o Fanu
+
+Jupiter, Saturn, Uranus, Neptune: rendir veleg o fanu. Jupiter i randir veleg. Jupiter thâg laew ithil os i randir.
+
+## Pluto
+
+Pluto dae vîw. Hí, Edain ú-estar Pluto randir.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**The planets** are great things that wander around the Sun. Around the Sun, there are eight planets.
+
+### Planets of stone
+Mercury, Venus, Earth, Mars: planets of stone, small. Earth is the third planet from the Sun.
+
+### Planets of gas
+Jupiter, Saturn, Uranus, Neptune: great planets of gas. Jupiter is the great planet. Jupiter pulls many moons around the planet.
+
+### Pluto
+Pluto is very small. Now, people do not call Pluto a planet.
+</details>

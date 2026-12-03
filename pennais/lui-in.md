@@ -43,7 +43,7 @@ Mi rhîw, Anor tofn; aur thent a dhû anann. Rhîw ring, a loss dhanna.
 
 ## Ethuil ah Iavas
 
-Mi ethuil, galas 'ala, a lais gîw telir. Mi iavas, lais dhannar o gelaidh.
+Mi ethuil, galas 'ala, a lais gîw delir. Mi iavas, lais dhannar o gelaidh.
 
 ## Eneg Lûath
 

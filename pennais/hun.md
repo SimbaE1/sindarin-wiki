@@ -47,7 +47,7 @@ Sereg hiria mi ryd na rhond bân. Sereg gôl i 'welu a vath na rhond bân.
 
 ## Canad Saith
 
-Mi chûn, canad saith. Tâd saith chorthar hereg na thuiol; ennas i hereg nâb 'welu. Tâd saith egil horthar i hereg na rhond bân.
+Mi chûn, canad saith. Tâd saith chorthar hereg na thuiol; ennas i hereg nâb 'welu. Tâd saith egil chorthar i hereg na rhond bân.
 
 ## Hûn Thalion
 
