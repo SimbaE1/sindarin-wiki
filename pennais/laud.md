@@ -21,7 +21,7 @@ words:
 
 ## Ithil a Laud
 
-Ithil thâg i 'aear. Mi sath Amar na Ithil, i 'aear eria.
+Ithil thâg i 'aear. Mi hath Amar na Ithil, i 'aear eria.
 
 ## Anor a Laud
 
