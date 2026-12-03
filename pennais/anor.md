@@ -45,7 +45,7 @@ Calad Anor dôl na Amar mi doloth luig.
 
 ## Anor ah Amar
 
-Ilaurui Anor eria mi amrûn a dhanna mi annûn. Amar perna; i bernad gâr aur a dhû.
+Ilaurui Anor eria mi amrûn a dhanna mi annûn. Amar berna; i bernad gâr aur a dhû.
 
 Amar renia os Anor mi în. Se i în.
 

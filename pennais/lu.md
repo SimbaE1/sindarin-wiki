@@ -26,7 +26,7 @@ words:
 
 ## Aur ah În
 
-Aur: Amar perna mîn lû. În: Amar renia mîn lû os Anor. Mi în, os 365 aur. Ithil renia os Amar ab 29 aur a berin.
+Aur: Amar berna mîn lû. În: Amar renia mîn lû os Anor. Mi în, os 365 aur. Ithil renia os Amar ab 29 aur a berin.
 
 ## Nediad Lû
 

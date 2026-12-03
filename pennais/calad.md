@@ -15,7 +15,7 @@ words:
   - [calad, light, A, "object → galad"]
   - [eiliant, rainbow, A, ""]
   - [crui, colour, E, "crui bain 'all colours'"]
-  - [gala-, "to shine (as light)", N, ""]
+  - [danna-, to fall, A, "→ dhanna (after subject)"]
   - [dû, "night, darkness", A, ""]
   - [cenedril, "mirror; screen", C, "'screen' sense coined here"]
   - [nella-, to reflect, N, ""]
@@ -25,11 +25,11 @@ words:
 
 ## Calad Lim
 
-Calad nôr dae lim. Calad Anor tôl na Amar ab lû thent.
+Calad nôr dae lim. Calad Anor dôl na Amar ab lû thent.
 
 ## Crui mi Galad
 
-Calad Anor nim, ach mi galad nim, laew crui. Io Anor gala trî ross, cenif grui bain mi venel: eiliant.
+Calad Anor nim, ach mi galad nim, laew crui. Io calad Anor dhanna trî ross, cenif grui bain mi venel: eiliant.
 
 ## Cenedril
 
@@ -48,7 +48,7 @@ Galas nâb galad Anor mi anorgared. Pen galad, dû; ah pen galad, ú-guil.
 Light runs very fast. The light of the Sun comes to Earth after a short time (about eight minutes).
 
 ### Colours in light
-The light of the Sun is white, but in white light there are many colours. When the Sun shines through rain, we see all colours in the sky: the rainbow.
+The light of the Sun is white, but in white light there are many colours. When the light of the Sun falls through rain, we see all colours in the sky: the rainbow.
 
 ### Mirror
 Light reflects on a mirror. In a mirror, we see our shapes.

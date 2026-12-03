@@ -458,6 +458,7 @@
   pages:
   - calad
   - crui
+  - eiliant
   - nen
   - roch
 - sindarin: cuia-
@@ -498,6 +499,12 @@
   - agladvalt
   - levain
   - naur
+- sindarin: danna-
+  english: to fall
+  tag: A
+  note: → dhanna (after subject)
+  pages:
+  - calad
 - sindarin: dartha-
   english: to stay, remain
   tag: A
@@ -583,9 +590,10 @@
 - sindarin: eiliant
   english: rainbow
   tag: A
-  note: ''
+  note: lit. 'sky-bridge'
   pages:
   - calad
+  - eiliant
 - sindarin: elchith
   english: nebula, star-cloud; galaxy
   tag: N
@@ -607,6 +615,12 @@
   pages:
   - amar
   - lungthaes
+- sindarin: eneg
+  english: six
+  tag: A
+  note: ''
+  pages:
+  - eiliant
 - sindarin: eredh
   english: seed
   tag: A
@@ -739,11 +753,10 @@
   - malt
   - tinc
 - sindarin: gala-
-  english: to shine (as light)
-  tag: N
+  english: to grow
+  tag: A
   note: Ithil 'ala
   pages:
-  - calad
   - ithil
 - sindarin: galadh
   english: tree
@@ -1049,6 +1062,12 @@
   - galadh
   - iaf
   - niw
+- sindarin: ianu
+  english: bridge
+  tag: A
+  note: ''
+  pages:
+  - eiliant
 - sindarin: iau
   english: grain, corn
   tag: A
@@ -1657,6 +1676,12 @@
   pages:
   - aew
   - niw
+- sindarin: odog
+  english: seven
+  tag: A
+  note: ''
+  pages:
+  - eiliant
 - sindarin: odophaen
   english: seventy
   tag: N

@@ -20,9 +20,9 @@ words:
 
 **Aur**: i lû i Anor mi venel. **Dû**: i lû pen Anor.
 
-## Amar Perna
+## Amar Berna
 
-Amar perna, ah Anor gala or berin Amar. Mi berin egel, dû.
+Amar berna, ah calad Anor dhanna or berin Amar. Mi berin egel, dû.
 
 ## Orith
 
@@ -38,7 +38,7 @@ Mi laer, aur anann a dhû thent. Mi rhîw, aur thent a dhû anann.
 **Day**: the time when the Sun is in the sky. **Night**: the time without the Sun.
 
 ### Earth turns
-Earth turns, and the Sun shines on half of Earth. On the other half, it is night.
+Earth turns, and the light of the Sun falls on half of Earth. On the other half, it is night.
 
 ### Hours
 In a day and a night, there are twenty-four hours.
