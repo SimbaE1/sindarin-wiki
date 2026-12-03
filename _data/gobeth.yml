@@ -46,6 +46,12 @@
   note: ''
   pages:
   - orod
+- sindarin: aeglir
+  english: range of peaks
+  tag: A
+  note: ''
+  pages:
+  - aeglir
 - sindarin: ael
   english: lake, pool
   tag: A
@@ -156,6 +162,12 @@
   pages:
   - anorgared
   - nen
+- sindarin: annabon
+  english: elephant
+  tag: A
+  note: lit. 'long-snout'
+  pages:
+  - annabon
 - sindarin: annon
   english: great door, gate
   tag: A
@@ -706,6 +718,7 @@
   pages:
   - anor
   - ilu
+  - tirgaud
 - sindarin: emel
   english: mother
   tag: A
@@ -1123,6 +1136,7 @@
   pages:
   - gil
   - ilu
+  - tirgaud
 - sindarin: hâl
   english: fish
   tag: A
@@ -1595,6 +1609,7 @@
   tag: A
   note: dae + soft → dae lung
   pages:
+  - annabon
   - lungthaes
   - naur-anor
   - ross
@@ -2052,6 +2067,7 @@
   tag: A
   note: pl. eryd
   pages:
+  - aeglir
   - orod
 - sindarin: os
   english: about, around
@@ -2606,6 +2622,13 @@
   pages:
   - hu
   - nestad
+  - tirgaud
+- sindarin: tîrgaud
+  english: telescope (lit. 'watch-device')
+  tag: C
+  note: tir- + gaud
+  pages:
+  - tirgaud
 - sindarin: toba-
   english: to cover, roof over
   tag: A

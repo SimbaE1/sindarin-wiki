@@ -24,6 +24,11 @@ GEN = r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*(?:ir|ar))\b"
 GEN_SKIP_PREV = {'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
 NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
+BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
+        'glass', 'beleg', 'belig', 'born', 'brôg', 'bruig', 'dû', 'draug', 'droeg', 'dôr', 'dŷr', 'barad',
+        'baran', 'gil', 'bâr', 'bair', 'bas', 'doll', 'dagor', 'gaear', 'gaud', 'goed', 'gonodaud', 'gonodoed']
+PLURAL_OK = {'gelaidh', 'gonn', 'belig', 'bruig', 'droeg', 'dŷr', 'bair', 'goed', 'gonodoed'}
+
 def body(path):
     s = open(path, encoding="utf-8").read().split('---', 2)[2]
     return s.split('<details')[0]
@@ -45,6 +50,11 @@ for f in files:
         for m in re.finditer(r"\b[Aa]\s+([cptms](?!h)[\wâêîôûŷ']*)", line):
             if m.group(1) not in SKIP:
                 print(f"{f}\tand\t{m.group(0)}")
+        # Known base forms beginning b/d/g: never right after a soft trigger.
+        for m in re.finditer(r"\b(a|mi|na|or|trî|ab|pen|sui|i)\s+(" + "|".join(BASE) + r")\b", line):
+            if m.group(1) == 'i' and m.group(2) in PLURAL_OK:
+                continue  # plural article 'i' + plural noun has no soft mutation
+            print(f"{f}\tbase\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

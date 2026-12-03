@@ -20,7 +20,7 @@ words:
 
 ## Dôr Parch mi Amar
 
-Sahara, mi Africa, i nôr parch veleg. Ennas, ast a gond.
+Sahara, mi Africa, i nôr parch veleg. Ennas, ast a 'ond.
 
 ## Cuil
 

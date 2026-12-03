@@ -1,0 +1,48 @@
+---
+layout: article
+title: Tîrgaud
+english: Telescope
+permalink: /pennais/tirgaud/
+icon: "🔭"
+category: Menel
+level: beleg
+order: 130
+facts:
+  - [Mi Ingles, Telescope]
+  - [Galileo, "1609"]
+  - [Mi Ilu, "Hubble, James Webb"]
+words:
+  - [tîrgaud, "telescope (lit. 'watch-device')", C, "tir- + gaud"]
+  - [tir-, "to watch, look at", A, ""]
+  - [haer, "far, remote", A, "→ chaer"]
+  - [elchith, "galaxy", N, "Ellanto"]
+---
+
+**Tîrgaud** ("tîr-gaud", watch-device): gaud i anna ammen cenad haer.
+
+## Galileo
+
+Mi în 1609, Galileo dîr Ithil a Jupiter trî dîrgaud. Galileo genant ithil os Jupiter.
+
+## Tîrgaud mi Ilu
+
+Hí, tîrgaud renia os Amar mi Ilu: Hubble, James Webb. Ennas, gwelu ú-doba i ñiliath.
+
+## Calad Iaur
+
+Trî dîrgaud, cenif elchith chaer, a galad dae iaur.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**A telescope** ("watch-device"): a device that gives us far sight.
+
+### Galileo
+In the year 1609, Galileo looked at the Moon and Jupiter through a telescope. Galileo saw moons around Jupiter.
+
+### Telescopes in space
+Now telescopes go around Earth in space: Hubble, James Webb. There, air does not cover the stars.
+
+### Old light
+Through a telescope, we see far galaxies, and very old light.
+</details>

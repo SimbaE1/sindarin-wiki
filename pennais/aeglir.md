@@ -1,0 +1,32 @@
+---
+layout: article
+title: Aeglir
+english: Mountain Range
+permalink: /pennais/aeglir/
+icon: "🏔️"
+category: Amar a Gaear
+level: tithen
+order: 129
+facts:
+  - [Mi Ingles, Mountain range]
+  - [Aeglir orchal, "Himalaya"]
+  - [Aeglir anann, "Andes"]
+words:
+  - [aeglir, "range of peaks", A, ""]
+  - [orod, mountain, A, "pl. eryd"]
+---
+
+**Aeglir**: laew eryd mi râd anann.
+
+## Aeglir mi Amar
+
+Himalaya, mi Asia: i aeglir orchal. Andes, mi America Charad: i aeglir anann. Alps, mi Europe.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**A mountain range**: many mountains in a long line (road).
+
+### Mountain ranges on Earth
+The Himalaya, in Asia: the high range. The Andes, in South America: the long range. The Alps, in Europe.
+</details>
