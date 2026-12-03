@@ -19,7 +19,7 @@ words:
 
 ## Lais
 
-Lais cerain a melin, a dhannar o gelaidh.
+Lais cerain a velin, a dhannar o gelaidh.
 
 ## Iâf
 

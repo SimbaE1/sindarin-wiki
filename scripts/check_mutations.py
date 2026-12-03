@@ -41,6 +41,10 @@ for f in files:
                 print(f"{f}\t{kind}\t{m.group(0)}")
         for m in re.finditer(r"\b([Aa]n|[Ii]n)\s+([bcdgptBCDGPT][\wâêîôûŷ']*)", line):
             print(f"{f}\tnasal\t{m.group(0)}")
+        # 'a' "and" takes soft mutation: an unmutated c/p/t/m/s after it is suspect.
+        for m in re.finditer(r"\b[Aa]\s+([cptms](?!h)[\wâêîôûŷ']*)", line):
+            if m.group(1) not in SKIP:
+                print(f"{f}\tand\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

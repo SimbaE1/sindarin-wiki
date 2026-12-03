@@ -437,6 +437,7 @@
   - galadh
   - lhug
   - math
+  - mesopotamia
   - nil
   - thond
 - sindarin: celeb
@@ -773,6 +774,7 @@
   pages:
   - falas
   - gaearon
+  - gwael
 - sindarin: fân
   english: cloud
   tag: A
@@ -1034,6 +1036,12 @@
   - gaearon
   - gwae
   - orod
+- sindarin: gwael
+  english: gull
+  tag: A
+  note: ''
+  pages:
+  - gwael
 - sindarin: gwaith
   english: people, group
   tag: A
@@ -1288,6 +1296,7 @@
   note: ''
   pages:
   - gwath
+  - mesopotamia
   - tinnu
 - sindarin: în
   english: year
@@ -1403,12 +1412,13 @@
   - levain
   - roch
 - sindarin: lebed
-  english: finger
+  english: finger, toe
   tag: A
   note: pl. lebid
   pages:
   - gwanod
   - mab
+  - tal
 - sindarin: leben
   english: five
   tag: A
@@ -1549,6 +1559,7 @@
   pages:
   - anor
   - hun
+  - mesopotamia
 - sindarin: luin
   english: blue
   tag: A
@@ -1726,10 +1737,11 @@
 - sindarin: mith
   english: grey
   tag: A
-  note: ''
+  note: a + soft → a vith
   pages:
   - crui
   - draug
+  - gwael
   - roch
 - sindarin: moe
   english: soft
@@ -2355,6 +2367,7 @@
   - lhing
   - lhug
   - rhond
+  - tal
 - sindarin: talion
   english: strong
   tag: A

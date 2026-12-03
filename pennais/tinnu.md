@@ -21,7 +21,7 @@ words:
 
 ## Menel mi Dinnu
 
-Ab dhannad Anor, menel caran a malen. Mi dinnu, cenif ñil vinui.
+Ab dhannad Anor, menel caran a valen. Mi dinnu, cenif ñil vinui.
 
 ## Uial
 

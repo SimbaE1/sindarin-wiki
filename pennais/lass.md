@@ -25,7 +25,7 @@ Lais celin: i galen mi lais. Mi lais, galas gâr vath trî anorgared.
 
 ## Iavas
 
-Mi iavas, lais cerain a melin, a dhannar o gelaidh.
+Mi iavas, lais cerain a velin, a dhannar o gelaidh.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

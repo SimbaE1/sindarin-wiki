@@ -26,7 +26,7 @@ words:
 
 ## Crui mi Sindarin
 
-Caran, malen, calen, luin, baran, mith, nim a morn.
+Caran, malen, calen, luin, baran, mith, nim a vorn.
 
 ## Crui mi Amar
 

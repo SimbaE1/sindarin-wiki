@@ -21,7 +21,7 @@ words:
   - [born, hot, A, "dae vorn 'very hot'"]
 ---
 
-**Ilu** naid bain: Amar, Anor, Ithil, i rendir, i ñiliath a pân i ennas.
+**Ilu** naid bain: Amar, Anor, Ithil, i rendir, i ñiliath a bân i ennas.
 
 ## Elchith
 
