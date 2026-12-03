@@ -526,6 +526,7 @@
   note: '[nd-]; 3sg dâg'
   pages:
   - agladvalt
+  - hwand
   - levain
   - naur
 - sindarin: danna-
@@ -761,6 +762,12 @@
   pages:
   - anor
   - naur-anor
+- sindarin: firiol
+  english: fading, dying
+  tag: A
+  note: active participle of fir-
+  pages:
+  - hwand
 - sindarin: firith
   english: late autumn, 'fading'
   tag: A
@@ -992,6 +999,12 @@
   note: after noun → 'wilwen; tentative
   pages:
   - roch
+- sindarin: gwilwileth
+  english: butterfly
+  tag: A
+  note: ''
+  pages:
+  - gwilwileth
 - sindarin: hae
   english: far
   tag: A
@@ -1112,6 +1125,12 @@
   pages:
   - hun
   - sereg
+- sindarin: hwand
+  english: sponge, fungus
+  tag: A
+  note: ''
+  pages:
+  - hwand
 - sindarin: iâf
   english: fruit
   tag: N
@@ -1462,6 +1481,7 @@
   note: pl. medir → vedir
   pages:
   - anorgared
+  - hwand
   - orod
   - roch
 - sindarin: mae
@@ -1481,6 +1501,7 @@
   tag: A
   note: → vaer
   pages:
+  - hwand
   - naurorod
   - nil
 - sindarin: malen
@@ -1736,6 +1757,7 @@
   note: Luinyelle
   pages:
   - norn
+  - rad
 - sindarin: norn
   english: wheel
   tag: E
@@ -1977,6 +1999,7 @@
   tag: A
   note: ''
   pages:
+  - rad
   - sir
 - sindarin: ram
   english: wall
@@ -2091,6 +2114,7 @@
   note: ''
   pages:
   - aew
+  - gwilwileth
   - niw
 - sindarin: salab
   english: herb
@@ -2134,6 +2158,7 @@
   - nen
   - nil
   - orod
+  - rad
   - sir
 - sindarin: siria-
   english: to flow

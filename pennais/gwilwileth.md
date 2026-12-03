@@ -1,0 +1,38 @@
+---
+layout: article
+title: Gwilwileth
+english: Butterfly
+permalink: /pennais/gwilwileth/
+icon: "🦋"
+category: Levain
+level: tithen
+order: 86
+facts:
+  - [Mi Ingles, Butterfly]
+  - [Math, "glî o lyth"]
+words:
+  - [gwilwileth, butterfly, A, ""]
+  - [roval, winged, A, ""]
+---
+
+**Gwilwileth** lavan mîw roval.
+
+## Cuil Gwilwileth
+
+Gwilwileth vâd 'lî o lyth. Gwilwileth: laew crui.
+
+## Monarch
+
+Gwilwileth Monarch renia 4000 km.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**The butterfly** is a small winged animal.
+
+### The life of the butterfly
+A butterfly eats nectar from flowers. Butterflies: many colours.
+
+### Monarch
+The Monarch butterfly travels 4000 km.
+</details>

@@ -39,7 +39,7 @@ words:
 
 ## Pae ah Imp
 
-Nediof mi bae, an pae lebid ammen. Gwaith egel nediar mi imp. Imp imp: host.
+Nediof mi bae, a phae lebid ammen. Gwaith egel nediar mi imp. Imp imp: host.
 
 ## Lad
 
