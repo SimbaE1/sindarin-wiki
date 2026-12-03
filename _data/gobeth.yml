@@ -30,10 +30,11 @@
   pages:
   - orod
 - sindarin: ael
-  english: lake
+  english: lake, pool
   tag: A
   note: ''
   pages:
+  - ael
   - hal
   - sir
 - sindarin: aes
@@ -143,6 +144,12 @@
   pages:
   - anorgared
   - galadh
+- sindarin: Anorgaud
+  english: sundial (lit. 'sun-device')
+  tag: C
+  note: Anor + gaud
+  pages:
+  - lu
 - sindarin: aran
   english: king
   tag: A
@@ -175,6 +182,7 @@
   note: ''
   pages:
   - aur
+  - lu
 - sindarin: balt
   english: force
   tag: A
@@ -412,6 +420,7 @@
   note: 3sg côl → gôl
   pages:
   - hun
+  - iaf
   - roch
   - sereg
 - sindarin: cor
@@ -582,6 +591,7 @@
   note: ''
   pages:
   - galadh
+  - iaf
 - sindarin: erui
   english: single, alone
   tag: A
@@ -732,6 +742,7 @@
   - gonodaud
   - gwelu
   - linnas
+  - lu
   - teithad
 - sindarin: gelia-
   english: to learn
@@ -862,6 +873,12 @@
   pages:
   - gonodaud
   - gwanod
+- sindarin: gwath
+  english: shadow
+  tag: A
+  note: trî + soft → trî 'wath
+  pages:
+  - lu
 - sindarin: gwelu
   english: air (as a substance)
   tag: E
@@ -989,6 +1006,7 @@
   note: ''
   pages:
   - galadh
+  - iaf
   - niw
 - sindarin: iau
   english: grain, corn
@@ -1029,6 +1047,12 @@
   note: Paul Strack
   pages:
   - ilu
+- sindarin: în
+  english: year
+  tag: A
+  note: ''
+  pages:
+  - lu
 - sindarin: ind
   english: mind, inner thought
   tag: A
@@ -1208,6 +1232,7 @@
   pages:
   - hun
   - ilu
+  - lu
 - sindarin: lûath
   english: times, seasons
   tag: C
@@ -1446,6 +1471,7 @@
   pages:
   - gonodaud
   - gwanod
+  - lu
 - sindarin: nediad
   english: counting
   tag: A
@@ -1590,12 +1616,14 @@
   note: Elaran, Hialmr; pl. orith
   pages:
   - aur
+  - lu
   - lur
 - sindarin: orf
   english: apple
   tag: E
   note: Gnomish
   pages:
+  - iaf
   - lungthaes
 - sindarin: orna-
   english: to burn
@@ -1889,8 +1917,9 @@
 - sindarin: sîr
   english: river
   tag: A
-  note: → i hîr, na hîr
+  note: pl. sîr
   pages:
+  - ael
   - nen
   - orod
   - sir
@@ -2093,10 +2122,11 @@
   pages:
   - bar
 - sindarin: tofn
-  english: low, deep
+  english: deep, low
   tag: A
-  note: ''
+  note: dae + soft → dae dofn
   pages:
+  - ael
   - linnas
   - lui-in
 - sindarin: tog-
