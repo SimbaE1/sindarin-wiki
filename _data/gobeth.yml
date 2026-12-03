@@ -287,6 +287,7 @@
   tag: A
   note: pl. bruig
   pages:
+  - brog
   - taur
 - sindarin: caeth
   english: cause, reason
@@ -720,8 +721,9 @@
 - sindarin: fir-
   english: to fade, die
   tag: A
-  note: 3sg fîr
+  note: ú + soft → ú-fîr
   pages:
+  - gli
   - ithil
   - lui-in
   - naur
@@ -841,8 +843,10 @@
 - sindarin: glî
   english: honey; nectar
   tag: A
-  note: → 'lî (object)
+  note: object → 'lî
   pages:
+  - brog
+  - gli
   - loth
   - niw
 - sindarin: glim
@@ -1007,8 +1011,9 @@
 - sindarin: heleg
   english: ice
   tag: A
-  note: a + soft → a cheleg
+  note: or + soft → or cheleg
   pages:
+  - brog
   - loss
   - nen
 - sindarin: hen
@@ -1549,6 +1554,7 @@
   - anorgared
   - galadh
   - gwelu
+  - thuiol
 - sindarin: nad
   english: thing
   tag: '?'
@@ -1783,6 +1789,7 @@
   pages:
   - naur
   - naurorod
+  - thuiol
 - sindarin: padra-
   english: to walk
   tag: A
@@ -2217,6 +2224,7 @@
   note: gerund of thuia-
   pages:
   - gwelu
+  - thuiol
 - sindarin: thuiol
   english: lungs (lit. 'breathing [thing]')
   tag: C
@@ -2225,6 +2233,7 @@
   - gwelu
   - hun
   - sereg
+  - thuiol
 - sindarin: thûl
   english: breath
   tag: A
