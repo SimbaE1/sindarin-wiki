@@ -86,3 +86,6 @@ details.en h3 { font-size: 1.1rem; margin: 1rem 0 0.3rem; }
   .content { padding: 1rem 1.1rem 2rem; border: none; }
   .infobox { float: none; width: auto; margin: 1rem 0; }
 }
+
+.related ul{columns:2;padding-left:1.2em}
+.related li{margin:.15em 0}

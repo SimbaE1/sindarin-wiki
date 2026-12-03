@@ -34,4 +34,11 @@ layout: default
     <p class="legend"><span class="tag tag-A">A</span> attested · <span class="tag tag-E">E</span> early Tolkien, adapted · <span class="tag tag-N">N</span> community neologism · <span class="tag tag-C">C</span> coined here · <span class="tag tag-q">?</span> uncertain meaning</p>
   </section>
   {% endif %}
+  {% assign rel = site.pages | where: "layout","article" | where: "category", page.category | sort: "order" %}
+  {% if rel.size > 1 %}
+  <section class="related">
+    <h2>Pennais egil <small>— More in {{ page.category }}</small></h2>
+    <ul>{% for r in rel %}{% if r.url != page.url %}<li><a href="{{ r.url | relative_url }}">{{ r.title }}</a> <small>({{ r.english }})</small></li>{% endif %}{% endfor %}</ul>
+  </section>
+  {% endif %}
 </article>

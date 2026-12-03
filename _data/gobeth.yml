@@ -271,6 +271,7 @@
   note: → galad (soft)
   pages:
   - anor
+  - calad
   - naur
 - sindarin: calen
   english: green
@@ -289,8 +290,9 @@
 - sindarin: car-
   english: to make
   tag: A
-  note: past agor
+  note: past pl. agorer
   pages:
+  - norn
   - teithad
 - sindarin: caran
   english: red
@@ -344,11 +346,13 @@
   note: cenif 'we see', genir 'they see' (soft)
   pages:
   - gil
+  - hen
 - sindarin: cenedril
   english: mirror; screen
   tag: C
-  note: attested 'mirror'; 'screen' sense coined here
+  note: '''screen'' sense coined here'
   pages:
+  - calad
   - gonodaud
   - teithad
 - sindarin: cerf
@@ -389,6 +393,12 @@
   pages:
   - hun
   - roch
+- sindarin: cor
+  english: ring, circle
+  tag: A
+  note: ''
+  pages:
+  - norn
 - sindarin: corn
   english: round
   tag: A
@@ -398,8 +408,9 @@
 - sindarin: crui
   english: colour
   tag: E
-  note: → grui (soft)
+  note: crui bain 'all colours'
   pages:
+  - calad
   - nen
   - roch
 - sindarin: cuia-
@@ -446,6 +457,12 @@
   pages:
   - hun
   - orod
+- sindarin: doll
+  english: head
+  tag: A
+  note: mi + soft → mi dhol
+  pages:
+  - hen
 - sindarin: dôr
   english: land
   tag: A
@@ -459,11 +476,18 @@
   note: pl. droeg
   pages:
   - draug
+- sindarin: drogol
+  english: cart
+  tag: E
+  note: Gnomish; i dhrogol
+  pages:
+  - norn
 - sindarin: dû
-  english: night
+  english: night, darkness
   tag: A
   note: mi + soft → mi dhû
   pages:
+  - calad
   - draug
 - sindarin: duin
   english: (large) river
@@ -503,6 +527,12 @@
   note: ''
   pages:
   - bas
+- sindarin: eiliant
+  english: rainbow
+  tag: A
+  note: ''
+  pages:
+  - calad
 - sindarin: elchith
   english: nebula, star-cloud; galaxy
   tag: N
@@ -643,10 +673,11 @@
   pages:
   - malt
 - sindarin: gala-
-  english: to grow
-  tag: A
+  english: to shine (as light)
+  tag: N
   note: Ithil 'ala
   pages:
+  - calad
   - ithil
 - sindarin: galadh
   english: tree
@@ -725,6 +756,12 @@
   note: ''
   pages:
   - anorgared
+- sindarin: glosta-
+  english: to snow
+  tag: N
+  note: Fiona Jallings
+  pages:
+  - loss
 - sindarin: golf
   english: branch
   tag: A
@@ -804,6 +841,12 @@
   note: Fiona Jallings; pl. gwilir → 'wilir
   pages:
   - aew
+- sindarin: hae
+  english: far
+  tag: A
+  note: ''
+  pages:
+  - hen
 - sindarin: haer
   english: far, remote
   tag: A
@@ -828,9 +871,10 @@
 - sindarin: harad
   english: south
   tag: A
-  note: ''
+  note: mi + soft → vi harad
   pages:
   - aew
+  - loss
 - sindarin: harna-
   english: to wound
   tag: A
@@ -846,8 +890,9 @@
 - sindarin: heleg
   english: ice
   tag: A
-  note: ''
+  note: a + soft → a cheleg
   pages:
+  - loss
   - nen
 - sindarin: hen
   english: eye
@@ -855,6 +900,7 @@
   note: pl. hîn → i chîn
   pages:
   - anor
+  - hen
 - sindarin: hest
   english: command, instruction
   tag: C
@@ -919,12 +965,19 @@
   pages:
   - galadh
   - lui-in
-- sindarin: ilaurui
-  english: daily
+- sindarin: îdh
+  english: rest, repose
   tag: A
   note: ''
   pages:
+  - lur
+- sindarin: ilaurui
+  english: daily
+  tag: A
+  note: here 'always'
+  pages:
   - anor
+  - loss
 - sindarin: ilu
   english: universe, cosmos
   tag: N
@@ -932,10 +985,11 @@
   pages:
   - ilu
 - sindarin: ind
-  english: inner thought, mind
+  english: mind, inner thought
   tag: A
   note: ''
   pages:
+  - hen
   - hun
 - sindarin: io
   english: when
@@ -1024,6 +1078,7 @@
   tag: A
   note: ''
   pages:
+  - lur
   - nestad
 - sindarin: lhôn
   english: sound
@@ -1075,11 +1130,13 @@
   note: pl. lerir
   pages:
   - bar
+  - lur
 - sindarin: loss
   english: snow
   tag: A
   note: → dhanna after it
   pages:
+  - loss
   - lui-in
   - orod
 - sindarin: loth
@@ -1134,6 +1191,12 @@
   note: lung 'heavy' + thaes 'pull'
   pages:
   - lungthaes
+- sindarin: lûr
+  english: sleep
+  tag: E
+  note: ''
+  pages:
+  - lur
 - sindarin: mâb
   english: hand
   tag: A
@@ -1255,6 +1318,12 @@
   pages:
   - draug
   - roch
+- sindarin: muig
+  english: cat
+  tag: N
+  note: Fiona Jallings
+  pages:
+  - hen
 - sindarin: nab-
   english: to take, grab
   tag: E
@@ -1313,6 +1382,12 @@
   note: ''
   pages:
   - naur
+- sindarin: nella-
+  english: to reflect
+  tag: N
+  note: ''
+  pages:
+  - calad
 - sindarin: nen
   english: water
   tag: A
@@ -1370,6 +1445,24 @@
   note: gerund of nor-
   pages:
   - hun
+- sindarin: noriod
+  english: car (lit. 'run-device')
+  tag: N
+  note: Luinyelle
+  pages:
+  - norn
+- sindarin: norn
+  english: wheel
+  tag: E
+  note: pl. nyrn
+  pages:
+  - norn
+- sindarin: nui
+  english: before
+  tag: '?'
+  note: ''
+  pages:
+  - norn
 - sindarin: nûr
   english: deep
   tag: A
@@ -1389,6 +1482,18 @@
   note: Elaran, Fiona Jallings
   pages:
   - hun
+- sindarin: ôl
+  english: dream
+  tag: A
+  note: ''
+  pages:
+  - lur
+- sindarin: oltha-
+  english: to dream
+  tag: A
+  note: pl. olthar
+  pages:
+  - lur
 - sindarin: ora-
   english: to heat up
   tag: N
@@ -1402,6 +1507,12 @@
   pages:
   - linnas
   - orod
+- sindarin: oreth
+  english: hour
+  tag: N
+  note: Elaran, Hialmr; pl. orith
+  pages:
+  - lur
 - sindarin: orf
   english: apple
   tag: E
@@ -1529,6 +1640,7 @@
   pages:
   - anor
   - lam
+  - norn
 - sindarin: pess
   english: feather
   tag: N
@@ -1708,6 +1820,7 @@
   note: + soft
   pages:
   - hun
+  - loss
 - sindarin: sûl
   english: (strong) wind, gust
   tag: A
@@ -1815,6 +1928,7 @@
   note: ''
   pages:
   - aew
+  - hen
 - sindarin: thuia-
   english: to breathe
   tag: A
@@ -1865,6 +1979,7 @@
   note: → doba (after subject)
   pages:
   - gaearon
+  - loss
   - naurorod
 - sindarin: tobas
   english: roof
