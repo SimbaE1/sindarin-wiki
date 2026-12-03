@@ -195,6 +195,7 @@
   tag: A
   note: pl. berain
   pages:
+  - crui
   - draug
   - roch
 - sindarin: bas
@@ -287,6 +288,7 @@
   note: pl. celin; i galen 'the green' (chlorophyll)
   pages:
   - anorgared
+  - crui
 - sindarin: canad
   english: four
   tag: A
@@ -314,6 +316,7 @@
   note: pl. cerain
   pages:
   - ang
+  - crui
   - loth
 - sindarin: caras
   english: city
@@ -377,6 +380,7 @@
   note: Vyacheslav Stepanov
   pages:
   - ang
+  - gond
 - sindarin: cevembast
   english: earthquake
   tag: N
@@ -428,6 +432,7 @@
   note: crui bain 'all colours'
   pages:
   - calad
+  - crui
   - nen
   - roch
 - sindarin: cuia-
@@ -629,6 +634,7 @@
   pages:
   - anor
   - anorgared
+  - gwelu
   - nen
   - rendir
 - sindarin: fara-
@@ -724,6 +730,7 @@
   note: Noldorin; pl. goed
   pages:
   - gonodaud
+  - gwelu
   - linnas
   - teithad
 - sindarin: gelia-
@@ -797,8 +804,9 @@
 - sindarin: gond
   english: stone
   tag: A
-  note: ú + soft → ú-'ond
+  note: i 'ond; pl. gonn
   pages:
+  - gond
   - ithil
 - sindarin: gond hiriol
   english: lava, molten rock (lit. 'flowing stone')
@@ -860,6 +868,7 @@
   note: → 'welu (soft)
   pages:
   - galadh
+  - gwelu
   - orod
 - sindarin: gwil-
   english: to fly, float
@@ -1217,6 +1226,7 @@
   tag: A
   note: ''
   pages:
+  - crui
   - loth
 - sindarin: lung
   english: heavy
@@ -1280,6 +1290,7 @@
   tag: A
   note: pl. melin
   pages:
+  - crui
   - loth
   - malt
 - sindarin: malt
@@ -1362,6 +1373,7 @@
   tag: A
   note: ''
   pages:
+  - crui
   - draug
   - roch
 - sindarin: moe
@@ -1375,6 +1387,7 @@
   tag: A
   note: pl. myrn → a vyrn
   pages:
+  - crui
   - draug
   - roch
 - sindarin: muig
@@ -1392,6 +1405,7 @@
   - agladvalt
   - anorgared
   - galadh
+  - gwelu
 - sindarin: nad
   english: thing
   tag: '?'
@@ -1473,6 +1487,7 @@
   tag: A
   note: ''
   pages:
+  - crui
   - loth
   - roch
 - sindarin: nîr
@@ -1797,6 +1812,7 @@
   tag: A
   note: ''
   pages:
+  - gond
   - nen
 - sindarin: roch
   english: horse
@@ -1980,6 +1996,7 @@
   pages:
   - amar
   - ang
+  - gond
 - sindarin: theinas
   english: law, rule
   tag: N
@@ -2015,11 +2032,18 @@
   - anorgared
   - galadh
   - hal
+- sindarin: thuiad
+  english: breathing
+  tag: A
+  note: gerund of thuia-
+  pages:
+  - gwelu
 - sindarin: thuiol
   english: lungs (lit. 'breathing [thing]')
   tag: C
   note: thuia- + -ol
   pages:
+  - gwelu
   - hun
   - sereg
 - sindarin: thûl
