@@ -737,6 +737,7 @@
   note: → 'ail (soft)
   pages:
   - malt
+  - tinc
 - sindarin: gala-
   english: to shine (as light)
   tag: N
@@ -766,6 +767,7 @@
   - gwelu
   - linnas
   - lu
+  - mab
   - teithad
 - sindarin: gelia-
   english: to learn
@@ -1004,6 +1006,7 @@
   - ang
   - math
   - rem-amar
+  - tinc
 - sindarin: hîth
   english: mist, fog
   tag: A
@@ -1475,6 +1478,7 @@
   note: ''
   pages:
   - ang
+  - tinc
 - sindarin: morn
   english: black
   tag: A
@@ -2187,6 +2191,7 @@
   pages:
   - malt
   - pant
+  - tinc
 - sindarin: tiniath
   english: constellation, star cluster
   tag: N
@@ -2261,6 +2266,7 @@
   pages:
   - agladvalt
   - rem-amar
+  - tinc
 - sindarin: ylin
   english: liquid
   tag: N

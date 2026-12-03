@@ -14,13 +14,14 @@ words:
   - [mâb, hand, A, "pl. mîf; trî + soft → trî vîf"]
   - [lebed, finger, A, "pl. lebid"]
   - [leben, five, A, ""]
+  - [gaud, "device, tool", A, "pl. goed → 'oed (object)"]
 ---
 
 **Mâb** sath rhond. Mi mâb, leben lebid.
 
 ## Mîf ah Edain
 
-Edain gerir goed a deithar trî vîf.
+Edain gerir 'oed a deithar trî vîf.
 
 ## Gwanod
 

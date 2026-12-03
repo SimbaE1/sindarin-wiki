@@ -29,7 +29,7 @@ Hail guiar mi nen. Rych a hui guiar mi nôr. Aewin a nîw 'wilir mi venel.
 
 ## Levain ah Edain
 
-Edain agorer mellyn o levain: hui, muig, rych.
+Edain agorer vellyn o levain: hui, muig, rych.
 
 ## Levain Firiol
 

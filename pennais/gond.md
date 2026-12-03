@@ -9,11 +9,11 @@ level: tithen
 order: 53
 facts:
   - [Mi Ingles, Stone]
-  - [Goed vinui, "gerf o gond"]
+  - [Goed vinui, "cirf o gond"]
 words:
   - [gond, stone, A, "i 'ond; pl. gonn"]
   - [tharn, "hard, rigid", A, ""]
-  - [cerf, knife, N, "Vyacheslav Stepanov; pl. gerf"]
+  - [cerf, knife, N, "Vyacheslav Stepanov; pl. cirf → 'irf (object)"]
   - [ring, cold, A, ""]
 ---
 
@@ -25,7 +25,7 @@ Mi naurorod, gond hiriol eria o enedh Amar. Ab lû, i 'ond hiriol ring a tharn.
 
 ## Gond ah Edain
 
-Edain gerir mair o gond. Os 3 000 000 în nui hí, Edain agorer gerf o gond: goed vinui Edain.
+Edain gerir mair o gond. Os 3 000 000 în nui hí, Edain agorer 'irf o gond: goed vinui Edain.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

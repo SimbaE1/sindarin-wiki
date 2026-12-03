@@ -23,7 +23,7 @@ words:
 
 ## Urun a Galad
 
-Gonodoed bedir trî urun a drî galad. Gonodaud anna pith na 'onodaud egel.
+Gonodoed bedir trî urun a drî galad. Gonodaud anna bith na 'onodaud egel.
 
 ## Rem Amar Iaur
 

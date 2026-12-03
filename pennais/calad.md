@@ -29,7 +29,7 @@ Calad nôr dae lim. Calad Anor tôl na Amar ab lû thent.
 
 ## Crui mi Galad
 
-Calad Anor nim, ach mi galad nim, laew crui. Io Anor gala trî ross, cenif crui bain mi venel: eiliant.
+Calad Anor nim, ach mi galad nim, laew crui. Io Anor gala trî ross, cenif grui bain mi venel: eiliant.
 
 ## Cenedril
 

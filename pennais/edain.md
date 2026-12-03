@@ -26,7 +26,7 @@ Edain vinui guiar mi Africa. O Africa, Edain reniar na nôr bain.
 
 ## Ind Edain
 
-Edain bedir lem, a deithar, a gerir goed.
+Edain bedir lem, a deithar, a gerir 'oed.
 
 ## Edain Hí
 

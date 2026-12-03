@@ -41,7 +41,7 @@ I thynd degir nen o cef. I lais nebir galad Anor. O nen, gwelu a galad, i lais g
 
 ## Gelaidh ah Edain
 
-Gelaidh annar ammen i 'welu i thuiof. Laew gelaidh guiar meneg în. Laew gelaidh gerir taur.
+Gelaidh annar ammen i 'welu i thuiof. Laew gelaidh guiar meneg în. Laew gelaidh gerir daur.
 
 Mi iavas, laew lais dhannar o gelaidh.
 

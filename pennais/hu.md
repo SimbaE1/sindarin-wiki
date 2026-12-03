@@ -22,7 +22,7 @@ words:
 
 ## Hû a Draug
 
-Hû dôl o draug. Os 15 000 în nui hí, Edain agorer mellyn o droeg.
+Hû dôl o draug. Os 15 000 în nui hí, Edain agorer vellyn o droeg.
 
 ## Hui ah Edain
 

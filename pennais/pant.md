@@ -21,15 +21,15 @@ words:
 
 ## Nui Pant
 
-Nui pant, Edain annar nad an nad. Ach se ú-vaer: io anírog bas, i adan i gâr bas aníra nad egel.
+Nui pant, Edain annar nad an nad. Ach se ú-vaer: io anírog bas, i adan i gâr mas aníra nad egel.
 
 ## Pant Malthen
 
-Edain agorer pant o malt a geleb. Pant vinui: Lydia, os 2600 în nui hí.
+Edain agorer bant o malt a geleb. Pant vinui: Lydia, os 2600 în nui hí.
 
 ## Parf Pant
 
-Ab lû, Edain agorer pant o parf. Mi China, os 1000 în nui hí, pant o parf vinui.
+Ab lû, Edain agorer bant o parf. Mi China, os 1000 în nui hí, pant o parf vinui.
 
 ## Pant Gîw
 
