@@ -16,13 +16,14 @@ words:
   - [crui, colour, E, "object → grui"]
   - [eneg, six, A, ""]
   - [odog, seven, A, ""]
+  - [adel, behind, A, ""]
 ---
 
 **Eiliant**: crui mi venel, ab ross. *Eiliant* "ianu mi venel".
 
 ## Calad a Ross
 
-Calad Anor nim, ach mi galad nim, laew crui. Io calad Anor dhanna trî ross, i ross anna grui bain. Cenif eiliant io Anor ab ammen.
+Calad Anor nim, ach mi galad nim, laew crui. Io calad Anor dhanna trî ross, i ross anna grui bain. Cenif eiliant io Anor adel ammen.
 
 ## Crui Eiliant
 

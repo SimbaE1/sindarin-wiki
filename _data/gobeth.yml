@@ -24,6 +24,12 @@
   pages:
   - lam
   - noss
+- sindarin: adel
+  english: behind
+  tag: A
+  note: ''
+  pages:
+  - eiliant
 - sindarin: aedh
   english: nest
   tag: E
