@@ -201,6 +201,12 @@
   pages:
   - egypt
   - orod
+- sindarin: aras
+  english: deer
+  tag: A
+  note: ''
+  pages:
+  - aras
 - sindarin: ast
   english: dust; pollen
   tag: A
@@ -788,6 +794,7 @@
   - hal
   - math
   - muig
+  - rusc
 - sindarin: felf
   english: wave
   tag: N
@@ -1028,6 +1035,7 @@
   - draug
   - egypt
   - linnas
+  - rome
 - sindarin: gwanod
   english: number
   tag: A
@@ -1584,6 +1592,7 @@
   note: pl. medir → vedir
   pages:
   - anorgared
+  - aras
   - hwand
   - orod
   - roch
@@ -2130,6 +2139,7 @@
   note: ''
   pages:
   - rad
+  - rome
   - sir
 - sindarin: ram
   english: wall
@@ -2248,6 +2258,12 @@
   - aew
   - gwilwileth
   - niw
+- sindarin: rusc
+  english: fox
+  tag: A
+  note: ''
+  pages:
+  - rusc
 - sindarin: salab
   english: herb
   tag: A
@@ -2372,6 +2388,12 @@
   note: gerund of teitha-
   pages:
   - teithad
+- sindarin: teithannen
+  english: written
+  tag: A
+  note: past participle of teitha-
+  pages:
+  - rome
 - sindarin: têw
   english: letter, sign
   tag: A
