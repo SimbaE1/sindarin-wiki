@@ -1,0 +1,62 @@
+---
+layout: article
+title: Nestad
+english: Medicine and Healing
+permalink: /pennais/nestad/
+icon: "⚕️"
+category: Rhond
+level: beleg
+order: 30
+facts:
+  - [Mi Ingles, Medicine]
+  - [Athor, "doctor"]
+  - [Athae, "medicine, healing herb"]
+words:
+  - [nestad, healing, A, "gerund of nesta-"]
+  - [nesta-, to heal, A, "pl. nestar"]
+  - [athor, doctor, N, "Paul Strack"]
+  - [tir-, "to watch, look at", A, "3sg tîr → dîr"]
+  - [lasta-, to listen, A, ""]
+  - [paw, sickness, A, "pl. poe; object → baw"]
+  - [lhaew, sick, A, ""]
+  - [athae, "medicine, healing herb", "?", ""]
+  - [salab, herb, A, "trî + soft → trî halab"]
+  - [beria-, to protect, A, ""]
+  - [beriad, "vaccine (lit. 'protecting')", C, "gerund of beria-; 'vaccine' sense coined here"]
+---
+
+**Nestad** i ist i nesta rhond.
+
+## Athor
+
+Athor nesta Edain. Athor dîr i rhond a lasta i chûn.
+
+## Paw
+
+Paw: rhond lhaew. Laew poe delir o levain dhae vîw, i ú-genif.
+
+## Athae
+
+Athae: salab egor nad i nesta baw. O lû anann, Edain nestar trî halab.
+
+## Beriad
+
+Athor anna Edain nad i veria i rhond o paw. Se *beriad* (vaccine).
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**Healing** (medicine) is the knowledge that heals the body.
+
+### The doctor
+A doctor heals people. A doctor looks at the body and listens to the heart.
+
+### Sickness
+Sickness: a sick body. Many sicknesses come from very small animals, which we do not see.
+
+### Medicine
+Medicine: a herb or a thing that heals sickness. For a long time, people have healed with herbs.
+
+### Vaccine
+A doctor gives people a thing that protects the body from sickness. That is *beriad*, "protecting" (a vaccine).
+</details>

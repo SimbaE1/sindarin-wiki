@@ -23,6 +23,12 @@
   note: ''
   pages:
   - orod
+- sindarin: ael
+  english: lake
+  tag: A
+  note: ''
+  pages:
+  - sir
 - sindarin: aes
   english: cooked food
   tag: A
@@ -35,11 +41,19 @@
   note: pl. aewin
   pages:
   - aew
+- sindarin: aglad
+  english: lightning
+  tag: N
+  note: Elaran
+  pages:
+  - agladvalt
 - sindarin: agladvalt
   english: electricity (lit. 'lightning-force')
   tag: C
-  note: aglad 'lightning' (N, Elaran) + balt 'force'
+  note: aglad + balt (soft → valt)
   pages:
+  - agladvalt
+  - cair
   - gonodaud
 - sindarin: Amar
   english: Earth, the world
@@ -118,17 +132,32 @@
   note: pl. erain
   pages:
   - orod
+- sindarin: ast
+  english: dust; pollen
+  tag: A
+  note: pollen sense used here
+  pages:
+  - loth
+  - niw
+- sindarin: athae
+  english: medicine, healing herb
+  tag: '?'
+  note: ''
+  pages:
+  - nestad
 - sindarin: athor
   english: doctor
   tag: N
   note: Paul Strack
   pages:
   - hun
+  - nestad
 - sindarin: balt
   english: force
   tag: A
   note: → i valt
   pages:
+  - agladvalt
   - lungthaes
 - sindarin: bâr
   english: house
@@ -136,6 +165,7 @@
   note: '[mb-] pl. bair; mi + soft → mi mair'
   pages:
   - draug
+  - sir
 - sindarin: baran
   english: brown
   tag: A
@@ -155,6 +185,13 @@
   note: → veria (after subject)
   pages:
   - amar
+  - nestad
+- sindarin: beriad
+  english: vaccine (lit. 'protecting')
+  tag: C
+  note: gerund of beria-; 'vaccine' sense coined here
+  pages:
+  - nestad
 - sindarin: bloss
   english: wheat
   tag: E
@@ -171,8 +208,9 @@
 - sindarin: born
   english: hot
   tag: A
-  note: ''
+  note: dae vorn 'very hot'
   pages:
+  - ilu
   - nen
 - sindarin: bothol
   english: oven
@@ -201,8 +239,9 @@
 - sindarin: cair
   english: ship
   tag: A
-  note: mi + soft → mi gair
+  note: → i gair, mi gair
   pages:
+  - cair
   - gaearon
 - sindarin: calad
   english: light
@@ -220,16 +259,30 @@
 - sindarin: cant
   english: shape, form
   tag: A
-  note: pl. cent → i chent
+  note: pl. cent → gent (object)
   pages:
+  - gil
   - ithil
   - nen
+- sindarin: car-
+  english: to make
+  tag: A
+  note: past agor
+  pages:
+  - teithad
+- sindarin: caran
+  english: red
+  tag: A
+  note: pl. cerain
+  pages:
+  - loth
 - sindarin: caras
   english: city
   tag: A
   note: → i 'aras
   pages:
   - naurorod
+  - sir
 - sindarin: cared
   english: making
   tag: A
@@ -249,18 +302,43 @@
   pages:
   - amar
   - galadh
+- sindarin: celeth
+  english: stream
+  tag: A
+  note: pl. celith
+  pages:
+  - sir
+- sindarin: cen-
+  english: to see
+  tag: A
+  note: cenif 'we see', genir 'they see' (soft)
+  pages:
+  - gil
 - sindarin: cenedril
   english: mirror; screen
   tag: C
   note: attested 'mirror'; 'screen' sense coined here
   pages:
   - gonodaud
+  - teithad
 - sindarin: cevembast
   english: earthquake
   tag: N
   note: Paul Strack; ceven + past
   pages:
   - naurorod
+- sindarin: cirias
+  english: fleet
+  tag: N
+  note: ''
+  pages:
+  - cair
+- sindarin: cirion
+  english: sailor
+  tag: N
+  note: David Salo
+  pages:
+  - cair
 - sindarin: cîw
   english: new
   tag: A
@@ -321,8 +399,9 @@
 - sindarin: dag-
   english: to slay
   tag: A
-  note: '[nd-]; 3sg → nâg (soft)'
+  note: '[nd-]; 3sg dâg'
   pages:
+  - agladvalt
   - naur
 - sindarin: dartha-
   english: to remain, wait
@@ -337,6 +416,7 @@
   note: '[nd-]'
   pages:
   - bas
+  - ross
 - sindarin: draug
   english: wolf
   tag: A
@@ -349,6 +429,12 @@
   note: mi + soft → mi dhû
   pages:
   - draug
+- sindarin: duin
+  english: (large) river
+  tag: A
+  note: ''
+  pages:
+  - sir
 - sindarin: echuia-
   english: to wake
   tag: N
@@ -375,6 +461,12 @@
   note: ''
   pages:
   - bas
+- sindarin: elchith
+  english: nebula, star-cloud; galaxy
+  tag: N
+  note: Ellanto; 'galaxy' sense used here
+  pages:
+  - ilu
 - sindarin: enedh
   english: middle, centre
   tag: A
@@ -394,6 +486,7 @@
   note: ''
   pages:
   - amar
+  - gil
 - sindarin: erynor
   english: forest fire
   tag: N
@@ -425,6 +518,7 @@
   note: pl. fain
   pages:
   - nen
+  - ross
 - sindarin: fanu
   english: gas, vapour
   tag: N
@@ -447,6 +541,7 @@
   - ithil
   - lui-in
   - naur
+  - ross
 - sindarin: firith
   english: late autumn, 'fading'
   tag: A
@@ -459,6 +554,7 @@
   note: ''
   pages:
   - aew
+  - gil
 - sindarin: gaear
   english: sea
   tag: A
@@ -498,12 +594,20 @@
   pages:
   - gonodaud
   - linnas
+  - teithad
 - sindarin: gil
   english: star
   tag: A
   note: '[ñ-]: i ñil ''the star'''
   pages:
   - anor
+  - gil
+- sindarin: giliath
+  english: the stars (all of them)
+  tag: A
+  note: class plural; mi + soft → mi ñiliath
+  pages:
+  - gil
 - sindarin: glae
   english: grass
   tag: A
@@ -516,6 +620,13 @@
   note: → 'lass (object)
   pages:
   - linnas
+- sindarin: glî
+  english: honey; nectar
+  tag: A
+  note: → 'lî (object)
+  pages:
+  - loth
+  - niw
 - sindarin: glim
   english: voice
   tag: '?'
@@ -553,11 +664,12 @@
   note: ''
   pages:
   - gonodaud
-- sindarin: Gonodaud
+- sindarin: gonodaud
   english: computer (lit. 'reckoning-device')
   tag: C
-  note: gonod- 'reckon' + gaud 'device' (soft → 'aud); pl. gonodoed
+  note: pl. gonodoed → 'onodoed (object)
   pages:
+  - agladvalt
   - gonodaud
 - sindarin: gonoded
   english: counting, arithmetic
@@ -605,12 +717,20 @@
   note: Fiona Jallings; pl. gwilir → 'wilir
   pages:
   - aew
+- sindarin: haer
+  english: far, remote
+  tag: A
+  note: → chaer (soft)
+  pages:
+  - gil
+  - ilu
 - sindarin: hâl
   english: fish
   tag: A
   note: pl. hail
   pages:
   - gaearon
+  - sir
 - sindarin: hallas
   english: height
   tag: N
@@ -654,10 +774,11 @@
   pages:
   - gonodaud
 - sindarin: hortha-
-  english: to urge on, drive
+  english: to drive, urge on
   tag: A
-  note: → chortha (after subject / relative)
+  note: a + soft → a chortha
   pages:
+  - agladvalt
   - hun
 - sindarin: host
   english: gross (144)
@@ -683,6 +804,7 @@
   note: ''
   pages:
   - galadh
+  - niw
 - sindarin: iau
   english: grain, corn
   tag: A
@@ -695,6 +817,7 @@
   note: ''
   pages:
   - amar
+  - cair
 - sindarin: iavas
   english: autumn
   tag: A
@@ -708,6 +831,12 @@
   note: ''
   pages:
   - anor
+- sindarin: ilu
+  english: universe, cosmos
+  tag: N
+  note: Paul Strack
+  pages:
+  - ilu
 - sindarin: ind
   english: inner thought, mind
   tag: A
@@ -770,6 +899,7 @@
   note: ''
   pages:
   - hun
+  - nestad
 - sindarin: laud
   english: tide
   tag: E
@@ -789,6 +919,12 @@
   note: pl. lebid
   pages:
   - gwanod
+- sindarin: lhaew
+  english: sick
+  tag: A
+  note: ''
+  pages:
+  - nestad
 - sindarin: lhôn
   english: sound
   tag: A
@@ -842,15 +978,17 @@
 - sindarin: loth
   english: flower
   tag: A
-  note: ''
+  note: pl. lyth
   pages:
   - galadh
+  - loth
 - sindarin: lû
   english: time, occasion
   tag: E
-  note: ''
+  note: lû vinui 'the first time'
   pages:
   - hun
+  - ilu
 - sindarin: lûath
   english: times, seasons
   tag: C
@@ -864,12 +1002,19 @@
   pages:
   - anor
   - hun
-- sindarin: lung
-  english: heavy
+- sindarin: luin
+  english: blue
   tag: A
   note: ''
   pages:
+  - loth
+- sindarin: lung
+  english: heavy
+  tag: A
+  note: pl. lyng
+  pages:
   - lungthaes
+  - ross
 - sindarin: lungas
   english: weight
   tag: C
@@ -908,6 +1053,12 @@
   note: → vaer
   pages:
   - naurorod
+- sindarin: malen
+  english: yellow
+  tag: A
+  note: pl. melin
+  pages:
+  - loth
 - sindarin: math
   english: food
   tag: E
@@ -920,6 +1071,12 @@
   note: ''
   pages:
   - bas
+- sindarin: mellon
+  english: friend
+  tag: A
+  note: pl. mellyn → na vellyn
+  pages:
+  - loth
 - sindarin: meneg
   english: thousand
   tag: A
@@ -938,6 +1095,12 @@
   note: pen + soft → pen vethed
   pages:
   - gwanod
+- sindarin: mín
+  english: our
+  tag: A
+  note: → vín (soft, after noun)
+  pages:
+  - ilu
 - sindarin: minui
   english: first
   tag: A
@@ -960,10 +1123,11 @@
   - draug
   - roch
 - sindarin: nab-
-  english: to take
+  english: to take, grab
   tag: E
-  note: 3sg nâb
+  note: avo nabo 'don't grab'
   pages:
+  - agladvalt
   - anorgared
   - galadh
 - sindarin: nad
@@ -1022,11 +1186,24 @@
   note: ''
   pages:
   - nen
+- sindarin: nesta-
+  english: to heal
+  tag: A
+  note: pl. nestar
+  pages:
+  - nestad
+- sindarin: nestad
+  english: healing
+  tag: A
+  note: gerund of nesta-
+  pages:
+  - nestad
 - sindarin: nim
   english: white
   tag: A
   note: ''
   pages:
+  - loth
   - roch
 - sindarin: nîr
   english: tears
@@ -1034,6 +1211,19 @@
   note: ''
   pages:
   - linnas
+- sindarin: nîw
+  english: bee
+  tag: E
+  note: pl. nîw
+  pages:
+  - loth
+  - niw
+- sindarin: niwrim
+  english: swarm, all the bees
+  tag: N
+  note: class plural
+  pages:
+  - niw
 - sindarin: nor-
   english: to run
   tag: A
@@ -1058,6 +1248,7 @@
   note: pl. ych
   pages:
   - aew
+  - niw
 - sindarin: odophaen
   english: seventy
   tag: N
@@ -1123,8 +1314,9 @@
 - sindarin: pân
   english: all
   tag: A
-  note: 'after a noun: soft → bân, pl. bain'
+  note: naid bain 'all things'
   pages:
+  - ilu
   - lungthaes
 - sindarin: pant
   english: full
@@ -1132,18 +1324,37 @@
   note: Ithil Bant 'full moon' (soft after noun)
   pages:
   - ithil
+- sindarin: parch
+  english: dry
+  tag: A
+  note: ''
+  pages:
+  - ross
 - sindarin: parf
   english: book
   tag: A
   note: → barf (object)
   pages:
   - lungthaes
+  - teithad
+- sindarin: partham
+  english: library
+  tag: N
+  note: Ellanto; parf + tham 'hall'
+  pages:
+  - teithad
 - sindarin: paur
   english: fist
   tag: A
   note: sui + soft → sui baur
   pages:
   - hun
+- sindarin: paw
+  english: sickness
+  tag: A
+  note: pl. poe; object → baw
+  pages:
+  - nestad
 - sindarin: ped-
   english: to say, speak
   tag: A
@@ -1181,6 +1392,13 @@
   note: pl. pith → a bith
   pages:
   - linnas
+  - teithad
+- sindarin: râd
+  english: path, road
+  tag: A
+  note: ''
+  pages:
+  - sir
 - sindarin: randir
   english: planet (lit. 'wanderer')
   tag: C
@@ -1223,6 +1441,12 @@
   note: ''
   pages:
   - hun
+- sindarin: rîn
+  english: (crowned) queen
+  tag: A
+  note: ''
+  pages:
+  - niw
 - sindarin: ring
   english: cold
   tag: A
@@ -1254,12 +1478,20 @@
   pages:
   - nen
   - orod
+  - ross
 - sindarin: roval
   english: winged
   tag: A
   note: ''
   pages:
   - aew
+  - niw
+- sindarin: salab
+  english: herb
+  tag: A
+  note: trî + soft → trî halab
+  pages:
+  - nestad
 - sindarin: sath
   english: part
   tag: N
@@ -1288,16 +1520,19 @@
 - sindarin: sîr
   english: river
   tag: A
-  note: ''
+  note: → i hîr, na hîr
   pages:
   - nen
   - orod
+  - sir
 - sindarin: siria-
   english: to flow
   tag: A
-  note: ''
+  note: → hiria (after subject)
   pages:
+  - agladvalt
   - nen
+  - sir
 - sindarin: sui
   english: like, as
   tag: A
@@ -1330,6 +1565,18 @@
   note: past teithant → deithant
   pages:
   - lungthaes
+- sindarin: teithad
+  english: writing
+  tag: A
+  note: gerund of teitha-
+  pages:
+  - teithad
+- sindarin: têw
+  english: letter, sign
+  tag: A
+  note: pl. tîw
+  pages:
+  - teithad
 - sindarin: thaes
   english: attraction, pull
   tag: N
@@ -1396,6 +1643,24 @@
   note: ''
   pages:
   - amar
+- sindarin: tîn
+  english: spark
+  tag: A
+  note: ''
+  pages:
+  - agladvalt
+- sindarin: tiniath
+  english: constellation, star cluster
+  tag: N
+  note: Paul Strack
+  pages:
+  - gil
+- sindarin: tir-
+  english: to watch, look at
+  tag: A
+  note: 3sg tîr → dîr
+  pages:
+  - nestad
 - sindarin: toba-
   english: to cover, roof over
   tag: A
@@ -1428,6 +1693,18 @@
   note: ''
   pages:
   - amar
+- sindarin: uil-
+  english: to rain
+  tag: E
+  note: uil 'it rains' (impersonal)
+  pages:
+  - ross
+- sindarin: urun
+  english: copper
+  tag: N
+  note: David Salo (marked uncertain by Eldamo)
+  pages:
+  - agladvalt
 - sindarin: ylin
   english: liquid
   tag: N

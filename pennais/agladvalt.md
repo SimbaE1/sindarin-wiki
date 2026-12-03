@@ -1,0 +1,54 @@
+---
+layout: article
+title: Agladvalt
+english: Electricity
+permalink: /pennais/agladvalt/
+icon: "⚡"
+category: Curu a Ist
+level: beleg
+order: 28
+facts:
+  - [Mi Ingles, Electricity]
+  - [Mi venel, "aglad (lightning)"]
+  - [Hiria trî, "urun (copper)"]
+words:
+  - [agladvalt, "electricity (lit. 'lightning-force')", C, "aglad + balt (soft → valt)"]
+  - [aglad, lightning, N, Elaran]
+  - [balt, force, A, ""]
+  - [tîn, spark, A, ""]
+  - [urun, copper, N, "David Salo (marked uncertain by Eldamo)"]
+  - [siria-, to flow, A, "→ hiria (after subject)"]
+  - [hortha-, "to drive, urge on", A, "a + soft → a chortha"]
+  - [gonodaud, computer, C, "pl. gonodoed → 'onodoed (object)"]
+  - [dag-, to slay, A, "[nd-]; 3sg dâg"]
+  - [nab-, "to take, grab", E, "avo nabo 'don't grab'"]
+---
+
+**Agladvalt** ("aglad-balt", lightning-force) i valt mi aglad. Aglad i agladvalt mi venel. Tîn: agladvalt mîw.
+
+## Agladvalt mi Mair
+
+Agladvalt hiria trî urun. Agladvalt anna galad a vôr mi mair, a chortha 'onodoed.
+
+## Cared Agladvalt
+
+Edain gerir agladvalt o naur, o nen hiriol, o gwae ah o calad Anor.
+
+## Avo!
+
+Agladvalt veleg dâg. Avo nabo urun i hiria agladvalt.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**Electricity** ("lightning-force") is the force in lightning. Lightning is electricity in the sky. A spark: a small electricity.
+
+### Electricity in houses
+Electricity flows through copper. Electricity gives light and heat in houses, and drives computers.
+
+### Making electricity
+People make electricity from fire, from flowing water, from wind and from sunlight.
+
+### Don't!
+Great electricity kills. Don't grab copper that electricity flows through.
+</details>

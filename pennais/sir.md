@@ -1,0 +1,46 @@
+---
+layout: article
+title: Sîr
+english: River
+permalink: /pennais/sir/
+icon: "🏞️"
+category: Amar a Gaear
+level: tithen
+order: 23
+facts:
+  - [Mi Ingles, River]
+  - [Duin anann, "Nil (6650 km)"]
+  - [Duin veleg, "Amazonas"]
+words:
+  - [sîr, river, A, "→ i hîr, na hîr"]
+  - [siria-, to flow, A, "relative: i hiria"]
+  - [ael, lake, A, ""]
+  - [celeth, stream, A, "pl. celith"]
+  - [duin, "(large) river", A, ""]
+  - [bâr, house, A, "[mb-] pl. bair → mair (object)"]
+  - [caras, city, A, "pl. ceraid → a geraid"]
+  - [râd, "path, road", A, ""]
+  - [hâl, fish, A, "pl. hail"]
+---
+
+**Sîr** nen i hiria trî nôr na 'aear egor na ael.
+
+## Celeth a Hîr
+
+Sîr 'ala o laew celith. Duin: sîr veleg. Nil duin dhae anann. Amazonas duin dhae veleg.
+
+## Sîr ah Edain
+
+O lû anann, Edain gerir mair a geraid na hîr. Sîr anna nen, hail a râd.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**A river** is water that flows through land to the sea or to a lake.
+
+### Stream and river
+A river grows from many streams. *Duin*: a great river. The Nile is a very long river. The Amazon is a very great river.
+
+### Rivers and people
+For a long time, people have made houses and cities by rivers. A river gives water, fish and a road.
+</details>
