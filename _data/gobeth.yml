@@ -127,6 +127,7 @@
   pages:
   - naurorod
   - pant
+  - tawar
 - sindarin: anann
   english: long (time)
   tag: A
@@ -380,6 +381,7 @@
   note: passive participle of car-; → garnen after a noun
   pages:
   - bas
+  - tawar
 - sindarin: cef
   english: soil, earth
   tag: A
@@ -554,6 +556,7 @@
   note: '[nd-]'
   pages:
   - bas
+  - dyr
   - edain
   - ross
 - sindarin: draug
@@ -1295,6 +1298,12 @@
   note: mi + soft → mi law
   pages:
   - lhon
+- sindarin: lhing
+  english: spider; spider's web
+  tag: A
+  note: ''
+  pages:
+  - lhing
 - sindarin: lhôn
   english: sound
   tag: A
@@ -1763,6 +1772,7 @@
   tag: A
   note: ''
   pages:
+  - dyr
   - eiliant
 - sindarin: odophaen
   english: seventy
@@ -1815,10 +1825,11 @@
 - sindarin: orna-
   english: to burn
   tag: E
-  note: ''
+  note: pl. ornar
   pages:
   - naur-anor
   - naur
+  - tawar
 - sindarin: orod
   english: mountain
   tag: A
@@ -1986,6 +1997,7 @@
   note: Noldorin
   pages:
   - gonodaud
+  - lhing
   - rem-amar
 - sindarin: Rem Amar
   english: the Internet (lit. 'Earth-net')
@@ -2000,6 +2012,7 @@
   note: Amar renia 'Earth wanders'
   pages:
   - anor
+  - dyr
   - hal
 - sindarin: reniar
   english: (they) wander, travel
@@ -2148,6 +2161,7 @@
   tag: A
   note: pen + soft → pen dâl
   pages:
+  - lhing
   - lhug
   - rhond
 - sindarin: talion
@@ -2186,6 +2200,7 @@
   - cair
   - naur
   - taur
+  - tawar
 - sindarin: teitha-
   english: to write
   tag: A
