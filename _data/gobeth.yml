@@ -279,6 +279,7 @@
   note: ''
   pages:
   - bas
+  - eredh
 - sindarin: bôr
   english: heat
   tag: E
@@ -423,6 +424,7 @@
   - lhug
   - math
   - nil
+  - thond
 - sindarin: celeb
   english: silver
   tag: A
@@ -495,6 +497,7 @@
   tag: A
   note: 3sg côl → gôl
   pages:
+  - eredh
   - hun
   - iaf
   - roch
@@ -700,6 +703,7 @@
   tag: A
   note: ''
   pages:
+  - eredh
   - galadh
   - iaf
 - sindarin: eria-
@@ -1143,6 +1147,7 @@
   note: from hesta- 'command' (N); pl. hist
   pages:
   - gonodaud
+  - lam-gonodoed
 - sindarin: hir-
   english: to find
   tag: A
@@ -1215,6 +1220,7 @@
   note: ''
   pages:
   - bas
+  - eredh
 - sindarin: iaur
   english: old, ancient
   tag: A
@@ -1331,6 +1337,12 @@
   pages:
   - lam
   - rhond
+- sindarin: lam gonodoed
+  english: programming language (lit. 'tongue of computers')
+  tag: C
+  note: pl. lem gonodoed
+  pages:
+  - lam-gonodoed
 - sindarin: langan
   english: lute, guitar
   tag: N
@@ -1722,6 +1734,7 @@
   - galadh
   - gwelu
   - iavas
+  - thond
   - thuiol
 - sindarin: nad
   english: thing
@@ -2333,6 +2346,7 @@
   tag: A
   note: past teithant → deithant
   pages:
+  - lam-gonodoed
   - lungthaes
 - sindarin: teithad
   english: writing
@@ -2384,6 +2398,7 @@
   tag: N
   note: ''
   pages:
+  - lam-gonodoed
   - lam
 - sindarin: thêl
   english: sister
@@ -2405,6 +2420,7 @@
   pages:
   - anorgared
   - galadh
+  - thond
 - sindarin: thoron
   english: eagle
   tag: A
