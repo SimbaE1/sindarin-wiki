@@ -251,6 +251,12 @@
   - caras
   - draug
   - sir
+- sindarin: barad
+  english: tower
+  tag: A
+  note: pl. beraid; i varad
+  pages:
+  - barad
 - sindarin: baran
   english: brown
   tag: A
@@ -1008,10 +1014,11 @@
   - agladvalt
   - gonodaud
 - sindarin: gonoded
-  english: counting, arithmetic
-  tag: N
+  english: counting, mathematics
+  tag: A
   note: David Salo
   pages:
+  - greece
   - gwanod
 - sindarin: gûr
   english: heart (inner mind)
@@ -1034,6 +1041,7 @@
   pages:
   - draug
   - egypt
+  - greece
   - linnas
   - rome
 - sindarin: gwanod
@@ -1104,6 +1112,7 @@
   tag: N
   note: Fiona Jallings
   pages:
+  - barad
   - gelaidh-iaur
   - orod
 - sindarin: hammad
@@ -1313,6 +1322,7 @@
   note: ''
   pages:
   - gonodaud
+  - greece
 - sindarin: ista-
   english: to know
   tag: A
@@ -1454,6 +1464,7 @@
   pages:
   - lhug
   - roch
+  - tuilinn
 - sindarin: lind
   english: song
   tag: A
@@ -1617,6 +1628,12 @@
   - hwand
   - naurorod
   - nil
+- sindarin: maetha-
+  english: to fight, compete
+  tag: A
+  note: a + soft → a vaethar
+  pages:
+  - greece
 - sindarin: malen
   english: yellow
   tag: A
@@ -2400,6 +2417,7 @@
   note: pl. tîw; mi + soft → mi dîw
   pages:
   - egypt
+  - greece
   - lam
   - teithad
 - sindarin: thaes
@@ -2580,6 +2598,7 @@
   - falas
   - fend
   - lhyg-iaur
+  - tuilinn
 - sindarin: toloth
   english: eight
   tag: A
@@ -2599,6 +2618,12 @@
   note: mi + soft → mi doss
   pages:
   - toss
+- sindarin: tuilinn
+  english: swallow (bird)
+  tag: A
+  note: lit. 'spring-singer'
+  pages:
+  - tuilinn
 - sindarin: uial
   english: twilight
   tag: A

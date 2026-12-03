@@ -1,0 +1,49 @@
+---
+layout: article
+title: Greece Iaur
+english: Ancient Greece
+permalink: /pennais/greece/
+icon: "🏺"
+category: Curu a Ist
+level: beleg
+order: 118
+facts:
+  - [Mi Ingles, Ancient Greece]
+  - [Os, "2500 în nui hí"]
+  - [Caras veleg, "Athens"]
+words:
+  - [gwaith, "a people", A, ""]
+  - [ist, knowledge, A, ""]
+  - [gonoded, "counting, mathematics", A, ""]
+  - [têw, letter, A, "pl. tîw"]
+  - [maetha-, "to fight, compete", A, "a + soft → a vaethar"]
+---
+
+**Greece Iaur**: gwaith veleg, os 2500 în nui hí. Caras veleg: Athens.
+
+## Ist
+
+Edain Greece istar laew: Pythagoras (gonoded), Aristotle (ist bân), Hippocrates (nestad).
+
+## Tîw Greek
+
+Edain Greece deithar mi dîw Greek. Tîw Latin dolir o dîw Greek.
+
+## Olympia
+
+Mi Olympia, Edain Greece nerir a vaethar. Hí, Edain bain ennas mi Olympics.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**Ancient Greece**: a great people, about 2500 years before now. The great city: Athens.
+
+### Knowledge
+The people of Greece knew much: Pythagoras (mathematics), Aristotle (all knowledge), Hippocrates (medicine).
+
+### Greek letters
+The people of Greece wrote in Greek letters. Latin letters come from Greek letters.
+
+### Olympia
+At Olympia, the people of Greece ran and competed (fought). Now all people are there at the Olympics.
+</details>

@@ -22,7 +22,7 @@ words:
 
 ## Cuil Hwand
 
-Hwand ú-gâr anorgared. Hwand vâd galas firiol.
+Hwand ú-gâr anorgared. Hwand vâd 'alas firiol.
 
 ## Hwand ah Edain
 
