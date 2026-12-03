@@ -39,6 +39,10 @@ Laew levain guiar mi 'aearon: hail a levain velig. I 'aearon nûr, ah i nen ring
 
 Edain reniar or i 'aearon mi gair.
 
+## Gaearon Bain
+
+Mi Amar, leben gaearon. Gaearon veleg: Pacific. Pacific doba hath veleg Amar.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -52,4 +56,7 @@ Many animals live in the ocean: fish and great animals. The ocean is deep, and t
 
 ### People on the ocean
 People travel over the ocean in ships.
+
+### All the oceans
+On Earth there are five oceans. The great ocean: the Pacific. The Pacific covers a large part of Earth (about a third).
 </details>

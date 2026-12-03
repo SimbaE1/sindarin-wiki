@@ -36,6 +36,10 @@ Edain gerir mas o lû anann. Bas brant mi vothol.
 
 Mi laew dôr, bas i math vinui.
 
+## Bas Iaur
+
+Os 14 000 în nui hí, Edain agorer mas vinui.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -46,4 +50,7 @@ People have made bread for a long time. Bread is baked in an oven.
 
 ### Bread in the world
 In many lands, bread is the first food.
+
+### Old bread
+About 14,000 years before now, people made the first bread.
 </details>

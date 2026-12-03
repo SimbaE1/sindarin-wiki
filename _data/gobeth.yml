@@ -205,6 +205,7 @@
   note: '[mb-] pl. bair; mi mâr, object mair'
   pages:
   - bar
+  - caras
   - draug
   - sir
 - sindarin: baran
@@ -341,6 +342,7 @@
   note: pl. ceraid; mi + soft → mi geraid
   pages:
   - bar
+  - caras
   - edain
   - naurorod
   - sir
@@ -490,6 +492,7 @@
   note: '[nd-]; 3sg dâg'
   pages:
   - agladvalt
+  - levain
   - naur
 - sindarin: dartha-
   english: to remain, wait
@@ -1149,6 +1152,7 @@
   tag: A
   note: pl. levain
   pages:
+  - levain
   - roch
 - sindarin: lebed
   english: finger
@@ -1368,6 +1372,7 @@
   note: pl. mellyn
   pages:
   - hu
+  - levain
   - loth
 - sindarin: meneg
   english: thousand
@@ -1758,6 +1763,7 @@
   note: or + soft → or berin
   pages:
   - aur
+  - caras
   - ithil
 - sindarin: perna-
   english: to turn
@@ -1988,10 +1994,11 @@
 - sindarin: taur
   english: forest
   tag: A
-  note: pl. toer; mi + soft → mi daur
+  note: object → daur
   pages:
   - draug
   - galadh
+  - levain
   - taur
 - sindarin: tawar
   english: wood (material)
