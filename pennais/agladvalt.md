@@ -22,6 +22,7 @@ words:
   - [gonodaud, computer, C, "pl. gonodoed → 'onodoed (object)"]
   - [dag-, to slay, A, "[nd-]; 3sg dâg"]
   - [nab-, "to take, grab", E, "avo nabo 'don't grab'"]
+  - [ista-, to know, A, "past istant"]
 ---
 
 **Agladvalt** ("aglad-balt", lightning-force) i valt mi aglad. Aglad i agladvalt mi venel. Tîn: agladvalt mîw.
@@ -33,6 +34,14 @@ Agladvalt hiria trî urun. Agladvalt anna galad a vôr mi mair, a chortha 'onodo
 ## Cared Agladvalt
 
 Edain gerir agladvalt o naur, o nen hiriol, o gwae ah o calad Anor.
+
+## Agladvalt Iaur
+
+Mi în 1752, Benjamin Franklin istant: aglad agladvalt.
+
+## Agladvalt mi Rhond
+
+Agladvalt vîw hiria mi ind a vi chûn.
 
 ## Avo!
 
@@ -48,6 +57,12 @@ Electricity flows through copper. Electricity gives light and heat in houses, an
 
 ### Making electricity
 People make electricity from fire, from flowing water, from wind and from sunlight.
+
+### Old electricity
+In the year 1752, Benjamin Franklin learned (knew): lightning is electricity.
+
+### Electricity in the body
+Small electricity flows in the mind (brain) and in the heart.
 
 ### Don't!
 Great electricity kills. Don't grab copper that electricity flows through.

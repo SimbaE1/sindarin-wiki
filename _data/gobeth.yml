@@ -224,6 +224,7 @@
   note: '[mb-] pl. bair; mi mâr, object mair'
   pages:
   - bar
+  - cair-menel
   - caras
   - draug
   - sir
@@ -313,6 +314,12 @@
   pages:
   - cair
   - gaearon
+- sindarin: cair menel
+  english: spaceship (lit. 'sky-ship')
+  tag: C
+  note: pl. cair menel
+  pages:
+  - cair-menel
 - sindarin: cair roval
   english: airplane (lit. 'winged ship')
   tag: C
@@ -838,8 +845,9 @@
 - sindarin: gaud
   english: device, contrivance
   tag: A
-  note: Noldorin; pl. goed
+  note: i 'aud
   pages:
+  - cair-menel
   - gonodaud
   - gwelu
   - linnas
@@ -1233,8 +1241,9 @@
 - sindarin: ista-
   english: to know
   tag: A
-  note: pl. istar
+  note: past istant
   pages:
+  - agladvalt
   - naur
 - sindarin: Ithil
   english: the Moon
@@ -1276,12 +1285,13 @@
   - galadh
   - lass
 - sindarin: lasta-
-  english: to listen
+  english: to listen, hear
   tag: A
-  note: ''
+  note: pl. lastar
   pages:
   - hu
   - hun
+  - lhaw
   - nestad
 - sindarin: laud
   english: tide
@@ -1323,6 +1333,7 @@
   tag: A
   note: mi + soft → mi law
   pages:
+  - lhaw
   - lhon
 - sindarin: lhing
   english: spider; spider's web
@@ -1497,6 +1508,7 @@
   note: dae + soft → dae vae
   pages:
   - hu
+  - lhaw
 - sindarin: maenas
   english: craft, art
   tag: A
@@ -1880,6 +1892,12 @@
   - naur
   - naurorod
   - thuiol
+- sindarin: pad-
+  english: to walk
+  tag: A
+  note: past pl. padrasser → badrasser
+  pages:
+  - cair-menel
 - sindarin: padra-
   english: to walk
   tag: A
@@ -1959,6 +1977,7 @@
   - gonodaud
   - lam
   - rem-amar
+  - thuiol
 - sindarin: pen
   english: without
   tag: A
