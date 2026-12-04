@@ -532,6 +532,7 @@
   - naurorod
   - persia
   - sir
+  - tan
 - sindarin: cared
   english: making
   tag: A
@@ -551,6 +552,7 @@
   note: → i gef
   pages:
   - amar
+  - cef
   - egypt
   - galadh
   - lhug
@@ -585,6 +587,7 @@
   pages:
   - gil
   - hen
+  - ol
   - penicillin
 - sindarin: cenedril
   english: mirror; screen
@@ -1104,6 +1107,7 @@
   tag: A
   note: active participle of fir-
   pages:
+  - cef
   - hwand
 - sindarin: firith
   english: late autumn, 'fading'
@@ -1182,6 +1186,7 @@
   note: → 'alas (object)
   pages:
   - anorgared
+  - cef
   - galadh
 - sindarin: ganna-
   english: to play a harp
@@ -1680,10 +1685,11 @@
 - sindarin: ind
   english: mind, inner thought
   tag: A
-  note: ''
+  note: i ind
   pages:
   - hen
   - hun
+  - ol
   - rhond
 - sindarin: io
   english: when
@@ -2226,6 +2232,7 @@
   note: ''
   pages:
   - ang
+  - tan
   - tinc
 - sindarin: morn
   english: black, dark
@@ -2477,6 +2484,7 @@
   note: ''
   pages:
   - lur
+  - ol
 - sindarin: oltha-
   english: to dream
   tag: A
@@ -2982,6 +2990,7 @@
   pages:
   - ang
   - dam
+  - tan
 - sindarin: taphaen
   english: twenty
   tag: N
