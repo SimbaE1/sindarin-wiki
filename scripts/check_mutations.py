@@ -23,6 +23,7 @@ WORD = r"\s+([" + MUTABLE + r"][\wâêîôûŷ']*)"
 GEN = r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*(?:ir|ar))\b"
 GEN_SKIP_PREV = {'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
 NUMS = {'tâd', 'canad', 'leben', 'neledh', 'eneg', 'odog', 'toloth', 'neder', 'pae', 'laew', 'mîn', 'dae', 'ennas', 'se', 'imbe'}
+IR_NOUNS = {'randir', 'lanthir', 'rochir', 'aeglir', 'tirith'}
 NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
@@ -62,6 +63,10 @@ for f in files:
                 if m.group(1).lower() in GEN_SKIP_PREV | NUMS or m.group(2).lower() in ('trî', 'tâd', 'tîw'):
                     continue
                 print(f"{f}\tverb3?\t{m.group(0)}")
+        # Plural verbs in -ir change a/o in the stem to e (car- gerir, tol- telir, dag- negir).
+        for m in re.finditer(r"\b[\w']*[aoAO][^aeiouâêîôûy\s,.:;]+ir\b", line):
+            if m.group(0).lower() not in IR_NOUNS:
+                print(f"{f}\tplural?\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

@@ -1,0 +1,47 @@
+---
+layout: article
+title: Teithgaud
+english: Printing Press
+permalink: /pennais/teithgaud/
+icon: "📰"
+category: Curu a Ist
+level: beleg
+order: 147
+facts:
+  - [Mi Ingles, Printing press]
+  - [Gutenberg, "1450, Germany"]
+words:
+  - [teithgaud, "printing press (lit. 'writing-device')", C, "teitha- + gaud; object/ab → deithgaud"]
+  - [teitha-, to write, A, "relative i + soft → i deitha"]
+  - [tinc, metal, A, "o: no mutation"]
+  - [parf, book, A, "laew parf 'many books'"]
+---
+
+**Teithgaud** ("teith-gaud", writing-device): gaud i deitha laew parf.
+
+## Gutenberg
+
+Mi 1450, Gutenberg agor deithgaud mi Germany.
+
+## Tîw o Tinc
+
+Mi deithgaud, tîw o tinc.
+
+## Ab Deithgaud
+
+Ab deithgaud, laew meneg parf. Laew Edain istar teithad.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**The printing press** ("writing-device"): a device that writes many books.
+
+### Gutenberg
+In 1450, Gutenberg made a printing press in Germany.
+
+### Letters of metal
+In a printing press, there are letters of metal.
+
+### After the printing press
+After the printing press, there were many thousand books. Many people knew writing.
+</details>

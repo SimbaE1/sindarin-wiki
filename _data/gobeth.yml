@@ -395,6 +395,7 @@
   - anorgared
   - crui
   - lass
+  - thon
 - sindarin: canad
   english: four
   tag: A
@@ -698,6 +699,7 @@
   note: pl. aech
   pages:
   - meril
+  - thon
 - sindarin: echad-
   english: to shape, make
   tag: A
@@ -2251,6 +2253,7 @@
   - china
   - lungthaes
   - teithad
+  - teithgaud
 - sindarin: partham
   english: library
   tag: N
@@ -2383,6 +2386,7 @@
   pages:
   - lui-in
   - rhiw
+  - thon
 - sindarin: rhond
   english: body
   tag: A
@@ -2578,6 +2582,7 @@
   pages:
   - lam-gonodoed
   - lungthaes
+  - teithgaud
 - sindarin: teithad
   english: writing
   tag: A
@@ -2590,6 +2595,12 @@
   note: past participle of teitha-
   pages:
   - rome
+- sindarin: teithgaud
+  english: printing press (lit. 'writing-device')
+  tag: C
+  note: teitha- + gaud; object/ab → deithgaud
+  pages:
+  - teithgaud
 - sindarin: têw
   english: letter, sign
   tag: A
@@ -2655,6 +2666,12 @@
   pages:
   - linnas
   - lui-in
+- sindarin: thôn
+  english: pine
+  tag: A
+  note: ''
+  pages:
+  - thon
 - sindarin: thond
   english: root
   tag: A
@@ -2715,6 +2732,7 @@
   pages:
   - malt
   - pant
+  - teithgaud
   - tinc
 - sindarin: tiniath
   english: constellation, star cluster
