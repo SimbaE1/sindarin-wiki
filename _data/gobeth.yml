@@ -74,6 +74,7 @@
   note: pl. aewin
   pages:
   - aew
+  - minuial
 - sindarin: aglad
   english: lightning
   tag: N
@@ -129,6 +130,7 @@
   note: ''
   pages:
   - anor
+  - japan
   - rhyn
 - sindarin: an
   english: for, to
@@ -746,6 +748,7 @@
   note: dôr [nd] + rinc
   pages:
   - dorrinc
+  - japan
 - sindarin: draug
   english: wolf
   tag: A
@@ -795,11 +798,12 @@
   pages:
   - ang
 - sindarin: echuia-
-  english: to wake
+  english: to awake
   tag: N
-  note: ''
+  note: pl. echuiar
   pages:
   - lui-in
+  - minuial
   - naurorod
 - sindarin: echuir
   english: late winter, 'stirring'
@@ -2039,6 +2043,12 @@
   - bas
   - ithil
   - lam
+- sindarin: minuial
+  english: morning twilight, morning
+  tag: A
+  note: mi + soft → mi vinuial
+  pages:
+  - minuial
 - sindarin: mîr
   english: jewel, gem
   tag: A
@@ -2138,6 +2148,7 @@
   note: naur + orod; pl. naureryd
   pages:
   - falas
+  - japan
   - naurorod
   - tol
 - sindarin: nedia-
@@ -2330,6 +2341,7 @@
   note: a + vowel → ah orchal
   pages:
   - aglad
+  - japan
   - laer
   - lanthir
   - lhon
