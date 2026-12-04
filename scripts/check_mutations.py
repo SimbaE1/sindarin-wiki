@@ -35,7 +35,7 @@ def body(path):
     s = open(path, encoding="utf-8").read().split('---', 2)[2]
     return s.split('<details')[0]
 
-files = sys.argv[1:] or sorted(glob.glob('pennais/*.md'))
+files = sys.argv[1:] or sorted(f for f in glob.glob('pennais/*.md') if not f.endswith('index.md'))
 for f in files:
     for n, line in enumerate(body(f).split('\n'), 1):
         if line.startswith(('|', '`')):
@@ -86,6 +86,9 @@ for f in files:
         # 'a' "and" is 'ah' before a vowel (consonantal i- as in iâf is fine).
         for m in re.finditer(r"(?<![\w'])a ([aeouâêôûyAEOU]|[iI](?![aâou]))[\wâêîôû']*", line):
             print(f"{f}\tah\t{m.group(0)}")
+        # 'ah' only before vowels; before a consonant it is 'a' + soft mutation (ah mi → a vi).
+        for m in re.finditer(r"(?<![\w'])[Aa]h ([b-df-hj-np-tv-xzB-DF-HJ-NP-TV-XZ][\wâêîôû']*)", line):
+            print(f"{f}\tah-cons\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

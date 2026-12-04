@@ -23,7 +23,7 @@ words:
 
 ## Amar Berna
 
-Amar berna, ah calad Anor dhanna or berin Amar. Mi berin egel, dû.
+Amar berna, a galad Anor dhanna or berin Amar. Mi berin egel, dû.
 
 ## Orith
 

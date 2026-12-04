@@ -262,6 +262,7 @@
   - dor-parch
   - loth
   - niw
+  - saturn
 - sindarin: athae
   english: medicine, healing herb
   tag: '?'
@@ -616,6 +617,7 @@
   - corf
   - gelaidh-iaur
   - norn
+  - saturn
 - sindarin: craban
   english: crow
   tag: A
@@ -859,6 +861,12 @@
   pages:
   - lam
   - noss
+- sindarin: enchui
+  english: sixth
+  tag: A
+  note: 'after a noun: vowel unchanged'
+  pages:
+  - saturn
 - sindarin: enedh
   english: middle, centre
   tag: A

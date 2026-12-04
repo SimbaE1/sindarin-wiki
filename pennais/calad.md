@@ -37,7 +37,7 @@ Calad nella or genedril. Mi genedril, cenif gent vín.
 
 ## Calad a Guil
 
-Galas nâb galad Anor mi anorgared. Pen galad, dû; ah pen galad, ú-guil.
+Galas nâb galad Anor mi anorgared. Pen galad, dû; a ben galad, ú-guil.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

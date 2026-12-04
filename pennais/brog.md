@@ -16,7 +16,7 @@ words:
   - [heleg, ice, A, "or + soft → or cheleg"]
 ---
 
-**Brôg** lavan veleg a thalion. Bruig guiar mi daur ah mi eryd.
+**Brôg** lavan veleg a thalion. Bruig guiar mi daur a vi eryd.
 
 ## Cuil Bruig
 
