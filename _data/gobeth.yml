@@ -717,10 +717,11 @@
   - nil
   - sir
 - sindarin: ech
-  english: spine, thorn
+  english: spine, needle
   tag: A
   note: pl. aech
   pages:
+  - forodtir
   - meril
   - thon
 - sindarin: echad-
@@ -762,6 +763,12 @@
   pages:
   - calad
   - eiliant
+- sindarin: eirien
+  english: daisy
+  tag: A
+  note: ''
+  pages:
+  - eirien
 - sindarin: elchith
   english: nebula, star-cloud; galaxy
   tag: N
@@ -947,6 +954,12 @@
   - gil
   - nil
   - rhyn
+- sindarin: forodtir
+  english: compass (lit. 'north-watcher')
+  tag: C
+  note: forod + tir-
+  pages:
+  - forodtir
 - sindarin: Forodwaith
   english: the Vikings (lit. 'north-people')
   tag: A
@@ -1055,9 +1068,10 @@
 - sindarin: glae
   english: grass
   tag: A
-  note: → 'lae (soft)
+  note: mi + soft → mi 'lae
   pages:
   - amon
+  - eirien
   - roch
 - sindarin: glass
   english: joy
@@ -1833,9 +1847,10 @@
 - sindarin: malen
   english: yellow
   tag: A
-  note: pl. melin
+  note: a + soft → a valen
   pages:
   - crui
+  - eirien
   - lass
   - loth
   - malt
@@ -2841,8 +2856,9 @@
 - sindarin: tir-
   english: to watch, look at
   tag: A
-  note: pl. tirir → dirir
+  note: relative i + soft → i dîr
   pages:
+  - forodtir
   - hu
   - nestad
   - tirgaud

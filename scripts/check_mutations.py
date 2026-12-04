@@ -23,7 +23,7 @@ WORD = r"\s+([" + MUTABLE + r"][\wâêîôûŷ']*)"
 GEN = r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*(?:ir|ar))\b"
 GEN_SKIP_PREV = {'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
 NUMS = {'tâd', 'canad', 'leben', 'neledh', 'eneg', 'odog', 'toloth', 'neder', 'pae', 'laew', 'mîn', 'dae', 'ennas', 'se', 'imbe'}
-IR_NOUNS = {'randir', 'lanthir', 'rochir', 'aeglir', 'tirith'}
+IR_NOUNS = {'randir', 'forodtir', 'lanthir', 'rochir', 'aeglir', 'tirith'}
 NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
