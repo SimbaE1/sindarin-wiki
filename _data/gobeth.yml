@@ -582,6 +582,12 @@
   - eiliant
   - nen
   - roch
+- sindarin: cû
+  english: bow
+  tag: A
+  note: trî / object → gû
+  pages:
+  - cu
 - sindarin: cuia-
   english: to live
   tag: A
@@ -1544,6 +1550,7 @@
   note: 'dae + soft: dae istui'
   pages:
   - craban
+  - partham-alexandria
 - sindarin: ithil
   english: moon; month
   tag: A
@@ -2368,13 +2375,15 @@
   pages:
   - china
   - lungthaes
+  - partham-alexandria
   - teithad
   - teithgaud
 - sindarin: partham
   english: library
   tag: N
-  note: Ellanto; parf + tham 'hall'
+  note: Ellanto; parf + tham 'hall'; mi + soft → mi bartham
   pages:
+  - partham-alexandria
   - teithad
 - sindarin: paur
   english: fist
@@ -2435,6 +2444,12 @@
   - linnas
   - peth
   - teithad
+- sindarin: pilin
+  english: arrow
+  tag: A
+  note: a + soft → a bilin
+  pages:
+  - cu
 - sindarin: pruin
   english: charcoal
   tag: E

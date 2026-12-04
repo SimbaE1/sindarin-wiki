@@ -25,7 +25,7 @@ words:
 
 ## Elchith
 
-Anor gil erui mi elchith veleg. Mi elchith vín, laew meneg meneg meneg gil. Mi Ilu, laew elchith.
+Anor gil erui mi elchith veleg. Mi elchith vín, laew meneg meneg meneg gîl. Mi Ilu, laew elchith.
 
 ## Calad o Giliath Chaer
 

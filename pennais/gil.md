@@ -26,7 +26,7 @@ words:
 
 ## Giliath mi Dhû
 
-Mi dhû, cenif laew gil mi venel. Edain genir gent mi ñiliath: tiniath.
+Mi dhû, cenif laew gîl mi venel. Edain genir gent mi ñiliath: tiniath.
 
 ## I Ñil Forod
 

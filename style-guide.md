@@ -99,7 +99,7 @@ Mutations change the first consonant of a word. This is the part most likely to 
 | final short *a* + one consonant | a→ai | *aran* → *erain*, *lavan* → *levain*, *galadh* → *gelaidh* |
 | unchanged | i, y, long î | *gil*, *sîr*, *în* |
 
-Plural words used in the wiki: *aewin* (aew), *droeg* (draug), *eryd* (orod), *gelaidh* (galadh), *hail* (hâl), *hîn* (hên, eye/child), *hui* (hû), *lais* (lass), *levain* (lavan), *naid* (nad), *pennais* (pennas), *pith* (peth), *rendir* (randir), *rych* (roch), *ryd* (rod), *saith* (sath), *thynd* (thond), *ych* (och), *goed* (gaud), *gonodoed* (gonodaud), *gwenyd* (gwanod).
+Plural words used in the wiki: *aewin* (aew), *droeg* (draug), *eryd* (orod), *gelaidh* (galadh), *hail* (hâl), *hîn* (hên, eye/child), *hui* (hû), *lais* (lass), *levain* (lavan), *naid* (nad), *pennais* (pennas), *pith* (peth), *rendir* (randir), *rych* (roch), *ryd* (rod), *saith* (sath), *thynd* (thond), *ych* (och), *goed* (gaud), *gonodoed* (gonodaud), *gwenyd* (gwanod), *gîl* (gil), *perf* (parf).
 
 **Class plural** *-ath* = "all of a kind": *giliath* "all the stars", *lothath* "all flowers".
 

@@ -14,10 +14,10 @@ words:
   - [teithgaud, "printing press (lit. 'writing-device')", C, "teitha- + gaud; object/ab → deithgaud"]
   - [teitha-, to write, A, "relative i + soft → i deitha"]
   - [tinc, metal, A, "o: no mutation"]
-  - [parf, book, A, "laew parf 'many books'"]
+  - [parf, book, A, "pl. perf: laew perf 'many books'"]
 ---
 
-**Teithgaud** ("teith-gaud", writing-device): gaud i deitha laew parf.
+**Teithgaud** ("teith-gaud", writing-device): gaud i deitha laew perf.
 
 ## Gutenberg
 
@@ -29,7 +29,7 @@ Mi deithgaud, tîw o tinc.
 
 ## Ab Deithgaud
 
-Ab deithgaud, laew meneg parf. Laew Edain istar teithad.
+Ab deithgaud, laew meneg perf. Laew Edain istar teithad.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
