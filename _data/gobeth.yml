@@ -358,6 +358,7 @@
   note: → i gair, mi gair
   pages:
   - cair
+  - forodwaith
   - gaearon
 - sindarin: cair menel
   english: spaceship (lit. 'sky-ship')
@@ -894,6 +895,12 @@
   - gil
   - nil
   - rhyn
+- sindarin: Forodwaith
+  english: the Vikings (lit. 'north-people')
+  tag: A
+  note: forod + gwaith
+  pages:
+  - forodwaith
 - sindarin: gaear
   english: sea
   tag: A
@@ -1220,6 +1227,7 @@
   tag: A
   note: pl. hîn
   pages:
+  - aras
   - noss
 - sindarin: hest
   english: command, instruction
@@ -1570,6 +1578,7 @@
   tag: A
   note: ''
   pages:
+  - aras
   - muig
   - roch
 - sindarin: lith
@@ -2305,6 +2314,7 @@
   pages:
   - anor
   - dyr
+  - forodwaith
   - hal
 - sindarin: reniar
   english: (they) wander, travel
@@ -2715,8 +2725,9 @@
 - sindarin: tol-
   english: to come
   tag: A
-  note: pl. tolir → dolir
+  note: pl. telir → delir
   pages:
+  - aras
   - ethuil
   - falas
   - fend

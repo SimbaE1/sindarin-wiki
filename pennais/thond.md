@@ -24,7 +24,11 @@ Thynd nebir nen o cef.
 
 ## Thynd Gelaidh
 
-Thynd galadh anann.
+Thynd galadh reniar haer mi gef.
+
+## Thynd a Math
+
+Laew thynd: math Edain. Carrot: thond.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -35,5 +39,8 @@ Thynd galadh anann.
 Roots take water from the soil.
 
 ### The roots of trees
-The roots of a tree are long.
+The roots of a tree wander far in the soil.
+
+### Roots and food
+Many roots are people's food. The carrot is a root.
 </details>
