@@ -24,7 +24,7 @@ Lhôn dúlin dae vaer.
 
 ## Dúlin mi Ethuil
 
-Dúlin linna mi ethuil a mi laer.
+Dúlin linna mi ethuil a vi laer.
 
 ## Dúlin ah Edain
 

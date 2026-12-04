@@ -104,6 +104,7 @@
   note: ''
   pages:
   - aglad
+  - alagos-veleg
   - gwae
 - sindarin: alph
   english: swan
@@ -998,10 +999,11 @@
   - ast
   - falas
 - sindarin: falf
-  english: wave, foam
+  english: foam, breaker
   tag: A
-  note: pl. felf
+  note: pl. felf; object → felf
   pages:
+  - alagos-veleg
   - falas
   - falf-veleg
   - gaearon
@@ -1469,6 +1471,7 @@
   note: object / trî → cheledh
   pages:
   - heledh
+  - ylf
 - sindarin: heleg
   english: ice
   tag: A
@@ -1483,8 +1486,9 @@
 - sindarin: hen
   english: eye
   tag: A
-  note: pl. hîn → i chîn
+  note: i + soft → i chen
   pages:
+  - alagos-veleg
   - anor
   - hen
 - sindarin: hên
@@ -2592,8 +2596,9 @@
 - sindarin: pen
   english: without
   tag: A
-  note: '+ soft: pen ''welu'
+  note: '+ soft: pen ''wae'
   pages:
+  - alagos-veleg
   - naur
   - nen
 - sindarin: perin
@@ -2948,6 +2953,7 @@
   - naur
   - taur
   - tawar
+  - ylf
 - sindarin: teitha-
   english: to write
   tag: A
@@ -3243,6 +3249,12 @@
   - agladvalt
   - rem-amar
   - tinc
+- sindarin: ylf
+  english: drinking vessel, cup
+  tag: A
+  note: pl. ylf
+  pages:
+  - ylf
 - sindarin: ylin
   english: liquid
   tag: N

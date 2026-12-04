@@ -28,7 +28,7 @@ Crebain vedir iâf a chail.
 
 ## Crebain mi Amar
 
-Crebain guiar mi Amar bân: mi daur a mi geraid.
+Crebain guiar mi Amar bân: mi daur a vi geraid.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

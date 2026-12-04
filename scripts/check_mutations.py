@@ -63,7 +63,7 @@ for f in files:
             print(f"{f}\tnasal\t{m.group(0)}")
         # 'a' "and" takes soft mutation: an unmutated c/p/t/m/s after it is suspect.
         for m in re.finditer(r"\b[Aa]\s+([cptms](?!h)[\wâêîôûŷ']*)", line):
-            if m.group(1) not in SKIP:
+            if m.group(1) not in SKIP or m.group(1) in ('mi', 'pen', 'trî', 'sui', 'mîn', 'tâd'):
                 print(f"{f}\tand\t{m.group(0)}")
         # Known base forms beginning b/d/g: never right after a soft trigger.
         for m in re.finditer(r"\b(a|mi|na|or|trî|ab|pen|sui|i)\s+(" + "|".join(BASE) + r")\b", line):
