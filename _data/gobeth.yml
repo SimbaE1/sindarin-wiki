@@ -214,6 +214,7 @@
   pages:
   - egypt
   - orod
+  - ri
 - sindarin: aras
   english: deer
   tag: A
@@ -543,6 +544,7 @@
   - eredh
   - hun
   - iaf
+  - ri
   - roch
   - sereg
 - sindarin: cor
@@ -673,6 +675,7 @@
   pages:
   - hen
   - rhond
+  - ri
 - sindarin: dôr
   english: land
   tag: A
@@ -689,6 +692,12 @@
   note: ''
   pages:
   - doron
+- sindarin: dorrinc
+  english: earthquake (lit. 'land-jerk')
+  tag: C
+  note: dôr [nd] + rinc
+  pages:
+  - dorrinc
 - sindarin: draug
   english: wolf
   tag: A
@@ -2195,6 +2204,7 @@
   tag: A
   note: ''
   pages:
+  - dorrinc
   - falf-veleg
 - sindarin: nûr
   english: deep
@@ -2514,12 +2524,25 @@
   note: tentative plural of rhân 'region'
   pages:
   - rhyn
+- sindarin: rî
+  english: crown
+  tag: A
+  note: ''
+  pages:
+  - ri
 - sindarin: rîn
   english: (crowned) queen
   tag: A
   note: ''
   pages:
   - niw
+  - ri
+- sindarin: rinc
+  english: twitch, jerk
+  tag: A
+  note: ''
+  pages:
+  - dorrinc
 - sindarin: ring
   english: cold
   tag: A
@@ -2584,9 +2607,10 @@
   - nestad
 - sindarin: sath
   english: part
-  tag: N
-  note: Elaran; object → hath
+  tag: A
+  note: pl. saith
   pages:
+  - dorrinc
   - gaearon
 - sindarin: semp
   english: flute, pipe
