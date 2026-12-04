@@ -16,7 +16,7 @@ words:
   - [istui, "learned, knowing", A, "dae + soft: dae istui"]
 ---
 
-**Craban** aew morn. Crebain guiar mi 'waith.
+**Craban** aew vorn. Crebain guiar mi 'waith.
 
 ## Crebain Istui
 

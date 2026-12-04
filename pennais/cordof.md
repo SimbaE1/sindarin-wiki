@@ -16,7 +16,7 @@ words:
   - [galadh, tree, A, "or + soft → or 'aladh"]
 ---
 
-**Cordof**: iâf caran, calen egor malen, i 'ala or 'aladh.
+**Cordof**: iâf garan, galen egor malen, i 'ala or 'aladh.
 
 ## Cordof ah Edain
 

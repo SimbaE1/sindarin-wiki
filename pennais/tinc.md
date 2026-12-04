@@ -30,7 +30,7 @@ Os 7000 în nui hí, Edain agorer 'oed o urun. Ab lû, Edain agorer 'oed o ang.
 
 ## Tinc a Naur
 
-Mi naur born, tinc moe. Ennas i dân echad i dinc.
+Mi naur vorn, tinc moe. Ennas i dân echad i dinc.
 
 ## Tinc ah Agladvalt
 

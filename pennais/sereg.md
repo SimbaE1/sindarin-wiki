@@ -21,7 +21,7 @@ words:
   - [ang, iron, A, ""]
 ---
 
-**Sereg** nen caran i hiria trî rhond.
+**Sereg** nen garan i hiria trî rhond.
 
 ## Hûn a Hereg
 

@@ -27,9 +27,9 @@ Enedh Amar haer: os 6370 km.
 
 Mi enedh, bôr veleg: os 5400 °C.
 
-## Gond Born
+## Gond Vorn
 
-Gond born dôl trî [naurorod](../naurorod/).
+Gond vorn dôl trî [naurorod](../naurorod/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

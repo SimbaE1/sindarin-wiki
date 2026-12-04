@@ -16,7 +16,7 @@ words:
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Laer**: i lû born mi în. Mi laer, aur and a dhû thent.
+**Laer**: i lû vorn mi în. Mi laer, aur and a dhû thent.
 
 ## Anor mi Laer
 

@@ -25,7 +25,7 @@ Mi daur, laew levain guiar: droeg, bruig ah aewin.
 
 ## Rostaur
 
-Rostaur: taur born, a ross dhanna ilaurui. Amazonas i rostaur veleg mi Amar.
+Rostaur: taur vorn, a ross dhanna ilaurui. Amazonas i rostaur veleg mi Amar.
 
 ## Toer ah Edain
 

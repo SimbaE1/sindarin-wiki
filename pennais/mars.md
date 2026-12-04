@@ -22,7 +22,7 @@ words:
 
 ## Crui
 
-Mars caran. Ast caran doba Mars.
+Mars caran. Ast garan doba Mars.
 
 ## Orod Orchal
 

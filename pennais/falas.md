@@ -28,7 +28,7 @@ Edain delir na falas mi laer.
 
 ## Ast Falas
 
-Ast falas nim, malen egor morn. Ast morn dôl o naurorod.
+Ast falas nim, malen egor morn. Ast vorn dôl o naurorod.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
