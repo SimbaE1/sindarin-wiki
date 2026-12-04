@@ -17,6 +17,10 @@ words:
 
 **Peth**: tîw i anna ist. Laew pith: lam.
 
+## Pith mi Lam
+
+Mi lam bân, laew meneg pith.
+
 ## Gobeth
 
 Gobeth: parf pith. Mi Barf Ist, [Gobeth](../../gobeth/) anna ammen pith bain.
@@ -25,6 +29,9 @@ Gobeth: parf pith. Mi Barf Ist, [Gobeth](../../gobeth/) anna ammen pith bain.
 <summary markdown="span">English translation</summary>
 
 **A word**: letters that give knowledge. Many words: a language.
+
+### Words in a language
+In every language, there are many thousand words.
 
 ### Dictionary
 A dictionary: a book of words. In Parf Ist, the [Gobeth](../../gobeth/) gives us all the words.

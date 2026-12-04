@@ -14,7 +14,7 @@ facts:
 words:
   - [lhûg iaur, "dinosaur (lit. 'old dragon')", C, "pl. lhŷg iaur"]
   - [fir-, "to fade, die", A, "pl. firir"]
-  - [tol-, to come, A, "pl. tolir → dolir"]
+  - [tol-, to come, A, "pl. telir → delir"]
   - [hir-, to find, A, "pl. hirir → chirir"]
   - [gelia-, to learn, N, "a + soft → a 'eliar"]
 ---
@@ -31,7 +31,7 @@ Os 66 000 000 în nui hí, gond veleg dhanna o venel na Amar. Lhŷg iaur firir.
 
 ## Aewin
 
-Ach aewin dolir o lhŷg iaur.
+Ach aewin delir o lhŷg iaur.
 
 ## Ist Lhŷg Iaur
 

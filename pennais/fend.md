@@ -13,10 +13,10 @@ facts:
 words:
   - [fend, door, A, ""]
   - [annon, "great door, gate", A, ""]
-  - [tol-, to come, A, "pl. tolir → dolir"]
+  - [tol-, to come, A, "pl. telir → delir"]
 ---
 
-**Fend** sath bâr. Edain dolir trî fend.
+**Fend** sath bâr. Edain delir trî fend.
 
 ## Annon
 

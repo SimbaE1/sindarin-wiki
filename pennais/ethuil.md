@@ -12,7 +12,7 @@ facts:
   - [Ab, "rhîw (winter)"]
 words:
   - [ethuil, spring, A, ""]
-  - [tol-, to come, A, "pl. tolir → dolir"]
+  - [tol-, to come, A, "pl. telir → delir"]
   - [aedh, nest, N, ""]
 ---
 
@@ -24,7 +24,7 @@ Mi ethuil, lyth 'alar.
 
 ## Aewin
 
-Aewin dolir o harad, a gerir aedh.
+Aewin delir o harad, a gerir aedh.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

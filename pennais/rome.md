@@ -29,7 +29,7 @@ Edain Rome agorer laew râd o gond: os 80 000 km.
 
 ## Latin
 
-Edain Rome bedir Latin. Laew lem dolir o Latin: Spanish, French, Italian.
+Edain Rome bedir Latin. Laew lem delir o Latin: Spanish, French, Italian.
 
 ## Tîw Latin
 

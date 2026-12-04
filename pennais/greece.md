@@ -27,7 +27,7 @@ Edain Greece istar laew: Pythagoras (gonoded), Aristotle (ist bân), Hippocrates
 
 ## Tîw Greek
 
-Edain Greece deithar mi dîw Greek. Tîw Latin dolir o dîw Greek.
+Edain Greece deithar mi dîw Greek. Tîw Latin delir o dîw Greek.
 
 ## Olympia
 

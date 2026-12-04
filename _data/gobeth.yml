@@ -575,6 +575,7 @@
   note: 'relative: i guia ''that lives'''
   pages:
   - anor
+  - antarctica
 - sindarin: cuil
   english: life
   tag: A
@@ -1144,6 +1145,7 @@
   note: Fiona Jallings; pl. gwilir → 'wilir
   pages:
   - aew
+  - antarctica
   - thoron
 - sindarin: gwilwen
   english: wild
@@ -1203,9 +1205,10 @@
 - sindarin: harad
   english: south
   tag: A
-  note: mi + soft → vi harad
+  note: mi + soft → mi charad
   pages:
   - aew
+  - antarctica
   - loss
   - rhyn
 - sindarin: harna-
@@ -1225,6 +1228,7 @@
   tag: A
   note: or + soft → or cheleg
   pages:
+  - antarctica
   - brog
   - loss
   - lu-heleg
@@ -1785,6 +1789,12 @@
   pages:
   - muig
   - noss
+- sindarin: meleth
+  english: love
+  tag: A
+  note: mi + soft → mi veleth
+  pages:
+  - meril
 - sindarin: mellon
   english: friend
   tag: A
@@ -1928,6 +1938,7 @@
   tag: C
   note: naur + orod; pl. naureryd
   pages:
+  - falas
   - naurorod
   - tol
 - sindarin: nedia-
@@ -2378,6 +2389,7 @@
   tag: A
   note: ''
   pages:
+  - antarctica
   - gond
   - lu-heleg
   - nen

@@ -13,6 +13,7 @@ facts:
 words:
   - [meril, rose, A, ""]
   - [toss, bush, A, ""]
+  - [meleth, love, A, "mi + soft → mi veleth"]
   - [ech, "spine, thorn", A, "pl. aech"]
 ---
 
@@ -26,6 +27,10 @@ Meril caran, nim egor malen.
 
 Or i doss, laew aech.
 
+## Meril a Meleth
+
+Meril: loth meleth. Edain annar veril mi veleth.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +41,7 @@ A rose is red, white or yellow.
 
 ### Thorns
 On the bush, there are many thorns.
+
+### The rose and love
+The rose: the flower of love. People give roses in love.
 </details>

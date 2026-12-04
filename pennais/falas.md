@@ -12,18 +12,23 @@ facts:
 words:
   - [falas, "beach, shore", A, ""]
   - [falf, "wave, foam", A, "pl. felf"]
-  - [tol-, to come, A, "pl. tolir → dolir"]
+  - [naurorod, volcano, C, ""]
+  - [tol-, to come, A, "pl. telir → delir"]
 ---
 
 **Falas**: nôr na 'aear.
 
 ## Falas a Felf
 
-Felf dolir na falas.
+Felf delir na falas.
 
 ## Falas ah Edain
 
-Edain dolir na falas mi laer.
+Edain delir na falas mi laer.
+
+## Ast Falas
+
+Ast falas nim, malen egor morn. Ast morn dôl o naurorod.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -35,4 +40,7 @@ Waves come to the beach.
 
 ### Beaches and people
 People come to the beach in summer.
+
+### The sand of the beach
+The sand of a beach is white, yellow or black. Black sand comes from a volcano.
 </details>
