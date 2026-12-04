@@ -18,7 +18,7 @@ words:
   - [doll, head, "?", "mi + soft → mi dhol"]
 ---
 
-**Rî** (crown): cor o malt, mi dhol aran.
+**Rî** (crown): corod o malt, mi dhol aran.
 
 ## Aran a Rîn
 

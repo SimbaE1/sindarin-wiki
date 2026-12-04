@@ -40,7 +40,7 @@ words:
 
 Io nen ring, heleg. Io nen born, fanu. Nen, heleg a fanu: mîn nad mi neledh cent.
 
-## I Gor Nen
+## I Gorod Nen
 
 Anor ora i nen mi 'aear, ah i nen eria na venel. Mi venel, i nen gâr fain. O fain, ross dhanna na Amar. I nen hiria mi hîr na 'aear, ah i nen aderia.
 

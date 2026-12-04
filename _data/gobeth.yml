@@ -547,25 +547,32 @@
   - ri
   - roch
   - sereg
-- sindarin: cor
-  english: ring, circle
-  tag: A
-  note: cor bân 'every ring'
-  pages:
-  - gelaidh-iaur
-  - norn
 - sindarin: cordof
   english: apple (red apple)
   tag: A
   note: object → gordof
   pages:
   - cordof
+- sindarin: corf
+  english: (finger) ring
+  tag: A
+  note: object → gorf
+  pages:
+  - corf
 - sindarin: corn
   english: round
   tag: A
   note: ''
   pages:
   - anor
+- sindarin: corod
+  english: circle, ring
+  tag: A
+  note: ab + soft → ab gorod; corod bân 'every ring'
+  pages:
+  - corf
+  - gelaidh-iaur
+  - norn
 - sindarin: craban
   english: crow
   tag: A
@@ -1636,6 +1643,7 @@
   tag: A
   note: pl. lebid
   pages:
+  - corf
   - gwanod
   - mab
   - tal
@@ -1925,6 +1933,7 @@
   tag: A
   note: mi + soft → mi veleth
   pages:
+  - corf
   - meril
 - sindarin: mellon
   english: friend

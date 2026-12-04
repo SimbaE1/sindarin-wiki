@@ -13,7 +13,7 @@ facts:
   - [General Sherman, "84 m"]
 words:
   - [galadh, tree, A, "pl. gelaidh; mi + soft → mi 'aladh"]
-  - [cor, "ring, circle", A, "cor bân 'every ring'"]
+  - [corod, "circle, ring", A, "ab + soft → ab gorod; corod bân 'every ring'"]
   - [hallas, height, N, ""]
   - [ista-, to know, A, "pl. istar"]
 ---
@@ -28,9 +28,9 @@ Galadh Methuselah, mi America, dae iaur: os 4800 în.
 
 General Sherman galadh dae veleg. Hallas dín 84 m.
 
-## Cor mi 'Aladh
+## Corod mi 'Aladh
 
-Mi 'aladh, laew cor: cor bân mîn în. Edain nediar laew cor, ah istar în i 'aladh.
+Mi 'aladh, corod ab gorod: corod bân mîn în. Edain nediar corod bân, ah istar în i 'aladh.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -44,5 +44,5 @@ The tree Methuselah, in America, is very old: about 4800 years.
 General Sherman is a very great tree. Its height is 84 m.
 
 ### Rings in a tree
-In a tree there are many rings: every ring is one year. People count the many rings, and know the years of the tree.
+In a tree, ring after ring: every ring is one year. People count every ring, and know the years of the tree.
 </details>

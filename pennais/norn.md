@@ -12,7 +12,7 @@ facts:
   - [Norn vinui, "os 5500 în nui hí"]
 words:
   - [norn, wheel, E, "pl. nyrn"]
-  - [cor, "ring, circle", A, ""]
+  - [corod, "circle, ring", A, "Eldamo: use corod for a standalone circle"]
   - [perna-, to turn, N, "relative i berna"]
   - [drogol, cart, E, "Gnomish; i dhrogol"]
   - [noriod, "car (lit. 'run-device')", N, "Luinyelle"]
@@ -20,7 +20,7 @@ words:
   - [car-, to make, A, "past pl. agorer"]
 ---
 
-**Norn** cor i berna.
+**Norn** corod i berna.
 
 ## Drogol
 

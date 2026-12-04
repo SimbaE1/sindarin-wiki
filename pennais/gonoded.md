@@ -26,7 +26,7 @@ Mi 'onoded, nediof a garif o gwenyd: tâd a dâd: canad.
 
 ## Cent
 
-Mi 'onoded, istof gent: cor (circle) a gent egil. *a² + b² = c²*: Pythagoras istant se.
+Mi 'onoded, istof gent: corod (circle) a gent egil. *a² + b² = c²*: Pythagoras istant se.
 
 ## Gonoded mi Ist Bân
 
