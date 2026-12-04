@@ -22,6 +22,10 @@ words:
 
 I lanthir orchal: Angel, mi Venezuela (979 m). Lanthir veleg: Niagara, mi America Forod.
 
+## Nen Lanthir
+
+Nen lanthir dhanna lim. Lanthir anna lhôn veleg.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +33,7 @@ I lanthir orchal: Angel, mi Venezuela (979 m). Lanthir veleg: Niagara, mi Americ
 
 ### Waterfalls on Earth
 The high waterfall: Angel, in Venezuela (979 m). A great waterfall: Niagara, in North America.
+
+### The water of a waterfall
+The water of a waterfall falls fast. A waterfall gives a great sound.
 </details>

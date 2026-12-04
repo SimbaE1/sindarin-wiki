@@ -21,6 +21,10 @@ words:
 
 Hû: nem dae vaer. Hû chîr levain trî nem.
 
+## Nem a Thuiol
+
+Trî nem, i 'welu renia na thuiol.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -28,4 +32,7 @@ Hû: nem dae vaer. Hû chîr levain trî nem.
 
 ### The noses of animals
 A dog: a very good nose. A dog finds animals through the nose.
+
+### The nose and the lungs
+Through the nose, the air goes (wanders) to the lungs.
 </details>

@@ -19,7 +19,7 @@ words:
 
 ## Nîr, Naeth a 'Lass
 
-Nîr dôl o naeth egor o glass.
+Nîr delir o naeth egor o glass.
 
 ## Nîr a Chîn
 

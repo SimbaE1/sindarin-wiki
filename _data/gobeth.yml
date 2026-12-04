@@ -162,6 +162,7 @@
   pages:
   - anorgared
   - nen
+  - tathar
 - sindarin: annabon
   english: elephant
   tag: A
@@ -643,6 +644,12 @@
   - hun
   - lond
   - orod
+- sindarin: dath
+  english: hole, pit
+  tag: A
+  note: + morn → dath vorn
+  pages:
+  - dath-vorn
 - sindarin: doll
   english: head
   tag: A
@@ -746,6 +753,7 @@
   note: Ellanto
   pages:
   - anor
+  - dath-vorn
   - ilu
   - tirgaud
 - sindarin: emel
@@ -761,6 +769,7 @@
   note: ''
   pages:
   - amar
+  - dath-vorn
   - lungthaes
   - naur-anor
 - sindarin: eneg
@@ -1714,6 +1723,7 @@
   note: dae + soft → dae lung
   pages:
   - annabon
+  - dath-vorn
   - lungthaes
   - naur-anor
   - ross
