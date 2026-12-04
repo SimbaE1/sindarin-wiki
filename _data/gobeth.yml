@@ -31,6 +31,12 @@
   pages:
   - eiliant
   - gwath
+- sindarin: aduial
+  english: evening
+  tag: A
+  note: ''
+  pages:
+  - venus
 - sindarin: aedh
   english: nest
   tag: E
@@ -358,7 +364,9 @@
   note: dae vorn 'very hot'
   pages:
   - ilu
+  - mercury
   - nen
+  - venus
 - sindarin: bothol
   english: oven
   tag: E
@@ -2073,6 +2081,7 @@
   - bas
   - ithil
   - lam
+  - mercury
 - sindarin: minuial
   english: morning twilight, morning
   tag: A
@@ -2676,6 +2685,7 @@
   - antarctica
   - gond
   - lu-heleg
+  - mercury
   - nen
 - sindarin: roch
   english: horse
@@ -2794,6 +2804,12 @@
   note: ''
   pages:
   - gwae
+- sindarin: tadui
+  english: second
+  tag: A
+  note: after a noun → dadui
+  pages:
+  - venus
 - sindarin: tâl
   english: foot
   tag: A
