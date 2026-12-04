@@ -33,7 +33,7 @@ Edain agorer vellyn o levain: hui, muig, rych.
 
 ## Levain Firiol
 
-Edain negir daur, a laew levain fîr.
+Edain negir daur, a laew levain firir.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

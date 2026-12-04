@@ -15,7 +15,7 @@ words:
   - [gobeth, "dictionary, word list", N, ""]
 ---
 
-**Peth**: tîw i anna ist. Laew pith: lam.
+**Peth**: tîw i annar ist. Laew pith: lam.
 
 ## Pith mi Lam
 

@@ -21,7 +21,7 @@ words:
 
 ## Cuil Thoron
 
-Thoron fara levain mîw: lhŷg ah hail. Thoron gâr aedh mi orod orchal.
+Thoron fara levain vîw: lhŷg ah hail. Thoron gâr aedh mi orod orchal.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

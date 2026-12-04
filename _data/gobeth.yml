@@ -644,6 +644,7 @@
   - hun
   - lond
   - orod
+  - sing
 - sindarin: dath
   english: hole, pit
   tag: A
@@ -793,6 +794,7 @@
   pages:
   - rad-nen
   - rhyn
+  - sing
 - sindarin: erui
   english: single, alone
   tag: A
@@ -2089,6 +2091,7 @@
   pages:
   - gwae
   - noriod
+  - olympics
   - roch
 - sindarin: norad
   english: running
@@ -2535,6 +2538,7 @@
   pages:
   - bas
   - gaearon
+  - sing
 - sindarin: sîr
   english: river
   tag: A
@@ -2854,6 +2858,7 @@
   - fend
   - india
   - lhyg-iaur
+  - olympics
   - tuilinn
 - sindarin: toloth
   english: eight
