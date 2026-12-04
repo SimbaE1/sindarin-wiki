@@ -17,7 +17,7 @@ words:
   - [istui, "learned, wise", A, ""]
 ---
 
-**Partham Alexandria**: bâr perf veleg mi Egypt, os 2300 în nui hí.
+**Partham Alexandria**: partham veleg mi Egypt, os 2300 în nui hí.
 
 ## Perf
 
@@ -34,7 +34,7 @@ Mi naur, laew perf firir.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**The Library of Alexandria**: a great house of books in Egypt, about 2300 years before now.
+**The Library of Alexandria**: a great library in Egypt, about 2300 years before now.
 
 ### Books
 In the library, there were many thousand books.

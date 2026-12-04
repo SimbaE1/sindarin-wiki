@@ -39,9 +39,10 @@
   - venus
 - sindarin: aedh
   english: nest
-  tag: E
+  tag: A
   note: pl. aedh
   pages:
+  - aedh
   - aew
   - ethuil
   - thoron
@@ -258,6 +259,7 @@
   tag: A
   note: ''
   pages:
+  - mali
   - persia
 - sindarin: ast
   english: dust; pollen
@@ -469,8 +471,9 @@
 - sindarin: car-
   english: to make, do
   tag: A
-  note: a + soft → a gerir
+  note: 3sg câr → gâr after a noun
   pages:
+  - aedh
   - cuil
   - norn
   - rad-nen
@@ -735,6 +738,12 @@
   note: + morn → dath vorn
   pages:
   - dath-vorn
+- sindarin: dín
+  english: his, her, its
+  tag: A
+  note: after a noun
+  pages:
+  - mali
 - sindarin: doll
   english: head
   tag: A
@@ -1996,6 +2005,7 @@
   tag: A
   note: ''
   pages:
+  - mali
   - malt
   - olympics
 - sindarin: malthen

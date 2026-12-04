@@ -24,6 +24,10 @@ GEN = r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*(?:ir|ar))\b"
 GEN_SKIP_PREV = {'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
 NUMS = {'tâd', 'canad', 'leben', 'neledh', 'eneg', 'odog', 'toloth', 'neder', 'pae', 'laew', 'mîn', 'dae', 'ennas', 'se', 'imbe'}
 IR_NOUNS = {'randir', 'forodtir', 'lanthir', 'rochir', 'aeglir', 'tirith'}
+PLURAL_NOUNS = ['aewin', 'droeg', 'eryd', 'gelaidh', 'hail', 'chail', 'hîn', 'chîn', 'hui', 'lais', 'levain',
+                'naid', 'pennais', 'pith', 'rendir', 'rych', 'ryd', 'saith', 'thynd', 'ych', 'goed', "'oed",
+                'gonodoed', 'gwenyd', 'gîl', 'perf', 'cîr', 'ceraid', 'geraid', 'edain', 'crebain', 'mellyn',
+                'vellyn', 'felf', 'aech', 'eilph', 'bruig', 'niwrim', 'tîw', 'dîw', 'emyn', 'giliath', 'ñiliath']
 NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
@@ -89,6 +93,9 @@ for f in files:
         # 'ah' only before vowels; before a consonant it is 'a' + soft mutation (ah mi → a vi).
         for m in re.finditer(r"(?<![\w'])[Aa]h ([b-df-hj-np-tv-xzB-DF-HJ-NP-TV-XZ][\wâêîôû']*)", line):
             print(f"{f}\tah-cons\t{m.group(0)}")
+        # Plural noun + singular 'beleg/veleg' (should be belig/velig).
+        for m in re.finditer(r"\b(" + "|".join(PLURAL_NOUNS) + r")\s+(veleg|beleg)\b", line, re.I):
+            print(f"{f}\tpl-adj\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue
