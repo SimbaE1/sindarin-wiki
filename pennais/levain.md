@@ -12,7 +12,7 @@ facts:
   - [Cuiar mi, "nen, nôr, gwelu"]
 words:
   - [lavan, animal, A, "pl. levain"]
-  - [dag-, to slay, A, "[nd-]; pl. dagir → nagir"]
+  - [dag-, to slay, A, "[nd-]; pl. degir → negir"]
   - [taur, forest, A, "object → daur"]
   - [mellon, friend, A, "pl. mellyn"]
 ---
@@ -33,7 +33,7 @@ Edain agorer vellyn o levain: hui, muig, rych.
 
 ## Levain Firiol
 
-Edain nagir daur, a laew levain fîr.
+Edain negir daur, a laew levain fîr.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

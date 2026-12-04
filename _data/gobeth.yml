@@ -411,12 +411,13 @@
   - ithil
   - nen
 - sindarin: car-
-  english: to make
+  english: to make, do
   tag: A
   note: a + soft → a gerir
   pages:
   - cuil
   - norn
+  - rad-nen
   - teithad
 - sindarin: caran
   english: red
@@ -547,6 +548,12 @@
   pages:
   - gelaidh-iaur
   - norn
+- sindarin: cordof
+  english: apple (red apple)
+  tag: A
+  note: object → gordof
+  pages:
+  - cordof
 - sindarin: corn
   english: round
   tag: A
@@ -617,6 +624,7 @@
   pages:
   - calad
   - lanthir
+  - rad-nen
 - sindarin: dannad
   english: falling, setting
   tag: A
@@ -650,6 +658,12 @@
   - dyr
   - edain
   - ross
+- sindarin: doron
+  english: oak
+  tag: A
+  note: ''
+  pages:
+  - doron
 - sindarin: draug
   english: wolf
   tag: A
@@ -765,6 +779,7 @@
   tag: A
   note: ''
   pages:
+  - rad-nen
   - rhyn
 - sindarin: erui
   english: single, alone
@@ -832,6 +847,7 @@
   - gwelu
   - naur-anor
   - nen
+  - rad-nen
   - rendir
 - sindarin: fanui
   english: cloud
@@ -945,8 +961,9 @@
 - sindarin: galadh
   english: tree
   tag: A
-  note: pl. gelaidh; i 'aladh
+  note: or + soft → or 'aladh
   pages:
+  - cordof
   - galadh
   - gelaidh-iaur
 - sindarin: galas
@@ -1307,9 +1324,10 @@
   - hwand
 - sindarin: iâf
   english: fruit
-  tag: N
+  tag: A
   note: ''
   pages:
+  - doron
   - galadh
   - iaf
   - niw
@@ -2309,6 +2327,7 @@
   tag: A
   note: ''
   pages:
+  - rad-nen
   - rad
   - rome
   - sir
@@ -2608,10 +2627,11 @@
 - sindarin: tharn
   english: hard, rigid
   tag: A
-  note: dae + soft → dae tharn
+  note: 'th unchanged: a tharn'
   pages:
   - amar
   - ang
+  - doron
   - gond
   - mir
   - nelig
