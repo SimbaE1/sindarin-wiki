@@ -14,7 +14,7 @@ words:
   - [aedh, nest, N, ""]
 ---
 
-**Toss** galadh mîw.
+**Toss** galadh vîw.
 
 ## Toss a Lyth
 
@@ -26,7 +26,7 @@ Aewin gerir aedh mi doss.
 
 ## Toss mi Amar
 
-Mi nôr parch, laew tyss.
+Mi nôr barch, laew tyss.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

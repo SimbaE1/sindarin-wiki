@@ -39,7 +39,7 @@ words:
 
 ## Cant
 
-Anor corn a dhae veleg. Anor ú-'ond; naur beleg. Anor fanu vrassen.
+Anor corn a dhae veleg. Anor ú-'ond; naur veleg. Anor fanu vrassen.
 
 Calad Anor dôl na Amar mi doloth luig.
 

@@ -15,7 +15,7 @@ words:
   - [fara-, to hunt, A, "3sg fara"]
 ---
 
-**Rusc** lavan mîw a lint. Crui dín caran.
+**Rusc** lavan vîw a lint. Crui dín caran.
 
 ## Cuil Rusc
 

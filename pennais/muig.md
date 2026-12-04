@@ -17,7 +17,7 @@ words:
   - [lint, swift, A, ""]
 ---
 
-**Muig** lavan mîw a lint. Muig guia ah Edain o lû anann.
+**Muig** lavan vîw a lint. Muig guia ah Edain o lû anann.
 
 ## Muig a Chen
 

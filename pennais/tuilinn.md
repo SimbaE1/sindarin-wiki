@@ -16,7 +16,7 @@ words:
   - [lim, quick, A, ""]
 ---
 
-**Tuilinn** aew mîw a lint. *Tuilinn*: "linn ethuil" (spring-singer).
+**Tuilinn** aew vîw a lint. *Tuilinn*: "linn ethuil" (spring-singer).
 
 ## Tuilinn ah Ethuil
 

@@ -1,6 +1,6 @@
 ---
 layout: article
-title: Dôr Parch
+title: Dôr Barch
 english: Desert
 permalink: /pennais/dor-parch/
 icon: "🏜️"
@@ -9,22 +9,22 @@ level: tithen
 order: 126
 facts:
   - [Mi Ingles, Desert]
-  - [Dôr parch veleg, "Sahara"]
+  - [Dôr barch veleg, "Sahara"]
 words:
   - [dôr, land, A, "[nd-]"]
-  - [parch, dry, A, ""]
+  - [parch, dry, A, "after a noun → barch: Dôr Barch"]
   - [ast, "dust, sand", A, ""]
 ---
 
-**Dôr Parch** ("dry land", desert): nôr pen ross.
+**Dôr Barch** ("dry land", desert): nôr pen ross.
 
-## Dôr Parch mi Amar
+## Dôr Barch mi Amar
 
-Sahara, mi Africa, i nôr parch veleg. Ennas, ast a 'ond.
+Sahara, mi Africa, i nôr barch veleg. Ennas, ast a 'ond.
 
 ## Cuil
 
-Mi nôr parch, cuil dae vîw: lhŷg a 'alas tharn.
+Mi nôr barch, cuil dae vîw: lhŷg a 'alas tharn.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

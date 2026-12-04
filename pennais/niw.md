@@ -22,7 +22,7 @@ words:
   - [iâf, fruit, N, ""]
 ---
 
-**Nîw** lavan mîw roval. Niwrim guiar mi 'waith veleg. I niwrim gerir 'lî.
+**Nîw** lavan vîw roval. Niwrim guiar mi 'waith veleg. I niwrim gerir 'lî.
 
 ## I 'Waith
 

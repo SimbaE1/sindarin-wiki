@@ -23,7 +23,7 @@ Gwae, nen a lû anann gerir ast o gond.
 
 ## Ast mi Amar
 
-Ast mi falas a vi nôr parch.
+Ast mi falas a vi nôr barch.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

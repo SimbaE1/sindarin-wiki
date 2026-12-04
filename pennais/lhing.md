@@ -16,7 +16,7 @@ words:
   - [tâl, foot, A, ""]
 ---
 
-**Lhing** lavan mîw a toloth tâl.
+**Lhing** lavan vîw a toloth tâl.
 
 ## Rem Lhing
 

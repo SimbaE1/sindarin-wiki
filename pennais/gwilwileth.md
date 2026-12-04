@@ -16,7 +16,7 @@ words:
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Gwilwileth** lavan mîw roval.
+**Gwilwileth** lavan vîw roval.
 
 ## Cuil Gwilwileth
 
@@ -28,7 +28,7 @@ Gwilwileth Monarch renia 4000 km.
 
 ## Gwilwileth Gîw
 
-Gwilwileth 'ala o lavan mîw ah and (caterpillar).
+Gwilwileth 'ala o lavan vîw ah and (caterpillar).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

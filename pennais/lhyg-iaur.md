@@ -23,7 +23,7 @@ words:
 
 ## Laew Lhŷg Iaur
 
-Laew lhŷg iaur dae veleg: Argentinosaurus, 35 m. Lhŷg iaur egil mîw. Laew vedir 'alas; laew vedir levain.
+Laew lhŷg iaur dae velig: Argentinosaurus, 35 m. Lhŷg iaur egil ú-velig. Laew vedir 'alas; laew vedir levain.
 
 ## I 'Ond o Menel
 
@@ -43,7 +43,7 @@ Edain chirir lhŷg iaur mi 'ond, a 'eliar.
 **Dinosaurs** ("old dragons") are animals that lived on Earth from 230,000,000 years to 66,000,000 years before now.
 
 ### Many dinosaurs
-Many dinosaurs were very great: Argentinosaurus, 35 m. Other dinosaurs were small. Many ate plants; many ate animals.
+Many dinosaurs were very great: Argentinosaurus, 35 m. Other dinosaurs were not great. Many ate plants; many ate animals.
 
 ### The stone from the sky
 About 66,000,000 years before now, a great stone fell from the sky onto Earth. The dinosaurs died.

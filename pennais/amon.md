@@ -15,7 +15,7 @@ words:
   - [glae, grass, A, ""]
 ---
 
-**Amon** orod mîw.
+**Amon** orod vîw.
 
 ## Emyn a 'Alas
 

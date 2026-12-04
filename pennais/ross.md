@@ -29,7 +29,7 @@ Anor ora i nen mi 'aear. I nen eria na venel a gâr fain. Io i fain lyng, ross d
 
 ## Ross a 'Alas
 
-Galas aníra ross. Pen ross, galas fîr. Io ross ú-dhanna, i nôr parch.
+Galas aníra ross. Pen ross, galas fîr. Io ross ú-dhanna, i nôr barch.
 
 ## Uil
 
