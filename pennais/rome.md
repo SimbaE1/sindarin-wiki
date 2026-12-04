@@ -25,7 +25,7 @@ Rome caras veleg mi Italy. Mi Rome, os 1 000 000 Edain.
 
 ## Râd Rome
 
-Edain Rome agorer laew râd o gond: os 80 000 km.
+Edain Rome agorer laew raid o gond: os 80 000 km.
 
 ## Latin
 

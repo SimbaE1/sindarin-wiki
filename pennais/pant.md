@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Money]
   - [Pant vinui, "Lydia, os 2600 în nui hí"]
 words:
-  - [pant, money, E, "pen + soft: pen dinc"]
+  - [pant, money, E, "pen + soft: pen dinc; pl. paint"]
   - [tinc, metal, E, "pen + soft → pen dinc"]
   - [celeb, silver, A, "a + soft → a geleb"]
   - [an, "for, to", A, "+ nasal"]
@@ -33,7 +33,7 @@ Ab lû, Edain agorer bant o parf. Mi China, os 1000 în nui hí, pant o parf vin
 
 ## Pant Gîw
 
-Hí, laew pant mi 'onodoed: pant pen dinc.
+Hí, laew paint mi 'onodoed: pant pen dinc.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

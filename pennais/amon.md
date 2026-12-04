@@ -15,7 +15,7 @@ words:
   - [glae, grass, A, ""]
 ---
 
-**Amon** orod mîw. Emyn: laew amon.
+**Amon** orod mîw.
 
 ## Emyn a 'Alas
 
@@ -28,7 +28,7 @@ O lû anann, Edain gerir mair a geraid or emyn.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**A hill** is a small mountain. *Emyn*: many hills.
+**A hill** is a small mountain.
 
 ### Hills and plants
 On hills, grass grows. Horses and other animals eat the grass.

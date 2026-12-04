@@ -27,7 +27,7 @@ words:
 
 ## Rendir o Fanu
 
-[Jupiter](../jupiter/), [Saturn](../saturn/), [Uranus](../uranus/), [Neptune](../neptune/): rendir velig o fanu. Jupiter i randir veleg. Jupiter thâg laew ithil os i randir.
+[Jupiter](../jupiter/), [Saturn](../saturn/), [Uranus](../uranus/), [Neptune](../neptune/): rendir velig o fanu. Jupiter i randir veleg.
 
 ## Pluto
 
@@ -42,7 +42,7 @@ Pluto dae vîw. Hí, Edain ú-estar Pluto randir.
 [Mercury](../mercury/), [Venus](../venus/), [Earth](../amar/), [Mars](../mars/): planets of stone, small. Earth is the third planet from the Sun.
 
 ### Planets of gas
-[Jupiter](../jupiter/), [Saturn](../saturn/), [Uranus](../uranus/), [Neptune](../neptune/): great planets of gas. Jupiter is the great planet. Jupiter pulls many moons around the planet.
+[Jupiter](../jupiter/), [Saturn](../saturn/), [Uranus](../uranus/), [Neptune](../neptune/): great planets of gas. Jupiter is the great planet.
 
 ### Pluto
 Pluto is very small. Now, people do not call Pluto a planet.

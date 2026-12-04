@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Harbour]
   - [Lond veleg, "Shanghai"]
 words:
-  - [lond, "harbour, haven", A, ""]
+  - [lond, "harbour, haven", A, "pl. lynd"]
   - [dartha-, "to stay, wait", A, "pl. darthar → dharthar"]
 ---
 
@@ -27,7 +27,7 @@ Lond veleg mi Amar: Shanghai.
 
 ## Lond a Hîr
 
-Laew lond na hîr veleg.
+Laew lynd na hîr veleg.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

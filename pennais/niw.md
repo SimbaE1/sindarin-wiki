@@ -30,7 +30,7 @@ Mi 'waith, mîn rîn. I rîn anna ych. I nîw egil gerir 'lî a mair.
 
 ## Nîw a Lyth
 
-Nîw gôl ast o loth na loth. Pen nîw, laew galas ú-gâr iâf.
+Nîw gôl ast o loth na loth. Pen nîw, laew gelais ú-gerir iâf.
 
 ## Glî
 

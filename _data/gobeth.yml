@@ -62,7 +62,7 @@
 - sindarin: ael
   english: lake, pool
   tag: A
-  note: ''
+  note: pl. aelin
   pages:
   - ael
   - alph
@@ -1521,7 +1521,7 @@
 - sindarin: hwand
   english: sponge, fungus
   tag: A
-  note: ''
+  note: pl. hwaind
   pages:
   - hwand
 - sindarin: iâf
@@ -1852,7 +1852,7 @@
 - sindarin: lond
   english: harbour, haven
   tag: A
-  note: ''
+  note: pl. lynd
   pages:
   - lond
 - sindarin: lor-
@@ -2599,7 +2599,7 @@
 - sindarin: râd
   english: path, road
   tag: A
-  note: ''
+  note: pl. raid
   pages:
   - rad-nen
   - rad
@@ -2754,7 +2754,7 @@
 - sindarin: rusc
   english: fox
   tag: A
-  note: ''
+  note: pl. rysc
   pages:
   - rusc
 - sindarin: salab
@@ -3152,7 +3152,7 @@
 - sindarin: toss
   english: bush, low tree
   tag: A
-  note: mi + soft → mi doss
+  note: mi + soft → mi doss; pl. tyss
   pages:
   - meril
   - toss

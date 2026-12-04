@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Road]
   - [Rome, "os 80 000 km"]
 words:
-  - [râd, "path, road", A, ""]
+  - [râd, "path, road", A, "pl. raid"]
   - [noriod, "car", N, "Luinyelle"]
   - [sîr, river, A, "or + soft → or hîr"]
   - [ianu, bridge, A, ""]
@@ -26,7 +26,7 @@ O lû anann, sîr i râd Edain: Edain reniar mi lynt or hîr.
 
 ## Râd Rome
 
-Edain Rome agorer laew râd o gond: os 80 000 km.
+Edain Rome agorer laew raid o gond: os 80 000 km.
 
 ## Noriod
 

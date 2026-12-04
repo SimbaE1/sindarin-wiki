@@ -17,7 +17,7 @@ words:
   - [mel-, to love, A, "3sg mêl; relative i + soft → i vêl"]
 ---
 
-**Mellon**: adan i vêl ammen. Laew mellon: mellyn.
+**Mellon**: adan i vêl ammen.
 
 ## Mellyn Levain
 
@@ -30,7 +30,7 @@ Mellyn lastar, a vellyn annar ammen 'ell.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**A friend**: a person who loves us. More than one *mellon*: *mellyn* (friends).
+**A friend**: a person who loves us.
 
 ### Friends among animals
 The dog: friend of people, for a long time.

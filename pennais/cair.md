@@ -29,7 +29,7 @@ Cair iaur aníra 'wae: gwae thâg i gair. Cair gîw aníra agladvalt egor naur.
 
 ## Cirias
 
-Laew cair: cirias.
+Laew cîr: cirias.
 
 ## Lynt Iaur
 

@@ -25,7 +25,7 @@ Lais tathar dhannar na nen.
 
 ## Tathar a Nen
 
-Tathar aníra laew nen.
+Tathar aníra nen veleg.
 
 ## Tathar mi Amar
 

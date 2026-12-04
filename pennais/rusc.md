@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Fox]
   - [Crui, "caran (red)"]
 words:
-  - [rusc, fox, A, ""]
+  - [rusc, fox, A, "pl. rysc"]
   - [fara-, to hunt, A, "3sg fara"]
 ---
 
@@ -23,7 +23,7 @@ Rusc fara levain vîw. Mi dhû, rusc fara.
 
 ## Rusc ah Edain
 
-Hí, laew rusc guiar mi geraid.
+Hí, laew rysc guiar mi geraid.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

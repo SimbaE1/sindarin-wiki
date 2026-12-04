@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Lake]
   - [Ael dae dofn, "Baikal (1642 m)"]
 words:
-  - [ael, "lake, pool", A, ""]
+  - [ael, "lake, pool", A, "pl. aelin"]
   - [tofn, "deep, low", A, "dae + soft → dae dofn"]
   - [sîr, river, A, "pl. sîr"]
 ---
@@ -20,7 +20,7 @@ words:
 
 ## Ael mi Amar
 
-Laew ael mi Amar. Baikal i ael dae dofn: 1642 m.
+Laew aelin mi Amar. Baikal i ael dae dofn: 1642 m.
 
 ## Ael a Hîr
 

@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Fungus, mushroom]
   - [Ú, "galas, lavan"]
 words:
-  - [hwand, "sponge, fungus", A, ""]
+  - [hwand, "sponge, fungus", A, "pl. hwaind"]
   - [mad-, to eat, A, "3sg mâd → vâd"]
   - [firiol, "fading, dying", A, "active participle of fir-"]
   - [maer, good, A, ""]
@@ -26,7 +26,7 @@ Hwand ú-gâr anorgared. Hwand vâd 'alas firiol.
 
 ## Hwand ah Edain
 
-Laew hwand maer an mad; laew hwand nâg.
+Laew hwaind maer an mad; laew hwaind negir.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

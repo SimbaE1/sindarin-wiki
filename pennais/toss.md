@@ -10,7 +10,7 @@ order: 97
 facts:
   - [Mi Ingles, Bush, shrub]
 words:
-  - [toss, "bush, low tree", A, "mi + soft → mi doss"]
+  - [toss, "bush, low tree", A, "mi + soft → mi doss; pl. tyss"]
   - [aedh, nest, N, ""]
 ---
 
@@ -18,7 +18,7 @@ words:
 
 ## Toss a Lyth
 
-Laew toss gerir lyth ah iâf.
+Laew tyss gerir lyth ah iâf.
 
 ## Toss a Levain
 
@@ -26,7 +26,7 @@ Aewin gerir aedh mi doss.
 
 ## Toss mi Amar
 
-Mi nôr parch, laew toss.
+Mi nôr parch, laew tyss.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
