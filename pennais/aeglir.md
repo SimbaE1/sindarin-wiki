@@ -14,6 +14,7 @@ facts:
 words:
   - [aeglir, "range of peaks", A, ""]
   - [orod, mountain, A, "pl. eryd"]
+  - [gala-, to grow, A, "after a noun → 'ala"]
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
@@ -23,6 +24,14 @@ words:
 
 Himalaya, mi Asia: i aeglir orchal. Andes, mi America Charad: i aeglir and. Alps, mi Europe.
 
+## Everest
+
+Mi Himalaya, Everest: i [orod](../orod/) orchal mi Amar (8849 m).
+
+## Lû Anann
+
+Aeglir 'ala lû anann: laew meneg în.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -30,4 +39,10 @@ Himalaya, mi Asia: i aeglir orchal. Andes, mi America Charad: i aeglir and. Alps
 
 ### Mountain ranges on Earth
 The Himalaya, in Asia: the high range. The Andes, in South America: the long range. The Alps, in Europe.
+
+### Everest
+In the Himalaya, Everest: the high [mountain](../orod/) on Earth (8849 m).
+
+### A long time
+A mountain range grows for a long time: many thousand years.
 </details>

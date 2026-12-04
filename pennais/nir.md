@@ -13,6 +13,7 @@ words:
   - [nîr, tears, A, ""]
   - [naeth, "woe, grief", A, ""]
   - [glass, joy, A, ""]
+  - [sing, salt, E, "a + soft → a hing"]
 ---
 
 **Nîr**: nen o hîn.
@@ -25,6 +26,10 @@ Nîr delir o naeth egor o glass.
 
 Nîr veriar i chîn.
 
+## Nîr a Sing
+
+Nîr: nen a [hing](../sing/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +40,7 @@ Tears come from grief or from joy.
 
 ### Tears and eyes
 Tears protect the eyes.
+
+### Tears and salt
+Tears: water and [salt](../sing/).
 </details>
