@@ -27,7 +27,7 @@ Math bân dôl o Anor: galas gâr vath trî anorgared.
 
 ## Edain a Vath
 
-O lû anann, Edain farar levain a chirir iâf. Os 10 000 în nui hí, Edain agorer 'alas mi gef. Se i cared math vinui.
+O lû anann, Edain farar levain a chirir iâf. Os 10 000 în nui hí, Edain agorer 'alas mi gef. Se i gared math vinui.
 
 ## Aes
 

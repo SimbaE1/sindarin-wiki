@@ -1244,6 +1244,12 @@
   note: 3sg hêb → i chêb
   pages:
   - gonodaud
+- sindarin: heledh
+  english: glass
+  tag: A
+  note: object / trî → cheledh
+  pages:
+  - heledh
 - sindarin: heleg
   english: ice
   tag: A
@@ -1268,6 +1274,12 @@
   pages:
   - aras
   - noss
+- sindarin: henneth
+  english: window
+  tag: A
+  note: mi + soft → mi chenneth
+  pages:
+  - heledh
 - sindarin: hest
   english: command, instruction
   tag: C
@@ -2187,11 +2199,12 @@
   - inca
   - orod
 - sindarin: os
-  english: about, around
+  english: around, about
   tag: A
   note: no mutation
   pages:
   - anor
+  - reniad
   - tol
 - sindarin: osp
   english: smoke
@@ -2382,6 +2395,13 @@
   - dyr
   - forodwaith
   - hal
+  - reniad
+- sindarin: reniad
+  english: voyage, wandering
+  tag: C
+  note: gerund of renia-
+  pages:
+  - reniad
 - sindarin: reniar
   english: (they) wander, travel
   tag: E

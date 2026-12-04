@@ -79,6 +79,10 @@ for f in files:
                 if m.group(1) == 'i' and w in PLURAL_OK:
                     continue
                     print(f"{f}\theading\t{m.group(0)}")
+        # Article/relative 'i': c/p/t never stay unchanged (soft → g/b/d, plural nasal → ch/ph/th).
+        for m in re.finditer(r"(?<![\w'])[iI] ([cptCPT](?!h)[\wâêîôûŷ']*)", line):
+            if m.group(1).lower() not in SKIP:
+                print(f"{f}\tarticle\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

@@ -23,7 +23,7 @@ words:
   - [an, "for, to", A, "+ nasal: a ngalas 'for plants'"]
   - [tol, island, A, "→ tol garnen"]
   - [toba-, to cover, A, "past tobant → dobant"]
-  - [caras, city, A, "→ i 'aras"]
+  - [caras, city, A, "→ i garas"]
 ---
 
 **Naurorod** orod naur. Mi naurorod, gond hiriol eria o enedh Amar. Gond hiriol: gond vorn ah ylin.
@@ -38,7 +38,7 @@ Lith, ab lû anann, câr gef vaer a ngalas. Hawai'i tol garnen o naurorod.
 
 ## Vesuvius
 
-Mi în 79, lith Vesuvius dobant i 'aras Pompeii.
+Mi în 79, lith Vesuvius dobant i garas Pompeii.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
