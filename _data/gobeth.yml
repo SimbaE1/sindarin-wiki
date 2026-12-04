@@ -98,6 +98,12 @@
   - agladvalt
   - cair
   - gonodaud
+- sindarin: agor
+  english: made (3sg past of car-)
+  tag: A
+  note: object after it soft
+  pages:
+  - beriad
 - sindarin: alagos
   english: storm (of wind)
   tag: A
@@ -341,6 +347,7 @@
   note: '[mb-] → i mas, object mas'
   pages:
   - bas
+  - bloss
 - sindarin: beria-
   english: to protect
   tag: A
@@ -354,8 +361,9 @@
 - sindarin: beriad
   english: vaccine (lit. 'protecting')
   tag: C
-  note: gerund of beria-; 'vaccine' sense coined here
+  note: gerund of beria-; i + soft → i veriad
   pages:
+  - beriad
   - nestad
 - sindarin: bloss
   english: wheat
@@ -363,6 +371,7 @@
   note: ''
   pages:
   - bas
+  - bloss
   - eredh
 - sindarin: bôr
   english: heat
@@ -1317,6 +1326,12 @@
   - greece
   - gwanod
   - neptune
+- sindarin: guia-
+  english: to live
+  tag: A
+  note: ú- + soft → ú-'uia
+  pages:
+  - beriad
 - sindarin: gûr
   english: heart (inner mind)
   tag: A
@@ -2072,9 +2087,10 @@
 - sindarin: maul
   english: flour
   tag: N
-  note: ''
+  note: object → vaul
   pages:
   - bas
+  - bloss
 - sindarin: mel-
   english: to love
   tag: A
@@ -2583,8 +2599,9 @@
 - sindarin: paw
   english: sickness
   tag: A
-  note: pl. poe; object → baw
+  note: pl. poe
   pages:
+  - beriad
   - nestad
 - sindarin: ped-
   english: to say, speak
