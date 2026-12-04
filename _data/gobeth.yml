@@ -444,6 +444,7 @@
   - lass
   - thon
   - uil
+  - uranus
 - sindarin: canad
   english: four
   tag: A
@@ -1267,6 +1268,7 @@
   - gonoded
   - greece
   - gwanod
+  - neptune
 - sindarin: gûr
   english: heart (inner mind)
   tag: A
@@ -1359,6 +1361,7 @@
   pages:
   - gil
   - ilu
+  - neptune
   - tirgaud
 - sindarin: hail
   english: fish
@@ -1737,7 +1740,7 @@
   note: ''
   pages:
   - mab
-- sindarin: lefnui
+- sindarin: levnui
   english: fifth
   tag: A
   note: 'after a noun: l unchanged'
@@ -1894,6 +1897,7 @@
   pages:
   - crui
   - loth
+  - uranus
 - sindarin: lung
   english: heavy
   tag: A
@@ -2434,6 +2438,12 @@
   - naurorod
   - noriod
   - thuiol
+- sindarin: othui
+  english: seventh
+  tag: A
+  note: Eldamo; vowel unchanged after a noun
+  pages:
+  - uranus
 - sindarin: pad-
   english: to walk
   tag: A
@@ -3108,6 +3118,12 @@
   - lhyg-iaur
   - olympics
   - tuilinn
+- sindarin: tollui
+  english: eighth
+  tag: A
+  note: Eldamo (VT42); after a noun → dollui
+  pages:
+  - neptune
 - sindarin: toloth
   english: eight
   tag: A

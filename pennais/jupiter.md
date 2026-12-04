@@ -9,15 +9,15 @@ level: beleg
 order: 176
 facts:
   - [Mi Ingles, Jupiter]
-  - [O Anor, "i randir lefnui (5)"]
+  - [O Anor, "i randir levnui (5)"]
   - [Ithil, "Io, Europa, Ganymede, Callisto…"]
 words:
-  - [lefnui, fifth, A, "after a noun: l unchanged"]
+  - [levnui, fifth, A, "after a noun: l unchanged"]
   - [fanu, "gas, vapour", N, ""]
   - [fanui, cloud, A, "+ caran → fanui garan"]
 ---
 
-**Jupiter**: i randir lefnui o Anor, ah i randir veleg.
+**Jupiter**: i randir levnui o Anor, ah i randir veleg.
 
 ## Randir Fanu
 

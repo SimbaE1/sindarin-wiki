@@ -1,0 +1,47 @@
+---
+layout: article
+title: Uranus
+english: Uranus
+permalink: /pennais/uranus/
+icon: "🔵"
+category: Menel
+level: beleg
+order: 180
+facts:
+  - [Mi Ingles, Uranus]
+  - [O Anor, "i randir othui (7)"]
+  - [Herschel, "1781"]
+words:
+  - [othui, seventh, A, "Eldamo; vowel unchanged after a noun"]
+  - [luin, blue, A, ""]
+  - [calen, green, A, "a + soft → a galen"]
+---
+
+**Uranus**: i randir othui o Anor.
+
+## Crui
+
+Uranus luin a galen.
+
+## Ring
+
+Uranus dae ring: −224 °C.
+
+## Herschel
+
+Mi 1781, Herschel genant Uranus trî [dîrgaud](../tirgaud/).
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**Uranus**: the seventh planet from the Sun.
+
+### Colour
+Uranus is blue and green.
+
+### Cold
+Uranus is very cold: −224 °C.
+
+### Herschel
+In 1781, Herschel saw Uranus through a [telescope](../tirgaud/).
+</details>
