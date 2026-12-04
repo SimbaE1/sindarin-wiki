@@ -21,7 +21,7 @@ WORD = r"\s+([" + MUTABLE + r"][\wâêîôûŷ']*)"
 # Generic: any word followed by a plural verb (-ir/-ar) starting with c/p/t,
 # which cannot be a soft-mutated form, so is suspicious right after a subject.
 GEN = r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*(?:ir|ar))\b"
-GEN_SKIP_PREV = {'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
+GEN_SKIP_PREV = {'laew', 'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'a', 'ah', 'i', 'o', 'os', 'egor', 'an', 'in', 'ú', 'ach', 'io', 'pi', 'avo'}
 NUMS = {'tâd', 'canad', 'leben', 'neledh', 'eneg', 'odog', 'toloth', 'neder', 'pae', 'laew', 'mîn', 'dae', 'ennas', 'se', 'imbe'}
 IR_NOUNS = {'cebir', 'randir', 'forodtir', 'lanthir', 'rochir', 'aeglir', 'tirith'}
 PLURAL_NOUNS = ['aewin', 'droeg', 'eryd', 'gelaidh', 'hail', 'chail', 'hîn', 'chîn', 'hui', 'lais', 'levain',
@@ -37,7 +37,7 @@ try:
 except Exception:
     GOBETH = set(re.findall(r"^- sindarin: (\S+?)-?$", open('_data/gobeth.yml').read(), re.M))
     GOBETH = {g.lower() for g in GOBETH}
-NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
+NOT_VERBS = {'tathar', 'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
         'glass', 'beleg', 'belig', 'born', 'brôg', 'bruig', 'dû', 'draug', 'droeg', 'dôr', 'dŷr', 'barad',

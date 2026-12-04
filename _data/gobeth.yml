@@ -372,8 +372,9 @@
 - sindarin: born
   english: hot
   tag: A
-  note: dae vorn 'very hot'
+  note: dae + soft → dae vorn
   pages:
+  - enedh-amar
   - ilu
   - mercury
   - nen
@@ -916,12 +917,13 @@
   pages:
   - saturn
 - sindarin: enedh
-  english: middle, centre
+  english: middle, centre, core
   tag: A
   note: ''
   pages:
   - amar
   - dath-vorn
+  - enedh-amar
   - lungthaes
   - naur-anor
 - sindarin: eneg
@@ -1399,8 +1401,9 @@
 - sindarin: haer
   english: far, remote
   tag: A
-  note: → chaer (soft)
+  note: 'predicate: no mutation'
   pages:
+  - enedh-amar
   - gil
   - ilu
   - neptune
@@ -2749,6 +2752,12 @@
   - lu-heleg
   - mercury
   - nen
+- sindarin: rista-
+  english: to cut
+  tag: E
+  note: pl. ristar
+  pages:
+  - sigil
 - sindarin: roch
   english: horse
   tag: A
@@ -2825,6 +2834,12 @@
   - ang
   - hun
   - sereg
+- sindarin: sigil
+  english: dagger, knife
+  tag: A
+  note: pl. sigil; trî / object → higil
+  pages:
+  - sigil
 - sindarin: sing
   english: salt
   tag: E
