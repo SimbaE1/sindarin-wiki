@@ -397,8 +397,9 @@
 - sindarin: cair roval
   english: airplane (lit. 'winged ship')
   tag: C
-  note: mi gair roval
+  note: object → gair roval
   pages:
+  - cair-roval
   - rad
 - sindarin: calad
   english: light
@@ -563,8 +564,9 @@
 - sindarin: col-
   english: to carry, bear
   tag: A
-  note: 3sg côl → gôl
+  note: 3sg côl → gôl after a noun
   pages:
+  - cair-roval
   - eredh
   - hun
   - iaf
@@ -763,6 +765,12 @@
   pages:
   - nil
   - sir
+- sindarin: dúlin
+  english: nightingale
+  tag: A
+  note: ''
+  pages:
+  - dulin
 - sindarin: ech
   english: spine, needle
   tag: A
@@ -1327,6 +1335,12 @@
   - gaearon
   - hal
   - sir
+- sindarin: half
+  english: seashell
+  tag: A
+  note: ''
+  pages:
+  - half
 - sindarin: hallas
   english: height
   tag: N
@@ -1748,9 +1762,10 @@
 - sindarin: linna-
   english: to sing
   tag: A
-  note: pl. linnar
+  note: 'relative i + soft: l unchanged'
   pages:
   - aew
+  - dulin
   - linnas
 - sindarin: linnas
   english: music
@@ -1902,8 +1917,9 @@
 - sindarin: maer
   english: good, useful
   tag: A
-  note: → vaer
+  note: dae + soft → dae vaer
   pages:
+  - dulin
   - hwand
   - naurorod
   - nil
@@ -2037,6 +2053,7 @@
   note: dae + soft → dae vîw
   pages:
   - fanui
+  - half
 - sindarin: moe
   english: soft
   tag: A
@@ -2250,6 +2267,7 @@
   tag: A
   note: ''
   pages:
+  - cair-roval
   - dorrinc
   - falf-veleg
 - sindarin: nûr
@@ -2641,9 +2659,10 @@
 - sindarin: roval
   english: winged
   tag: A
-  note: ''
+  note: pl. rovail
   pages:
   - aew
+  - cair-roval
   - gwilwileth
   - niw
 - sindarin: rusc
