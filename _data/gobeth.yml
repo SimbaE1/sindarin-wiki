@@ -841,6 +841,12 @@
   note: ''
   pages:
   - lui-in
+- sindarin: edra-
+  english: to open
+  tag: A
+  note: 'ú- + soft: vowel unchanged'
+  pages:
+  - eirien
 - sindarin: egel
   english: other
   tag: N
@@ -2105,6 +2111,7 @@
   note: → vinui (soft, after noun)
   pages:
   - bas
+  - corf
   - ithil
   - lam
   - mercury
@@ -2312,6 +2319,7 @@
   tag: A
   note: 3sg nôr
   pages:
+  - cu
   - gwae
   - noriod
   - olympics

@@ -14,6 +14,7 @@ words:
   - [corf, "(finger) ring", A, "object → gorf"]
   - [corod, "circle, ring", A, ""]
   - [lebed, finger, A, ""]
+  - [minui, first, A, "after a noun → vinui"]
   - [meleth, love, A, "mi + soft → mi veleth"]
 ---
 
@@ -23,6 +24,10 @@ words:
 
 Edain annar gorf mi veleth.
 
+## Corf Iaur
+
+Os 4000 în nui hí, Edain [Egypt](../egypt/) agorer i gorf vinui.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -30,4 +35,7 @@ Edain annar gorf mi veleth.
 
 ### The ring and love
 People give a ring in love.
+
+### The ancient ring
+About 4000 years before now, the people of [Egypt](../egypt/) made the first ring.
 </details>
