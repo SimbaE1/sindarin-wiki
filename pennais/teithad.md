@@ -32,7 +32,7 @@ Mi Amar, laew tîw: tîw Latin, tîw Greek, tîw Arabic, tîw Chinese. Sindarin 
 
 Os 5000 în, Edain deithar. Teithad vinui: Sumer ah Egypt.
 
-## Perf a Partham
+## Perf a Bartham
 
 Partham: bâr perf. Mi bartham, laew perf. Mi în 1450, Johannes Gutenberg agor 'aud i deitha berf.
 

@@ -20,7 +20,7 @@ words:
 
 **Rad Nen** ("the road of water"): nen mi Amar renia: o gaear na venel, o menel na 'aear.
 
-## Anor a Gaear
+## Anor a 'Aear
 
 Anor anna vôr na 'aear. Nen eria na venel sui fanu.
 

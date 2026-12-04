@@ -28,7 +28,7 @@ Gwelu: N₂ (78 %), O₂ (21 %) a fanu egil.
 
 ## Thuiad
 
-Mi thuiol, rhond nâb O₂ o 'welu. I hereg gôl O₂ na rhond bân. Galas anna O₂ mi anorgared.
+Mi thuiol, rhond nâb O₂ o gwelu. I hereg gôl O₂ na rhond bân. Galas anna O₂ mi anorgared.
 
 ## Gwelu Orchal
 

@@ -626,6 +626,7 @@
   - calad
   - lanthir
   - rad-nen
+  - tathar
 - sindarin: dannad
   english: falling, setting
   tag: A
@@ -1130,6 +1131,7 @@
   - draug
   - egypt
   - greece
+  - inca
   - india
   - linnas
   - maya
@@ -1594,6 +1596,12 @@
   - lhug
   - roch
   - tuilinn
+- sindarin: lîn
+  english: pool
+  tag: A
+  note: ''
+  pages:
+  - tathar
 - sindarin: lind
   english: song
   tag: A
@@ -2176,6 +2184,7 @@
   note: pl. eryd
   pages:
   - aeglir
+  - inca
   - orod
 - sindarin: os
   english: about, around
@@ -2557,6 +2566,12 @@
   pages:
   - gwanod
   - ithil
+- sindarin: tathar
+  english: willow
+  tag: A
+  note: ''
+  pages:
+  - tathar
 - sindarin: taur
   english: forest
   tag: A
@@ -2578,8 +2593,9 @@
 - sindarin: teitha-
   english: to write
   tag: A
-  note: past teithant → deithant
+  note: ú- + soft → ú-deithar
   pages:
+  - inca
   - lam-gonodoed
   - lungthaes
   - teithgaud

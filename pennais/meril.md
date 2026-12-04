@@ -27,7 +27,7 @@ Meril caran, nim egor malen.
 
 Or i doss, laew aech.
 
-## Meril a Meleth
+## Meril a Veleth
 
 Meril: loth meleth. Edain annar veril mi veleth.
 

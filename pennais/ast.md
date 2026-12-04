@@ -17,9 +17,9 @@ words:
 
 **Ast**: gond dae vîw.
 
-## Ast a Gond
+## Ast a 'Ond
 
-Gwae, nen a lû anann gerir ast o 'ond.
+Gwae, nen a lû anann gerir ast o gond.
 
 ## Ast mi Amar
 

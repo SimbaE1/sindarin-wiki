@@ -23,7 +23,7 @@ words:
 
 Mi iâf, eredh.
 
-## Eredh a Gwae
+## Eredh a 'Wae
 
 Gwae gôl laew eredh na nôr egel.
 

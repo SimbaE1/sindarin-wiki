@@ -23,7 +23,7 @@ words:
 
 **Sereg** nen caran i hiria trî rhond.
 
-## Hûn a Sereg
+## Hûn a Hereg
 
 I chûn chortha i hereg trî rhond. Sereg gôl 'welu o thuiol na rhond bân.
 
@@ -39,7 +39,7 @@ Io sereg ú-hiria, rhond fîr. Athor anna hereg o adan na adan egel.
 
 Mi rhond adan, os 5 litr sereg.
 
-## Sereg a Paw
+## Sereg a Baw
 
 Sereg gôl i 'welu, ach sereg gôl baw na rhond bân. Athor dîr i hereg an ista i baw.
 

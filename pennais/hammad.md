@@ -20,7 +20,7 @@ words:
 
 Mi rhîw, Edain anírar chammad vorn.
 
-## Hammad o Levain a Galas
+## Hammad o Levain a 'Alas
 
 Edain gerir chammad o levain a 'alas.
 

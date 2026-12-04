@@ -25,9 +25,9 @@ words:
 
 Laew lhŷg iaur dae veleg: Argentinosaurus, 35 m. Lhŷg iaur egil mîw. Laew vedir 'alas; laew vedir levain.
 
-## I Gond o Venel
+## I 'Ond o Menel
 
-Os 66 000 000 în nui hí, gond veleg dhanna o venel na Amar. Lhŷg iaur firir.
+Os 66 000 000 în nui hí, gond veleg dhanna o menel na Amar. Lhŷg iaur firir.
 
 ## Aewin
 

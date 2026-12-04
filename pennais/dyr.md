@@ -31,7 +31,7 @@ Os 300 000 000 în nui hí, dŷr bain mîn dôr veleg: Pangaea.
 
 India renia na Asia, a Himalaya 'ala.
 
-## Dŷr a Gaearon
+## Dŷr a 'Aearon
 
 Gaearon doba hath veleg Amar; dŷr i sath egel.
 

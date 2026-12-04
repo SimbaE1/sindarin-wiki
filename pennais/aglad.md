@@ -24,7 +24,7 @@ words:
 
 Ab aglad, lhôn veleg. Calad dôl lim, ach i lhôn dôl ab lû.
 
-## Aglad a Gelaidh
+## Aglad a 'Elaidh
 
 Aglad dhanna na 'elaidh orchal. Avo dhartho na 'aladh mi alagos!
 

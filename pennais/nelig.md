@@ -17,7 +17,7 @@ words:
 
 **Nelig** mi dhol. Nelig dae tharn.
 
-## Nelig a Math
+## Nelig a Vath
 
 Trî nelig, Edain vedir vath.
 

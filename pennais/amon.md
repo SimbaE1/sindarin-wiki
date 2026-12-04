@@ -17,7 +17,7 @@ words:
 
 **Amon** orod mîw. Emyn: laew amon.
 
-## Emyn a Galas
+## Emyn a 'Alas
 
 Or emyn, glae 'ala. Rych a levain egil vedir i 'lae.
 

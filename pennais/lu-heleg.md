@@ -33,7 +33,7 @@ Levain velig guiar: Mammoth a Smilodon. Mammoth: annabon iaur.
 
 Edain guiar mi lû heleg. Edain farar Mammoth.
 
-## I Methed
+## I Vethed
 
 Os 12 000 în nui hí, heleg veleg fîr.
 

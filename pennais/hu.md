@@ -20,7 +20,7 @@ words:
 
 **Hû** lavan i guia ah Edain. O lû anann, hui mellyn Edain.
 
-## Hû a Draug
+## Hû a Dhraug
 
 Hû dôl o draug. Os 15 000 în nui hí, Edain agorer vellyn o droeg.
 

@@ -48,7 +48,7 @@ Nen doba hath veleg Amar; dôr i sath egel.
 
 Gwelu os Amar. I 'welu veria ven, ah i 'welu anna ammen thûl.
 
-## Iaur a Cuil
+## Iaur a Guil
 
 Amar dae iaur: os 4 500 000 000 în. Erui mi Amar istof guil.
 

@@ -26,7 +26,7 @@ Thynd nebir nen o cef.
 
 Thynd galadh reniar haer mi gef.
 
-## Thynd a Math
+## Thynd a Vath
 
 Laew thynd: math Edain. Carrot: thond.
 

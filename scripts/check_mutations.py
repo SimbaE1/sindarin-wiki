@@ -67,6 +67,18 @@ for f in files:
         for m in re.finditer(r"\b[\w']*[aoAO][^aeiouâêîôûy\s,.:;]+ir\b", line):
             if m.group(0).lower() not in IR_NOUNS:
                 print(f"{f}\tplural?\t{m.group(0)}")
+        # 'o'/'os' take no mutation: a mutated-looking word after them is suspect.
+        for m in re.finditer(r"\b[Oo]s? (v[\wâêîôû]*|dh[\wâêîôû]*|'[\wâêîôû]*|ch[\wâêîôû]*)", line):
+            print(f"{f}\to-nomut\t{m.group(0)}")
+        # Headings are title-cased, so check them lowercased against the soft triggers.
+        if line.startswith('#'):
+            for m in re.finditer(r"\b(mi|na|or|trî|ab|pen|sui|a|i) ([\wâêîôû']+)", line.lower()):
+                w = m.group(2)
+                if w in SKIP or not (re.match(r"[cptms](?!h)", w) or w in BASE):
+                    continue
+                if m.group(1) == 'i' and w in PLURAL_OK:
+                    continue
+                    print(f"{f}\theading\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

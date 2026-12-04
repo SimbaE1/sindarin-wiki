@@ -17,11 +17,11 @@ words:
 
 **Nîr**: nen o hîn.
 
-## Nîr, Naeth a Glass
+## Nîr, Naeth a 'Lass
 
 Nîr dôl o naeth egor o glass.
 
-## Nîr a Hîn
+## Nîr a Chîn
 
 Nîr veriar i chîn.
 
