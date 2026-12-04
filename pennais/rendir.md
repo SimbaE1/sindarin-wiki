@@ -23,11 +23,11 @@ words:
 
 ## Rendir o Gond
 
-Mercury, Venus, Amar, Mars: rendir o gond, mîw. Amar i randir nail o Anor.
+[Mercury](../mercury/), [Venus](../venus/), [Amar](../amar/), [Mars](../mars/): rendir o gond, mîw. Amar i randir nail o Anor.
 
 ## Rendir o Fanu
 
-Jupiter, Saturn, Uranus, Neptune: rendir veleg o fanu. Jupiter i randir veleg. Jupiter thâg laew ithil os i randir.
+[Jupiter](../jupiter/), [Saturn](../saturn/), [Uranus](../uranus/), [Neptune](../neptune/): rendir velig o fanu. Jupiter i randir veleg. Jupiter thâg laew ithil os i randir.
 
 ## Pluto
 
@@ -39,10 +39,10 @@ Pluto dae vîw. Hí, Edain ú-estar Pluto randir.
 **The planets** are great things that wander around the Sun. Around the Sun, there are eight planets.
 
 ### Planets of stone
-Mercury, Venus, Earth, Mars: planets of stone, small. Earth is the third planet from the Sun.
+[Mercury](../mercury/), [Venus](../venus/), [Earth](../amar/), [Mars](../mars/): planets of stone, small. Earth is the third planet from the Sun.
 
 ### Planets of gas
-Jupiter, Saturn, Uranus, Neptune: great planets of gas. Jupiter is the great planet. Jupiter pulls many moons around the planet.
+[Jupiter](../jupiter/), [Saturn](../saturn/), [Uranus](../uranus/), [Neptune](../neptune/): great planets of gas. Jupiter is the great planet. Jupiter pulls many moons around the planet.
 
 ### Pluto
 Pluto is very small. Now, people do not call Pluto a planet.
