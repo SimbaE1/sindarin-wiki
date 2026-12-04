@@ -134,6 +134,7 @@ Leave it out: *Anor gil* "The Sun [is a] star". Locations too: *Sing mi nen* "Sa
 |---|---|---|
 | past (intransitive) | augment: *agor* "made", *onur* "ran" | *-s*: *erias* "rose" |
 | past (transitive) | stops: *ebent* "said" (ped-) | *-nt*: *teithant* "wrote" |
+| past, plural subject | *-er*: *agorer* "(they) made" | *-nt* → *-nner*: *nedianner* "(they) counted" |
 | future | *caratha* | *annatha* |
 | imperative | *-o*: *tiro!* | *-o*: *nesto!* |
 | gerund / infinitive | *-ed*: *cared* | *-d*: *pernad* |

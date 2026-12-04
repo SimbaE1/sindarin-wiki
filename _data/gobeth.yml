@@ -834,10 +834,11 @@
   - calad
   - draug
 - sindarin: duin
-  english: (large) river
+  english: (great) river
   tag: A
-  note: ''
+  note: i + soft → i dhuin
   pages:
+  - amazonas
   - nil
   - sir
 - sindarin: dúlin
@@ -1130,8 +1131,9 @@
 - sindarin: gaear
   english: sea
   tag: A
-  note: → i 'aear
+  note: na + soft → na 'aear
   pages:
+  - amazonas
   - gaearon
   - nen
 - sindarin: gaearon
@@ -2008,6 +2010,7 @@
   note: pl. lynt
   pages:
   - cair
+  - lunt
 - sindarin: lûr
   english: sleep
   tag: E
@@ -2833,6 +2836,7 @@
   tag: N
   note: Elaran
   pages:
+  - amazonas
   - taur
 - sindarin: roval
   english: winged
@@ -2899,6 +2903,7 @@
   pages:
   - ael
   - ianu
+  - lunt
   - nen
   - nil
   - orod
