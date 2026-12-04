@@ -11,7 +11,7 @@ Usage: python3 scripts/check_mutations.py [pennais/foo.md ...]
 import glob, re, sys
 
 MUTABLE = "bcdghmptsBCDGHMPTS"
-SKIP = {'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
+SKIP = {'guia', 'guiar', 'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
         'pae', 'meneg', 'toloth', 'taphaen', 'bain', 'bân', 'perin', 'laew', 'i', 'in'}
 VERBS = r"(vâd|mâd|gâr|gerir|aníra|anírar|anna|annar|nâb|nebir|thâg|thegir|vedir|genir|gên|cenif|deithar|agor|agorer|echad|chirir|farar|fara|gelir|gôl|velir|veriar|veria|doba|dobant|ora|nesta|nestar|dîr|lasta|lastar)"
 SUBJ = r"\b(Edain|Hîn|Rych|Hui|Droeg|Aewin|Hail|Lhŷg|Gelaidh|Galas|Levain|Gonodoed|Lais|Thoron|Muig|Hû|Draug|Roch|Anor|Ithil|Amar|Nîw|Athor|Sereg|Nen|Gwae|Aglad|Calad|Naur|Hûn|Gwelu)"
@@ -114,6 +114,9 @@ for f in files:
             base = {'g': 'c', 'b': 'p', 'd': 't'}[w[0]] + w[1:]
             if base in GOBETH and w not in GOBETH:
                 print(f"{f}\to-soft\t{m.group(0)} (→ {base}?)")
+        # cuia- 'live' softens to guia; 'uia is a double mutation.
+        for m in re.finditer(r"'uiar?\b", line):
+            print(f"{f}\tcuia\t{m.group(0)} (cuia- → guia, not 'uia)")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

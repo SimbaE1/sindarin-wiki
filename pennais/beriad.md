@@ -10,12 +10,12 @@ order: 194
 facts:
   - [Mi Ingles, Vaccine]
   - [Beriad vinui, "Jenner, 1796"]
-  - [Smallpox, "ab 1980: ú-'uia"]
+  - [Smallpox, "ab 1980: ú-guia"]
 words:
   - [beriad, "vaccine (lit. 'protecting')", C, "gerund of beria-; i + soft → i veriad"]
   - [paw, sickness, A, "pl. poe"]
   - [agor, "made (3sg past of car-)", A, "object after it soft"]
-  - [guia-, to live, A, "ú- + soft → ú-'uia"]
+  - [cuia-, to live, A, "ú- + soft → ú-guia"]
 ---
 
 **Beriad** (vaccine): nad i veria i rhond o [paw](../nestad/).
@@ -30,7 +30,7 @@ Ab veriad, Edain ú-firir o laew poe.
 
 ## Smallpox
 
-Paw *smallpox* ú-'uia hí, ab 1980.
+Paw *smallpox* ú-guia hí, ab 1980.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

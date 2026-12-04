@@ -47,6 +47,7 @@ Body: Sindarin in markdown, then a `<details class="en" markdown="1">` block hol
 - Prepositions' mutations other than *na, mi, an* are inferred, not attested.
 - *sui* "as, like" (attested in Tolkien's Sindarin Lord's Prayer), *nad* "thing" (Noldorin, listed in Eldamo NS). Use *ess* "name" (Eldamo NS), not *eneth*. *anann* is an adverb "(for) long": use the adjective *and* "long" after nouns (*râd and*); *lû anann* "for a long time" is fine. "Head" is *doll*, after *mi* → *mi dholl* (pl. *duil*).
 - No real word for "have", "become", "because". Rephrase instead.
+- "Live" is ***cuia-***: after a subject, relative *i* or *ú-* it becomes *guia* (*Edain guiar*, *ú-guia*). Never *'uia*. Plural past of A-verbs (*-nt*) is unattested: avoid it; *agorer* "(they) made" is attested.
 - The linter cannot check **attributive adjectives** (*ast garan* "red dust", *gond vorn* "hot stone"). Check every noun + adjective by hand; only a predicate after an omitted "is" stays unmutated (*Mars caran* "Mars is red").
 
 ## Local preview

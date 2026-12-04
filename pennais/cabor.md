@@ -16,7 +16,7 @@ words:
   - [dôr, land, A, "[nd-]: a vi nôr"]
 ---
 
-**Cabor** (frog): lavan vîw. Cabor 'uia mi nen a vi nôr.
+**Cabor** (frog): lavan vîw. Cabor guia mi nen a vi nôr.
 
 ## Cab-
 

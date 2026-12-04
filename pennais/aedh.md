@@ -12,6 +12,8 @@ facts:
   - [Mi, "galadh (tree)"]
 words:
   - [aedh, nest, A, ""]
+  - [glae, grass, A, "o: no mutation"]
+  - [lais, leaves, A, "pl. of lass"]
   - [car-, "to make", A, "3sg câr → gâr after a noun"]
 ---
 
@@ -19,7 +21,7 @@ words:
 
 ## Aew ah Aedh
 
-Aew gâr aedh mi 'aladh.
+Aew gâr aedh mi 'aladh, o glae a lais.
 
 ## Aedh Thoron
 
@@ -31,7 +33,7 @@ Aew gâr aedh mi 'aladh.
 **A nest**: the house of a bird.
 
 ### Bird and nest
-A bird makes a nest in a tree.
+A bird makes a nest in a tree, of grass and leaves.
 
 ### The eagle's nest
 The [eagle](../thoron/) makes a nest on a high mountain.

@@ -585,6 +585,7 @@
   pages:
   - gil
   - hen
+  - penicillin
 - sindarin: cenedril
   english: mirror; screen
   tag: C
@@ -695,6 +696,7 @@
   pages:
   - anor
   - antarctica
+  - beriad
 - sindarin: cuil
   english: life
   tag: A
@@ -1254,8 +1256,9 @@
 - sindarin: glae
   english: grass
   tag: A
-  note: mi + soft → mi 'lae
+  note: 'o: no mutation'
   pages:
+  - aedh
   - amon
   - eirien
   - minuial
@@ -1345,12 +1348,6 @@
   - greece
   - gwanod
   - neptune
-- sindarin: guia-
-  english: to live
-  tag: A
-  note: ú- + soft → ú-'uia
-  pages:
-  - beriad
 - sindarin: gûr
   english: heart (inner mind)
   tag: A
@@ -1600,6 +1597,7 @@
   note: pl. hwaind
   pages:
   - hwand
+  - penicillin
 - sindarin: iâf
   english: fruit
   tag: A
@@ -1754,6 +1752,12 @@
   pages:
   - laer
   - lui-in
+- sindarin: lais
+  english: leaves
+  tag: A
+  note: pl. of lass
+  pages:
+  - aedh
 - sindarin: lam
   english: tongue; language
   tag: A
@@ -2127,6 +2131,7 @@
   note: mi + soft → mi veleth
   pages:
   - corf
+  - mellon
   - meril
 - sindarin: mellon
   english: friend
@@ -2349,6 +2354,7 @@
   note: pl. nestar
   pages:
   - nestad
+  - penicillin
 - sindarin: nestad
   english: healing
   tag: A
@@ -2631,6 +2637,7 @@
   pages:
   - beriad
   - nestad
+  - penicillin
 - sindarin: ped-
   english: to say, speak
   tag: A
