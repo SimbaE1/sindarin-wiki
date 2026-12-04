@@ -12,6 +12,8 @@ facts:
   - [Laew, "mellyn"]
 words:
   - [mellon, friend, A, "pl. mellyn"]
+  - [lasta-, to listen, A, "pl. lastar"]
+  - [gell, joy, A, "object → 'ell"]
   - [mel-, to love, A, "3sg mêl; relative i + soft → i vêl"]
 ---
 
@@ -21,6 +23,10 @@ words:
 
 Hû: mellon Edain, o lû anann.
 
+## Mellyn
+
+Mellyn lastar, a vellyn annar ammen 'ell.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -28,4 +34,7 @@ Hû: mellon Edain, o lû anann.
 
 ### Friends among animals
 The dog: friend of people, for a long time.
+
+### Friends
+Friends listen, and friends give us joy.
 </details>

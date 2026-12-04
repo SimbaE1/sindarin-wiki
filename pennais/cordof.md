@@ -26,6 +26,10 @@ Edain vedir gordof.
 
 Cordof dôl o Asia.
 
+## Galadh Cordof
+
+Mi ethuil, galadh cordof anna loth nim. Mi iavas, galadh anna gordof.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +40,7 @@ People eat apples.
 
 ### Apples on Earth
 The apple comes from Asia.
+
+### The apple tree
+In spring, the apple tree gives white blossom. In autumn, the tree gives apples.
 </details>

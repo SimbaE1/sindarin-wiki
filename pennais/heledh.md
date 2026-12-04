@@ -25,6 +25,10 @@ Edain gerir cheledh o ast a naur.
 
 Mi chenneth, heledh.
 
+## Heledh Iaur
+
+Edain Egypt agorer cheledh, os 3500 în nui hí.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +39,7 @@ People make glass from sand and fire.
 
 ### Glass in the house
 In a window, there is glass.
+
+### Ancient glass
+The people of Egypt made glass, about 3500 years before now.
 </details>

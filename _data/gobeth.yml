@@ -265,6 +265,7 @@
   - bar
   - cair-menel
   - caras
+  - doron
   - draug
   - sir
 - sindarin: barad
@@ -1007,6 +1008,12 @@
   pages:
   - lam
   - lhyg-iaur
+- sindarin: gell
+  english: joy
+  tag: A
+  note: object → 'ell
+  pages:
+  - mellon
 - sindarin: genediad
   english: reckoning, calendar
   tag: A
@@ -1548,6 +1555,7 @@
   - hu
   - hun
   - lhaw
+  - mellon
   - nestad
 - sindarin: laud
   english: tide
@@ -2632,6 +2640,7 @@
   note: 'o: no mutation'
   pages:
   - cair
+  - doron
   - naur
   - taur
   - tawar
