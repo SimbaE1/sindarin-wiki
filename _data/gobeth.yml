@@ -621,6 +621,18 @@
   - hwand
   - levain
   - naur
+- sindarin: dam
+  english: hammer
+  tag: A
+  note: ''
+  pages:
+  - dam
+- sindarin: dam-
+  english: to hammer
+  tag: A
+  note: 3sg dâm → dhâm after a noun
+  pages:
+  - dam
 - sindarin: danna-
   english: to fall
   tag: A
@@ -844,6 +856,7 @@
   note: pl. felf
   pages:
   - falas
+  - falf-veleg
   - gaearon
   - gwael
 - sindarin: fân
@@ -1468,6 +1481,7 @@
   tag: A
   note: ''
   pages:
+  - falf-veleg
   - lu-heleg
 - sindarin: ist
   english: knowledge
@@ -2144,6 +2158,12 @@
   note: ''
   pages:
   - norn
+- sindarin: nuin
+  english: under
+  tag: A
+  note: ''
+  pages:
+  - falf-veleg
 - sindarin: nûr
   english: deep
   tag: A
@@ -2612,6 +2632,7 @@
   note: → i dân
   pages:
   - ang
+  - dam
 - sindarin: taphaen
   english: twenty
   tag: N
@@ -2640,6 +2661,7 @@
   note: 'o: no mutation'
   pages:
   - cair
+  - dam
   - doron
   - naur
   - taur
