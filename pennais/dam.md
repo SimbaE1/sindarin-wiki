@@ -23,6 +23,10 @@ words:
 
 Tân dhâm ang mi naur.
 
+## Dam Iaur
+
+Edain agorer dham o gond, os 3 000 000 în nui hí.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -30,4 +34,7 @@ Tân dhâm ang mi naur.
 
 ### The hammer and the smith
 The smith hammers iron in the fire.
+
+### The ancient hammer
+People made hammers of stone, about 3,000,000 years before now.
 </details>

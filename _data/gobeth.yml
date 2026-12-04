@@ -633,6 +633,7 @@
   note: 3sg dâm → dhâm after a noun
   pages:
   - dam
+  - tavor
 - sindarin: danna-
   english: to fall
   tag: A
@@ -813,6 +814,7 @@
   tag: A
   note: ''
   pages:
+  - gil-finnel
   - rad-nen
   - rhyn
   - sing
@@ -914,6 +916,12 @@
   pages:
   - bar
   - fend
+- sindarin: finnel
+  english: hair (braided)
+  tag: A
+  note: ''
+  pages:
+  - gil-finnel
 - sindarin: fir-
   english: to fade, die
   tag: A
@@ -1059,6 +1067,12 @@
   pages:
   - anor
   - gil
+- sindarin: gil finnel
+  english: comet (lit. 'hair-star')
+  tag: C
+  note: gil [ñ] + finnel
+  pages:
+  - gil-finnel
 - sindarin: giliath
   english: the stars (all of them)
   tag: A
@@ -1309,6 +1323,7 @@
   pages:
   - antarctica
   - brog
+  - gil-finnel
   - loss
   - lu-heleg
   - nen
@@ -1860,6 +1875,7 @@
   note: ''
   pages:
   - malt
+  - olympics
 - sindarin: malthen
   english: golden, of gold
   tag: A
@@ -1950,6 +1966,7 @@
   - celeb
   - malt
   - mir
+  - olympics
 - sindarin: mith
   english: grey
   tag: A
@@ -2670,6 +2687,12 @@
   - galadh
   - levain
   - taur
+- sindarin: tavor
+  english: woodpecker
+  tag: A
+  note: ''
+  pages:
+  - tavor
 - sindarin: tawar
   english: wood (material)
   tag: A
