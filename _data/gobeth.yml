@@ -962,6 +962,7 @@
   - anor
   - anorgared
   - gwelu
+  - jupiter
   - naur-anor
   - nen
   - rad-nen
@@ -969,9 +970,10 @@
 - sindarin: fanui
   english: cloud
   tag: A
-  note: ''
+  note: + caran → fanui garan
   pages:
   - fanui
+  - jupiter
 - sindarin: fara-
   english: to hunt
   tag: A
@@ -1719,6 +1721,12 @@
   note: ''
   pages:
   - mab
+- sindarin: lefnui
+  english: fifth
+  tag: A
+  note: 'after a noun: l unchanged'
+  pages:
+  - jupiter
 - sindarin: lhaew
   english: sick
   tag: A

@@ -23,7 +23,7 @@ words:
 
 ## Mi Enedh Anor
 
-Mi enedh Anor, i fanu (H) dae vorn a dae lung: 15 000 000 °C. Ennas, tâd nad H gerir mîn nad He. Se anna galad a vôr.
+Mi enedh Anor, i fanu (H) dae vorn a dae lung: 15 000 000 °C. Ennas, tâd naid H gerir mîn nad He. Se anna galad a vôr.
 
 ## O Enedh na Venel
 

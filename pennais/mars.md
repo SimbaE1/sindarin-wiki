@@ -30,7 +30,7 @@ Olympus Mons: i orod orchal mi rendir bain (22 km).
 
 ## Ithil
 
-Os Mars, tâd ithil: Phobos a Deimos.
+Os Mars, ithil Phobos ah ithil Deimos.
 
 ## Edain a Mars
 
@@ -48,7 +48,7 @@ Mars is red. Red dust covers Mars.
 Olympus Mons: the high mountain in all the planets (22 km).
 
 ### Moons
-Around Mars, there are two moons: Phobos and Deimos.
+Around Mars, the moon Phobos and the moon Deimos.
 
 ### People and Mars
 People do not travel to Mars. But people made devices that travel (wander) on Mars.

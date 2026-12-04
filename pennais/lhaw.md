@@ -16,7 +16,7 @@ words:
   - [mae, well, A, "dae + soft → dae vae"]
 ---
 
-**Lhaw**: tâd sath rhond i lastar lhôn. Lhaw mi dholl.
+**Lhaw**: tâd saith rhond i lastar lhôn. Lhaw mi dholl.
 
 ## Lhaw Levain
 
