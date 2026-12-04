@@ -24,6 +24,14 @@ words:
 
 Aran a rîn gelir rî.
 
+## Rî a Mîr
+
+Mi rî, laew mîr.
+
+## Rî Iaur
+
+Edain Egypt agorer rî, os 5000 în nui hí.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -31,4 +39,10 @@ Aran a rîn gelir rî.
 
 ### King and queen
 A king and a queen wear (carry) a crown.
+
+### Crown and jewels
+In a crown, there are many jewels.
+
+### Ancient crowns
+The people of Egypt made crowns, about 5000 years before now.
 </details>

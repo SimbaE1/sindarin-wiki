@@ -293,6 +293,7 @@
   - doron
   - draug
   - sir
+  - tavor
 - sindarin: barad
   english: tower
   tag: A
@@ -1338,7 +1339,7 @@
 - sindarin: half
   english: seashell
   tag: A
-  note: ''
+  note: object / mi → chalf
   pages:
   - half
 - sindarin: hallas
@@ -1667,6 +1668,7 @@
   - lhaw
   - mellon
   - nestad
+  - tavor
 - sindarin: laud
   english: tide
   tag: E

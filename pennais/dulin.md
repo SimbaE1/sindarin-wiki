@@ -22,6 +22,14 @@ words:
 
 Lhôn dúlin dae vaer.
 
+## Dúlin mi Ethuil
+
+Dúlin linna mi ethuil a mi laer.
+
+## Dúlin ah Edain
+
+O lû anann, Edain lastar dhúlin.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +37,10 @@ Lhôn dúlin dae vaer.
 
 ### The sound of the nightingale
 The sound of the nightingale is very good.
+
+### The nightingale in spring
+The nightingale sings in spring and in summer.
+
+### The nightingale and people
+For a long time, people have listened to the nightingale.
 </details>
