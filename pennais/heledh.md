@@ -4,7 +4,7 @@ title: Heledh
 english: Glass
 permalink: /pennais/heledh/
 icon: "🪟"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 150
 facts:

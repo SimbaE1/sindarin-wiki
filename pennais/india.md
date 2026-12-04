@@ -4,7 +4,7 @@ title: India Iaur
 english: Ancient India
 permalink: /pennais/india/
 icon: "🪷"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 141
 facts:

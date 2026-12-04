@@ -4,7 +4,7 @@ title: Cair Roval
 english: Airplane
 permalink: /pennais/cair-roval/
 icon: "✈️"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 168
 facts:

@@ -4,7 +4,7 @@ title: Forodwaith
 english: The Vikings
 permalink: /pennais/forodwaith/
 icon: "⛵"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 137
 facts:

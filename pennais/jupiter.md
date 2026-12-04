@@ -29,7 +29,7 @@ Mi Jupiter, fanui garan veleg: os 300 în.
 
 ## Ithil
 
-Os Jupiter, ithil Io, ithil Europa, ithil Ganymede a laew egil. Galileo genant Io a Europa trî [dîrgaud](../tirgaud/).
+Os Jupiter, ithil Io, ithil Europa, ithil Ganymede a laew egil. Galileo genant Io ah Europa trî [dîrgaud](../tirgaud/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

@@ -4,7 +4,7 @@ title: Celeb
 english: Silver
 permalink: /pennais/celeb/
 icon: "🥈"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 71
 facts:

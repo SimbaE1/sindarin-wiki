@@ -4,7 +4,7 @@ title: Norn
 english: Wheel
 permalink: /pennais/norn/
 icon: "🛞"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 41
 facts:

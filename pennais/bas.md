@@ -4,7 +4,7 @@ title: Bas
 english: Bread
 permalink: /pennais/bas/
 icon: "🍞"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 12
 facts:

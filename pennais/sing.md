@@ -4,7 +4,7 @@ title: Sing
 english: Salt
 permalink: /pennais/sing/
 icon: "🧂"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 153
 facts:

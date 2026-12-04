@@ -4,7 +4,7 @@ title: Pant
 english: Money
 permalink: /pennais/pant/
 icon: "💰"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 47
 facts:

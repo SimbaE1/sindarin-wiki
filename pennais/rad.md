@@ -4,7 +4,7 @@ title: Râd
 english: Roads
 permalink: /pennais/rad/
 icon: "🛣️"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 87
 facts:

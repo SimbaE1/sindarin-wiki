@@ -4,7 +4,7 @@ title: Rem Amar
 english: The Internet
 permalink: /pennais/rem-amar/
 icon: "🌐"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 48
 facts:

@@ -4,7 +4,7 @@ title: Calad
 english: Light
 permalink: /pennais/calad/
 icon: "💡"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 42
 facts:

@@ -4,7 +4,7 @@ title: Peth
 english: Word
 permalink: /pennais/peth/
 icon: "🔤"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 132
 facts:

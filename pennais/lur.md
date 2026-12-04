@@ -21,7 +21,7 @@ words:
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Lûr** i îdh rhond a ind. Mi dhû, Edain lerir.
+**Lûr** i îdh rhond ah ind. Mi dhû, Edain lerir.
 
 ## Lû Lûr
 

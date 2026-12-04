@@ -4,7 +4,7 @@ title: Genediad
 english: Calendar
 permalink: /pennais/genediad/
 icon: "📅"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 156
 facts:

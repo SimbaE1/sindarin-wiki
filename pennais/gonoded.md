@@ -4,7 +4,7 @@ title: Gonoded
 english: Mathematics
 permalink: /pennais/gonoded/
 icon: "📐"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 133
 facts:

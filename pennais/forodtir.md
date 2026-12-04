@@ -4,7 +4,7 @@ title: Forodtir
 english: Compass
 permalink: /pennais/forodtir/
 icon: "🧭"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 160
 facts:

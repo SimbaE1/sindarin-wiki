@@ -4,7 +4,7 @@ title: Rî
 english: Crown
 permalink: /pennais/ri/
 icon: "👑"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 163
 facts:

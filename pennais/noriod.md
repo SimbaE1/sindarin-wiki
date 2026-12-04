@@ -4,7 +4,7 @@ title: Noriod
 english: Cars
 permalink: /pennais/noriod/
 icon: "🚗"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 106
 facts:

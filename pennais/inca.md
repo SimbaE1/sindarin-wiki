@@ -4,7 +4,7 @@ title: Inca
 english: The Inca
 permalink: /pennais/inca/
 icon: "🦙"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 149
 facts:

@@ -31,7 +31,7 @@ layout: article
 title: Anor              # Sindarin title
 english: The Sun
 icon: "☀️"
-category: Menel          # Menel | Amar a Gaear | Galas | Levain | Rhond | Curu a Ist
+category: Menel          # Menel | Amar a Gaear | Galas | Levain | Rhond | Curu ah Ist
 level: tithen            # tithen (simple) | beleg (advanced)
 facts:                   # infobox rows: [Sindarin label, value]
   - [Eneth, Anor]

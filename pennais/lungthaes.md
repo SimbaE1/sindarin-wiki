@@ -4,7 +4,7 @@ title: Lungthaes
 english: Gravity
 permalink: /pennais/lungthaes/
 icon: "🍎"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 14
 facts:

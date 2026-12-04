@@ -4,7 +4,7 @@ title: Reniad Iaur
 english: The Age of Exploration
 permalink: /pennais/reniad/
 icon: "🧭"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 151
 facts:

@@ -4,7 +4,7 @@ title: Rome Iaur
 english: Ancient Rome
 permalink: /pennais/rome/
 icon: "🏛️"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 115
 facts:

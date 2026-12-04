@@ -4,7 +4,7 @@ title: Fend
 english: Door
 permalink: /pennais/fend/
 icon: "🚪"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 100
 facts:

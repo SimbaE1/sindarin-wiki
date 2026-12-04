@@ -4,7 +4,7 @@ title: Lam Gonodoed
 english: Programming Languages
 permalink: /pennais/lam-gonodoed/
 icon: "💻"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 109
 facts:

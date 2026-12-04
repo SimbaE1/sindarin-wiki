@@ -4,7 +4,7 @@ title: Ianu
 english: Bridge
 permalink: /pennais/ianu/
 icon: "🌉"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 139
 facts:

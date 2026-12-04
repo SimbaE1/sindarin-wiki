@@ -4,7 +4,7 @@ title: Gwanod
 english: Number
 permalink: /pennais/gwanod/
 icon: "🔢"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 20
 facts:

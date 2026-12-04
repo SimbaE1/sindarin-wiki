@@ -4,7 +4,7 @@ title: Mîr
 english: Gems
 permalink: /pennais/mir/
 icon: "💎"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 80
 facts:

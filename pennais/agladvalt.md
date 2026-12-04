@@ -4,7 +4,7 @@ title: Agladvalt
 english: Electricity
 permalink: /pennais/agladvalt/
 icon: "⚡"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 28
 facts:

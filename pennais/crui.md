@@ -4,7 +4,7 @@ title: Crui
 english: Colours
 permalink: /pennais/crui/
 icon: "🎨"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 52
 facts:

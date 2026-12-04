@@ -4,7 +4,7 @@ title: Calar
 english: Lamp
 permalink: /pennais/calar/
 icon: "💡"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 140
 facts:

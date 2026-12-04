@@ -4,7 +4,7 @@ title: Tinc
 english: Metal
 permalink: /pennais/tinc/
 icon: "🔩"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 68
 facts:

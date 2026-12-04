@@ -83,6 +83,9 @@ for f in files:
         for m in re.finditer(r"(?<![\w'])[iI] ([cptCPT](?!h)[\wâêîôûŷ']*)", line):
             if m.group(1).lower() not in SKIP:
                 print(f"{f}\tarticle\t{m.group(0)}")
+        # 'a' "and" is 'ah' before a vowel (consonantal i- as in iâf is fine).
+        for m in re.finditer(r"(?<![\w'])a ([aeouâêôûyAEOU]|[iI](?![aâou]))[\wâêîôû']*", line):
+            print(f"{f}\tah\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

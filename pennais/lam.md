@@ -4,7 +4,7 @@ title: Lam
 english: Language
 permalink: /pennais/lam/
 icon: "🗣️"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 37
 facts:

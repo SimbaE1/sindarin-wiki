@@ -4,7 +4,7 @@ title: Gonodaud
 english: Computer
 permalink: /pennais/gonodaud/
 icon: "💻"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 18
 facts:

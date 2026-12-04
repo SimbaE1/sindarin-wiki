@@ -4,7 +4,7 @@ title: Corf
 english: Ring
 permalink: /pennais/corf/
 icon: "💍"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 167
 facts:

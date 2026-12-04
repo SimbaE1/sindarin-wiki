@@ -4,7 +4,7 @@ title: Bâr
 english: House
 permalink: /pennais/bar/
 icon: "🏠"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 34
 facts:

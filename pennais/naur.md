@@ -4,7 +4,7 @@ title: Naur
 english: Fire
 permalink: /pennais/naur/
 icon: "🔥"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 10
 facts:

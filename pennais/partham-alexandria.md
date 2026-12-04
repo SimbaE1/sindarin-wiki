@@ -4,7 +4,7 @@ title: Partham Alexandria
 english: The Library of Alexandria
 permalink: /pennais/partham-alexandria/
 icon: "📜"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 166
 facts:

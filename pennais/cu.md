@@ -4,7 +4,7 @@ title: Cû
 english: Bow and Arrow
 permalink: /pennais/cu/
 icon: "🏹"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 165
 facts:

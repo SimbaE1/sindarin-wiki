@@ -4,7 +4,7 @@ title: Maya Iaur
 english: The Ancient Maya
 permalink: /pennais/maya/
 icon: "🗿"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 127
 facts:

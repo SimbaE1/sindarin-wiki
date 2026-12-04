@@ -4,7 +4,7 @@ title: Olympics
 english: The Olympic Games
 permalink: /pennais/olympics/
 icon: "🏅"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 154
 facts:

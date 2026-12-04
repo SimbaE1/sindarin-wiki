@@ -4,7 +4,7 @@ title: Lû
 english: Time
 permalink: /pennais/lu/
 icon: "⏳"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 57
 facts:

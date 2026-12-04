@@ -4,7 +4,7 @@ title: Teithgaud
 english: Printing Press
 permalink: /pennais/teithgaud/
 icon: "📰"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 147
 facts:

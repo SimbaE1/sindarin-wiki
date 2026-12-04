@@ -4,7 +4,7 @@ title: Teithad
 english: Writing
 permalink: /pennais/teithad/
 icon: "✍️"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 29
 facts:

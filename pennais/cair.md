@@ -4,7 +4,7 @@ title: Cair
 english: Ship
 permalink: /pennais/cair/
 icon: "⛵"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 26
 facts:

@@ -4,7 +4,7 @@ title: Lond
 english: Harbour
 permalink: /pennais/lond/
 icon: "⚓"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 96
 facts:

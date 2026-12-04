@@ -4,7 +4,7 @@ title: Mellon
 english: Friend
 permalink: /pennais/mellon/
 icon: "🤝"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 155
 facts:

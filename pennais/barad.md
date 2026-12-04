@@ -4,7 +4,7 @@ title: Barad
 english: Tower
 permalink: /pennais/barad/
 icon: "🗼"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 117
 facts:

@@ -4,7 +4,7 @@ title: Ang
 english: Iron
 permalink: /pennais/ang/
 icon: "⚒️"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 36
 facts:

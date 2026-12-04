@@ -4,7 +4,7 @@ title: Lhôn
 english: Sound
 permalink: /pennais/lhon/
 icon: "🔊"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 70
 facts:

@@ -4,7 +4,7 @@ title: Greece Iaur
 english: Ancient Greece
 permalink: /pennais/greece/
 icon: "🏺"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 118
 facts:

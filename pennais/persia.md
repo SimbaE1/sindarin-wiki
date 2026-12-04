@@ -4,7 +4,7 @@ title: Persia Iaur
 english: Ancient Persia
 permalink: /pennais/persia/
 icon: "🏺"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 172
 facts:

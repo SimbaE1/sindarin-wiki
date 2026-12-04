@@ -4,7 +4,7 @@ title: China Iaur
 english: Ancient China
 permalink: /pennais/china/
 icon: "🏯"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 124
 facts:

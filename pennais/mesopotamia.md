@@ -4,7 +4,7 @@ title: Mesopotamia
 english: Mesopotamia
 permalink: /pennais/mesopotamia/
 icon: "🏛️"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 121
 facts:

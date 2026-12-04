@@ -4,7 +4,7 @@ title: Malt
 english: Gold
 permalink: /pennais/malt/
 icon: "🪙"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 35
 facts:

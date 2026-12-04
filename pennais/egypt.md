@@ -4,7 +4,7 @@ title: Egypt Iaur
 english: Ancient Egypt
 permalink: /pennais/egypt/
 icon: "🏺"
-category: Curu a Ist
+category: Curu ah Ist
 level: beleg
 order: 112
 facts:

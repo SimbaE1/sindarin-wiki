@@ -4,7 +4,7 @@ title: Caras
 english: City
 permalink: /pennais/caras/
 icon: "🏙️"
-category: Curu a Ist
+category: Curu ah Ist
 level: tithen
 order: 61
 facts:
