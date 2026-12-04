@@ -28,6 +28,9 @@ PLURAL_NOUNS = ['aewin', 'droeg', 'eryd', 'gelaidh', 'hail', 'chail', 'hîn', 'c
                 'naid', 'pennais', 'pith', 'rendir', 'rych', 'ryd', 'saith', 'thynd', 'ych', 'goed', "'oed",
                 'gonodoed', 'gwenyd', 'gîl', 'perf', 'cîr', 'ceraid', 'geraid', 'edain', 'crebain', 'mellyn',
                 'vellyn', 'felf', 'aech', 'eilph', 'bruig', 'niwrim', 'tîw', 'dîw', 'emyn', 'giliath', 'ñiliath']
+LAEW_SG = ['ael', 'amon', 'cair', 'lond', 'rusc', 'toss', 'pant', 'râd', 'hwand', 'galas', 'nen', 'ithil',
+           'mellon', 'roch', 'adan', 'aew', 'galadh', 'orod', 'parf', 'lavan', 'nad', 'sath', 'randir', 'gaud',
+           'malt', 'lam', 'peth', 'hal', 'tol', 'barad', 'ost', 'aran', 'dor', 'ardh', 'thond', 'golf', 'lass']
 NOT_VERBS = {'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
@@ -96,6 +99,9 @@ for f in files:
         # Plural noun + singular 'beleg/veleg' (should be belig/velig).
         for m in re.finditer(r"\b(" + "|".join(PLURAL_NOUNS) + r")\s+(veleg|beleg)\b", line, re.I):
             print(f"{f}\tpl-adj\t{m.group(0)}")
+        # 'laew' + singular noun (should be plural: laew aelin, laew cîr).
+        for m in re.finditer(r"\b[Ll]aew (" + "|".join(LAEW_SG) + r")\b", line):
+            print(f"{f}\tlaew-sg\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

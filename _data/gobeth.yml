@@ -177,6 +177,7 @@
   - lui-in
   - lur
   - nil
+  - ram-china
   - ram
   - rhiw
   - sir
@@ -187,6 +188,7 @@
   pages:
   - amar
   - ang
+  - magol
   - sereg
 - sindarin: aníra-
   english: to desire, need
@@ -339,6 +341,7 @@
   - amar
   - nestad
   - noss
+  - ram-china
   - ram
 - sindarin: beriad
   english: vaccine (lit. 'protecting')
@@ -696,9 +699,10 @@
 - sindarin: dam
   english: hammer
   tag: A
-  note: ''
+  note: trî + soft → trî dham
   pages:
   - dam
+  - magol
 - sindarin: dam-
   english: to hammer
   tag: A
@@ -1990,6 +1994,12 @@
   note: a + soft → a vaethar
   pages:
   - greece
+- sindarin: magol
+  english: sword
+  tag: A
+  note: pl. megil → object vegil
+  pages:
+  - magol
 - sindarin: malen
   english: yellow
   tag: A
@@ -2612,6 +2622,7 @@
   pages:
   - bar
   - china
+  - ram-china
   - ram
 - sindarin: randir
   english: planet (lit. 'wanderer')
