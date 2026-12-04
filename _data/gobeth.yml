@@ -561,6 +561,12 @@
   - eiliant
   - nen
   - roch
+- sindarin: cû
+  english: bow
+  tag: A
+  note: ''
+  pages:
+  - ninniach
 - sindarin: cuia-
   english: to live
   tag: A
@@ -607,6 +613,8 @@
   note: → dhanna (after subject)
   pages:
   - calad
+  - lanthir
+  - ninniach
 - sindarin: dannad
   english: falling, setting
   tag: A
@@ -854,6 +862,7 @@
   - gli
   - ithil
   - lhyg-iaur
+  - lu-heleg
   - lui-in
   - naur
   - ross
@@ -1197,6 +1206,7 @@
   pages:
   - brog
   - loss
+  - lu-heleg
   - nen
 - sindarin: hen
   english: eye
@@ -1366,6 +1376,12 @@
   note: ''
   pages:
   - noss
+- sindarin: ir
+  english: when
+  tag: A
+  note: ''
+  pages:
+  - lu-heleg
 - sindarin: ist
   english: knowledge
   tag: A
@@ -1429,6 +1445,12 @@
   note: Vyacheslav Stepanov
   pages:
   - linnas
+- sindarin: lanthir
+  english: waterfall
+  tag: A
+  note: lant 'fall' + sîr
+  pages:
+  - lanthir
 - sindarin: lass
   english: leaf
   tag: A
@@ -1756,6 +1778,7 @@
   note: na + soft → na venel
   pages:
   - nen
+  - ninniach
 - sindarin: meril
   english: rose
   tag: A
@@ -1768,6 +1791,7 @@
   note: pen + soft → pen vethed
   pages:
   - gwanod
+  - lu-heleg
 - sindarin: mín
   english: our
   tag: A
@@ -1938,6 +1962,12 @@
   - crui
   - loth
   - roch
+- sindarin: ninniach
+  english: rainbow
+  tag: A
+  note: ''
+  pages:
+  - ninniach
 - sindarin: nîr
   english: tears
   tag: A
@@ -2043,12 +2073,13 @@
   pages:
   - nen
 - sindarin: orchal
-  english: high
+  english: high, tall
   tag: A
   note: a + vowel → ah orchal
   pages:
   - aglad
   - laer
+  - lanthir
   - lhon
   - linnas
   - orod
@@ -2314,6 +2345,7 @@
   note: ''
   pages:
   - gond
+  - lu-heleg
   - nen
 - sindarin: roch
   english: horse
