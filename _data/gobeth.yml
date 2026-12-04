@@ -2296,7 +2296,6 @@
   pages:
   - gonodaud
   - gwanod
-  - gwath
   - lu
 - sindarin: nediad
   english: counting
@@ -2304,6 +2303,12 @@
   note: gerund of nedia-
   pages:
   - gwanod
+- sindarin: nediannen
+  english: counted
+  tag: C
+  note: regular passive participle (-nnen) of attested nedia-; form not attested
+  pages:
+  - gwath
 - sindarin: nêl
   english: tooth
   tag: A

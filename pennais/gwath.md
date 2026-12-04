@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Shadow, eclipse]
   - [Anordhû, "eclipse of the Sun"]
 words:
-  - [nedia-, to count, A, "pl. past nedianner"]
+  - [nediannen, "counted", C, "regular passive participle (-nnen) of attested nedia-; form not attested"]
   - [gwath, shadow, A, "trî + soft → trî 'wath"]
   - [adel, behind, A, ""]
   - [imbe, between, A, ""]
@@ -36,7 +36,7 @@ Io Amar imbe Anor ah Ithil, gwath Amar doba Ithil. Ithil caran.
 
 ## Anorgaud
 
-Mi lû iaur, Edain nedianner lû trî 'wath Anor.
+Mi lû iaur, lû nediannen trî 'wath Anor.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -53,5 +53,5 @@ When the Moon is between the Sun and Earth, the shadow of the Moon falls on Eart
 When Earth is between the Sun and the Moon, the shadow of Earth covers the Moon. The Moon is red.
 
 ### Sundial
-In ancient time, people counted time through the shadow of the Sun.
+In ancient time, time was counted through the shadow of the Sun.
 </details>
