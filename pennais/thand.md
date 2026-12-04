@@ -34,5 +34,5 @@ Mi lû iaur, Edain agorer thand a [vagol](../magol/).
 A shield is of wood or iron.
 
 ### Shield and sword
-In the old time, people made shields and [swords](../magol/).
+In the old time, people made shield and [sword](../magol/).
 </details>

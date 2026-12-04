@@ -1177,12 +1177,25 @@
   pages:
   - anorgared
   - galadh
+- sindarin: ganna-
+  english: to play a harp
+  tag: A
+  note: pl. gannar → 'annar after a noun
+  pages:
+  - gannel
+- sindarin: gannel
+  english: harp
+  tag: A
+  note: i + soft → i 'annel; object → 'annel
+  pages:
+  - gannel
 - sindarin: gaud
   english: device, contrivance
   tag: A
   note: i 'aud
   pages:
   - cair-menel
+  - gannel
   - gonodaud
   - gwelu
   - linnas
@@ -2280,6 +2293,7 @@
   pages:
   - gonodaud
   - gwanod
+  - gwath
   - lu
 - sindarin: nediad
   english: counting

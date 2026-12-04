@@ -11,6 +11,7 @@ facts:
   - [Mi Ingles, Shadow, eclipse]
   - [Anordhû, "eclipse of the Sun"]
 words:
+  - [nedia-, to count, A, "pl. past nedianner"]
   - [gwath, shadow, A, "trî + soft → trî 'wath"]
   - [adel, behind, A, ""]
   - [imbe, between, A, ""]
@@ -35,7 +36,7 @@ Io Amar imbe Anor ah Ithil, gwath Amar doba Ithil. Ithil caran.
 
 ## Anorgaud
 
-Mi lû iaur, Edain nediar lû trî 'wath Anor.
+Mi lû iaur, Edain nedianner lû trî 'wath Anor.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
