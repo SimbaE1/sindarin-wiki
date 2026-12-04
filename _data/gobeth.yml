@@ -356,6 +356,7 @@
   - amar
   - nestad
   - noss
+  - pess
   - ram-china
   - ram
 - sindarin: beriad
@@ -798,6 +799,7 @@
   - dor-parch
   - dyr
   - edain
+  - reniad-aewin
   - ross
 - sindarin: doron
   english: oak
@@ -1486,6 +1488,7 @@
   - aew
   - antarctica
   - loss
+  - reniad-aewin
   - rhyn
 - sindarin: harna-
   english: to wound
@@ -2668,6 +2671,7 @@
   note: pl. pis
   pages:
   - aew
+  - pess
 - sindarin: peth
   english: word
   tag: A
@@ -2745,6 +2749,7 @@
   tag: C
   note: gerund of renia-
   pages:
+  - reniad-aewin
   - reniad
 - sindarin: reniar
   english: (they) wander, travel
@@ -2758,6 +2763,7 @@
   note: mi + soft → mi rhîw
   pages:
   - lui-in
+  - pess
   - rhiw
   - thon
 - sindarin: rhond
@@ -3023,6 +3029,7 @@
   tag: A
   note: gerund of teitha-
   pages:
+  - pess
   - teithad
 - sindarin: teithannen
   english: written
@@ -3252,6 +3259,7 @@
   - india
   - lhyg-iaur
   - olympics
+  - reniad-aewin
   - tuilinn
 - sindarin: tollui
   english: eighth
