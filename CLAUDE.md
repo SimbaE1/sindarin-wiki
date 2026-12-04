@@ -45,7 +45,7 @@ Body: Sindarin in markdown, then a `<details class="en" markdown="1">` block hol
 
 - Numeral placement (we put numbers before nouns; this is a house choice).
 - Prepositions' mutations other than *na, mi, an* are inferred, not attested.
-- *sui* "as, like" (attested in Tolkien's Sindarin Lord's Prayer), *nad* "thing" (?), *eneth* "name" (?).
+- *sui* "as, like" (attested in Tolkien's Sindarin Lord's Prayer), *nad* "thing" (Noldorin, listed in Eldamo NS). Use *ess* "name" (Eldamo NS), not *eneth*. *anann* is an adverb "(for) long": use the adjective *and* "long" after nouns (*râd and*); *lû anann* "for a long time" is fine. "Head" is *doll*, after *mi* → *mi dholl* (pl. *duil*).
 - No real word for "have", "become", "because". Rephrase instead.
 
 ## Local preview

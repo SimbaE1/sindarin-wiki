@@ -15,6 +15,7 @@ words:
   - [ram, wall, A, ""]
   - [têw, "letter, sign", A, "pl. tîw"]
   - [parf, "book; paper", A, "'paper' sense used here"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **China Iaur**: gwaith veleg, os 4000 în nui hí.
@@ -29,7 +30,7 @@ Edain China agorer barf vinui, os 2000 în nui hí.
 
 ## Ram China
 
-Edain China agorer ram dae anann: os 21 000 km.
+Edain China agorer ram dae and: os 21 000 km.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

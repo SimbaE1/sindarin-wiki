@@ -16,6 +16,7 @@ words:
   - [perin, half, A, "or + soft → or berin"]
   - [oreth, hour, N, "Elaran, Hialmr; pl. orith"]
   - [canad, four, A, "a + soft → a ganad"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Aur**: i lû i Anor mi venel. **Dû**: i lû pen Anor.
@@ -30,7 +31,7 @@ Mi aur a dhû, taphaen a ganad orith.
 
 ## Laer a Rhîw
 
-Mi laer, aur anann a dhû thent. Mi rhîw, aur thent a dhû anann.
+Mi laer, aur and a dhû thent. Mi rhîw, aur thent a dhû and.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

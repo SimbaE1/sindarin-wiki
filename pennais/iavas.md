@@ -13,9 +13,10 @@ facts:
 words:
   - [iavas, autumn, A, "from iâf 'fruit'"]
   - [nab-, to take, E, "pl. nebir"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Iavas**: i lû ab laer. Aur thent, a dhû anann.
+**Iavas**: i lû ab laer. Aur thent, a dhû and.
 
 ## Lais
 

@@ -15,7 +15,7 @@ words:
   - [thuia-, to breathe, A, "thuiof 'we breathe'"]
 ---
 
-**Nem** sath rhond mi dhol. Trî nem, thuiof 'welu.
+**Nem** sath rhond mi dholl. Trî nem, thuiof 'welu.
 
 ## Nem Levain
 

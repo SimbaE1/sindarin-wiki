@@ -12,7 +12,7 @@ facts:
   - [Saith, "doll, mîf, tâl, hûn, thuiol"]
 words:
   - [rhond, body, A, "rhond bân 'the whole body'"]
-  - [doll, head, A, "mi + soft → mi dhol"]
+  - [doll, head, A, "Eldamo: mi + soft → mi dholl; pl. duil"]
   - [mâb, hand, A, "pl. mîf"]
   - [tâl, foot, A, ""]
   - [lam, tongue, A, ""]
@@ -24,7 +24,7 @@ words:
 
 ## Saith Rhond
 
-Mi dhol: hîn, lam ah ind. Mi enedh rhond: hûn a thuiol.
+Mi dholl: hîn, lam ah ind. Mi enedh rhond: hûn a thuiol.
 
 ## Sereg
 

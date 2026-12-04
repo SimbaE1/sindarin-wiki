@@ -30,13 +30,14 @@ words:
   - [glass, joy, A, "→ 'lass (object)"]
   - [nîr, tears, A, ""]
   - [linna-, to sing, A, "pl. linnar"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Linnas** maenas lhôn. Linnas dôl o glim, egor o goed linnas. Gwaith bân mi Amar gâr linnas.
 
 ## Lhôn
 
-Mi linnas, lhôn orchal a lhôn tofn, lhôn anann a lhôn thent.
+Mi linnas, lhôn orchal a lhôn tofn, lhôn and a lhôn thent.
 
 ## Lind
 

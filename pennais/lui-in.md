@@ -31,15 +31,16 @@ words:
   - [lûath, "times, seasons", C, "class plural of lû 'time'"]
   - [echuia-, "to wake", N, ""]
   - [fir-, "to fade", A, ""]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 Amar renia os Anor mi în. Mi în, **canad lûath**: ethuil, laer, iavas a rhîw.
 
 ## Laer a Rhîw
 
-Mi laer, Anor orchal mi venel; aur anann a dhû thent. Laer born.
+Mi laer, Anor orchal mi venel; aur and a dhû thent. Laer born.
 
-Mi rhîw, Anor tofn; aur thent a dhû anann. Rhîw ring, a loss dhanna.
+Mi rhîw, Anor tofn; aur thent a dhû and. Rhîw ring, a loss dhanna.
 
 ## Ethuil ah Iavas
 

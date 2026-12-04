@@ -9,7 +9,7 @@ level: beleg
 order: 60
 facts:
   - [Mi Ingles, Humans]
-  - [Eneth, "Homo sapiens"]
+  - [Ess, "Homo sapiens"]
   - [Mi Amar, "os 8 000 000 000"]
 words:
   - [adan, "human, person", A, "pl. edain"]

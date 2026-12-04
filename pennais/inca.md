@@ -15,6 +15,7 @@ words:
   - [gwaith, "a people", A, ""]
   - [orod, mountain, A, "pl. eryd"]
   - [teitha-, to write, A, "ú- + soft → ú-deithar"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Inca**: gwaith veleg mi America Charad, os 600 în nui hí.
@@ -25,7 +26,7 @@ Edain Inca agorer geraid mi eryd: Machu Picchu.
 
 ## Râd
 
-Edain Inca agorer râd anann: os 40 000 km.
+Edain Inca agorer râd and: os 40 000 km.
 
 ## Quipu
 

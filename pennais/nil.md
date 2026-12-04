@@ -17,9 +17,10 @@ words:
   - [cef, "soil, earth", A, "a + soft → a gef"]
   - [maer, good, A, "→ vaer (soft)"]
   - [forod, north, A, "na + soft → na forod"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Nil** duin anann mi Africa: 6650 km. Nil hiria na forod, na 'aear Mediterranean.
+**Nil** duin and mi Africa: 6650 km. Nil hiria na forod, na 'aear Mediterranean.
 
 ## Tâd Sîr
 

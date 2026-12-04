@@ -15,10 +15,10 @@ words:
   - [aran, king, A, ""]
   - [rîn, queen, A, ""]
   - [col-, "to carry, bear", A, "pl. celir → gelir"]
-  - [doll, head, "?", "mi + soft → mi dhol"]
+  - [doll, head, A, "Eldamo: mi + soft → mi dholl; pl. duil"]
 ---
 
-**Rî** (crown): corod o malt, mi dhol aran.
+**Rî** (crown): corod o malt, mi dholl aran.
 
 ## Aran a Rîn
 

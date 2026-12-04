@@ -15,7 +15,7 @@ words:
   - [tharn, hard, A, "dae + soft → dae tharn"]
 ---
 
-**Nelig** mi dhol. Nelig dae tharn.
+**Nelig** mi dholl. Nelig dae tharn.
 
 ## Nelig a Vath
 

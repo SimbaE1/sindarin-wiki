@@ -10,17 +10,18 @@ order: 129
 facts:
   - [Mi Ingles, Mountain range]
   - [Aeglir orchal, "Himalaya"]
-  - [Aeglir anann, "Andes"]
+  - [Aeglir and, "Andes"]
 words:
   - [aeglir, "range of peaks", A, ""]
   - [orod, mountain, A, "pl. eryd"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Aeglir**: laew eryd mi râd anann.
+**Aeglir**: laew eryd mi râd and.
 
 ## Aeglir mi Amar
 
-Himalaya, mi Asia: i aeglir orchal. Andes, mi America Charad: i aeglir anann. Alps, mi Europe.
+Himalaya, mi Asia: i aeglir orchal. Andes, mi America Charad: i aeglir and. Alps, mi Europe.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

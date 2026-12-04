@@ -14,6 +14,7 @@ facts:
   - [Iaur, "4 500 000 000 în"]
   - [Ithil, "mîn (one moon)"]
 words:
+  - [ess, name, N, "Eldamo NS; replaces doubtful eneth"]
   - [Amar, "Earth, the world", A, ""]
   - [randir, "planet (lit. 'wanderer')", C, "attested 'wanderer'; planet sense coined here, like Greek planētēs. pl. rendir"]
   - [nail, third, A, ""]
@@ -36,7 +37,7 @@ words:
 
 ## Randir
 
-I eneth *randir*: "i renia". Edain genir rendir mi venel: gil i reniar. Toloth rendir reniar os Anor, ah Amar i randir nail. Ithil renia os Amar.
+I ess *randir*: "i renia". Edain genir rendir mi venel: gil i reniar. Toloth rendir reniar os Anor, ah Amar i randir nail. Ithil renia os Amar.
 
 ## Cant Amar
 

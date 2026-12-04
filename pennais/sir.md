@@ -9,7 +9,7 @@ level: tithen
 order: 23
 facts:
   - [Mi Ingles, River]
-  - [Duin anann, "Nil (6650 km)"]
+  - [Duin and, "Nil (6650 km)"]
   - [Duin veleg, "Amazonas"]
 words:
   - [sîr, river, A, "→ i hîr, na hîr"]
@@ -21,13 +21,14 @@ words:
   - [caras, city, A, "pl. ceraid → a geraid"]
   - [râd, "path, road", A, ""]
   - [hâl, fish, A, "pl. hail"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Sîr** nen i hiria trî nôr na 'aear egor na ael.
 
 ## Celeth a Hîr
 
-Sîr 'ala o laew celith. Duin: sîr veleg. Nil duin dhae anann. Amazonas duin dhae veleg.
+Sîr 'ala o laew celith. Duin: sîr veleg. Nil duin dhae and. Amazonas duin dhae veleg.
 
 ## Sîr ah Edain
 

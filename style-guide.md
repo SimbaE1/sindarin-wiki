@@ -207,6 +207,6 @@ Every article lists its non-obvious words; the [Gobeth](../gobeth/) lists them a
 | "Earth" (planet) | *Amar* |
 | "human, Man" | *adan*, pl. *Edain* |
 | "if" / "when" | *pi* / *io* (N) |
-| "is called" | *eneth dín …* "its name [is] …" |
+| "is called" | *ess dín …* "its name [is] …" (ᴺS. ess; Eldamo marks *eneth* as doubtful) |
 
 **This guide is a draft.** Corrections from people who know Sindarin are very welcome.

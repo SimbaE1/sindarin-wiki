@@ -147,6 +147,30 @@
   - linnas
   - lui-in
   - roch
+- sindarin: and
+  english: long
+  tag: A
+  note: adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb
+  pages:
+  - aeglir
+  - aur
+  - barad
+  - china
+  - forodwaith
+  - gwath
+  - gwilwileth
+  - ianu
+  - iavas
+  - inca
+  - laer
+  - lhug
+  - linnas
+  - lui-in
+  - lur
+  - nil
+  - ram
+  - rhiw
+  - sir
 - sindarin: ang
   english: iron
   tag: A
@@ -684,7 +708,7 @@
 - sindarin: doll
   english: head
   tag: A
-  note: mi + soft → mi dhol
+  note: 'Eldamo: mi + soft → mi dholl; pl. duil'
   pages:
   - hen
   - rhond
@@ -860,6 +884,12 @@
   pages:
   - gwath
   - rendir
+- sindarin: ess
+  english: name
+  tag: N
+  note: Eldamo NS; replaces doubtful eneth
+  pages:
+  - amar
 - sindarin: esta-
   english: to name, call
   tag: A

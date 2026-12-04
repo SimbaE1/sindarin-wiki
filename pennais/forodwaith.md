@@ -16,13 +16,14 @@ words:
   - [cair, ship, A, "object → gair"]
   - [lint, swift, A, ""]
   - [renia-, "to wander, sail", A, "pl. reniar"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Forodwaith** (Vikings): gwaith forod, os 1200 în nui hí.
 
 ## Cair
 
-Cair Forodwaith: anann a lint. Trî gair, Forodwaith reniar or 'aear veleg.
+Cair Forodwaith: and a lint. Trî gair, Forodwaith reniar or 'aear veleg.
 
 ## America
 

@@ -16,13 +16,14 @@ words:
   - [imbe, between, A, ""]
   - [Anordhû, "solar eclipse (lit. 'sun-night')", C, "Anor + dû (soft → dhû)"]
   - [es-, "to name, call", A, "pl. estar"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Gwath**: dû adel nad, io calad dhanna or i nad.
 
 ## Gwath Anor
 
-Mi amrûn ah annûn, gwath anann. Mi enedh aur, gwath thent.
+Mi amrûn ah annûn, gwath and. Mi enedh aur, gwath thent.
 
 ## Anordhû
 

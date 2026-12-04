@@ -9,10 +9,11 @@ level: tithen
 order: 139
 facts:
   - [Mi Ingles, Bridge]
-  - [I ianu anann, "Danyang–Kunshan, China (164 km)"]
+  - [I ianu and, "Danyang–Kunshan, China (164 km)"]
 words:
   - [ianu, bridge, A, ""]
   - [sîr, river, A, "or + soft → or hîr"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Ianu**: râd or hîr.
@@ -21,9 +22,9 @@ words:
 
 Edain gerir ianu o lû anann: o tawar, o gond.
 
-## I Ianu Anann
+## I Ianu And
 
-I ianu anann mi Amar: mi China (164 km).
+I ianu and mi Amar: mi China (164 km).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

@@ -9,14 +9,14 @@ level: tithen
 order: 88
 facts:
   - [Mi Ingles, Ears]
-  - [Mi dhol, "tâd (2)"]
+  - [Mi dholl, "tâd (2)"]
 words:
   - [lhaw, "ears (pair)", A, ""]
   - [lasta-, "to listen, hear", A, "pl. lastar"]
   - [mae, well, A, "dae + soft → dae vae"]
 ---
 
-**Lhaw**: tâd sath rhond i lastar lhôn. Lhaw mi dhol.
+**Lhaw**: tâd sath rhond i lastar lhôn. Lhaw mi dholl.
 
 ## Lhaw Levain
 

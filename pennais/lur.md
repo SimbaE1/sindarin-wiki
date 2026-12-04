@@ -18,13 +18,14 @@ words:
   - [ôl, dream, A, ""]
   - [oltha-, to dream, A, "pl. olthar"]
   - [lhaew, sick, A, ""]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Lûr** i îdh rhond a ind. Mi dhû, Edain lerir.
 
 ## Lû Lûr
 
-Adan aníra lûr os toloth orith. Hîn anírar lûr anann.
+Adan aníra lûr os toloth orith. Hîn anírar lûr and.
 
 ## Ôl
 

@@ -15,9 +15,10 @@ words:
   - [tâl, foot, A, "pen + soft → pen dâl"]
   - [cef, "soil, earth", A, "or + soft → or gef"]
   - [lim, quick, A, ""]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Lhûg** lavan anann pen dâl. Lhŷg reniar or gef ah or 'elaidh.
+**Lhûg** lavan and pen dâl. Lhŷg reniar or gef ah or 'elaidh.
 
 ## Cuil Lhŷg
 

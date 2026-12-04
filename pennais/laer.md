@@ -13,9 +13,10 @@ facts:
 words:
   - [laer, summer, A, ""]
   - [orchal, high, A, ""]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Laer**: i lû born mi în. Mi laer, aur anann a dhû thent.
+**Laer**: i lû born mi în. Mi laer, aur and a dhû thent.
 
 ## Anor mi Laer
 

@@ -13,13 +13,14 @@ facts:
 words:
   - [ram, wall, A, "pl. rem"]
   - [beria-, to protect, A, "pl. beriar → veriar"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
 **Ram**: nad orchal o gond egor tawar. Rem veriar mair a geraid.
 
 ## Ram China
 
-Ram China dae anann: os 21 000 km. Edain agorer i ram mi laew meneg în.
+Ram China dae and: os 21 000 km. Edain agorer i ram mi laew meneg în.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

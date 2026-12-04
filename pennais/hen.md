@@ -9,10 +9,10 @@ level: tithen
 order: 38
 facts:
   - [Mi Ingles, Eye]
-  - [Mi dhol, "tâd hîn (two eyes)"]
+  - [Mi dholl, "tâd hîn (two eyes)"]
 words:
   - [hen, eye, A, "pl. hîn; i chen"]
-  - [doll, head, A, "mi + soft → mi dhol"]
+  - [doll, head, A, "Eldamo: mi + soft → mi dholl; pl. duil"]
   - [cen-, to see, A, "3sg cên; relative i gên"]
   - [ind, "mind, inner thought", A, ""]
   - [muig, cat, N, "Fiona Jallings"]
@@ -20,7 +20,7 @@ words:
   - [thoron, eagle, A, ""]
 ---
 
-**Hen** sath rhond i gên galad. Mi dhol adan, tâd hîn.
+**Hen** sath rhond i gên galad. Mi dholl adan, tâd hîn.
 
 ## Calad a Chen
 

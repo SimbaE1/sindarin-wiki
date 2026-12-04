@@ -13,9 +13,10 @@ facts:
 words:
   - [barad, tower, A, "pl. beraid; i varad"]
   - [hallas, height, N, ""]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Barad**: bâr orchal ah anann.
+**Barad**: bâr orchal ah and.
 
 ## Barad Iaur
 

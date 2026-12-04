@@ -14,9 +14,10 @@ words:
   - [rhîw, winter, A, "mi + soft → mi rhîw"]
   - [lû, time, E, ""]
   - [lor-, to sleep, E, "pl. lerir"]
+  - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Rhîw**: i lû ring mi în. Mi rhîw, aur thent a dhû anann.
+**Rhîw**: i lû ring mi în. Mi rhîw, aur thent a dhû and.
 
 ## Loss a Cheleg
 
