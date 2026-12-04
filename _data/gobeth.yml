@@ -245,6 +245,12 @@
   note: ''
   pages:
   - aras
+- sindarin: ardh
+  english: realm
+  tag: A
+  note: ''
+  pages:
+  - persia
 - sindarin: ast
   english: dust; pollen
   tag: A
@@ -426,6 +432,7 @@
   - crui
   - lass
   - thon
+  - uil
 - sindarin: canad
   english: four
   tag: A
@@ -468,6 +475,7 @@
   - caras
   - edain
   - naurorod
+  - persia
   - sir
 - sindarin: cared
   english: making
@@ -2631,6 +2639,7 @@
   tag: A
   note: pl. rych
   pages:
+  - persia
   - roch
 - sindarin: rochben
   english: rider
@@ -3072,6 +3081,12 @@
   note: ''
   pages:
   - tinnu
+- sindarin: uil
+  english: seaweed
+  tag: A
+  note: ''
+  pages:
+  - uil
 - sindarin: uil-
   english: to rain
   tag: E
