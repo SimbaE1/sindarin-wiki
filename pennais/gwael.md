@@ -14,6 +14,7 @@ words:
   - [gwael, gull, A, ""]
   - [mith, grey, A, "a + soft → a vith"]
   - [falf, wave, A, "pl. felf"]
+  - [math, food, E, "object → vath"]
 ---
 
 **Gwael** aew nim a vith i guia na 'aear.
@@ -22,6 +23,10 @@ words:
 
 Gwael fara chail. Gwael 'wîl or felf.
 
+## Gwael mi Geraid
+
+Hí, gwael guia mi geraid. Gwael vâd vath Edain.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +34,7 @@ Gwael fara chail. Gwael 'wîl or felf.
 
 ### The life of the gull
 A gull hunts fish. A gull flies over the waves.
+
+### The gull in cities
+Now the gull lives in cities. The gull eats people's food.
 </details>

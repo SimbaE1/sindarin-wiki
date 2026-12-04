@@ -12,6 +12,7 @@ facts:
   - [Crui, "eneg egor odog"]
 words:
   - [eiliant, rainbow, A, "lit. 'sky-bridge'"]
+  - [ninniach, rainbow, A, "another word for eiliant"]
   - [ianu, bridge, A, ""]
   - [crui, colour, E, "object → grui"]
   - [eneg, six, A, ""]
@@ -19,7 +20,7 @@ words:
   - [adel, behind, A, ""]
 ---
 
-**Eiliant**: crui mi venel, ab ross. *Eiliant* "ianu mi venel".
+**Eiliant** (egor *Ninniach*): crui mi venel, ab ross. *Eiliant* "ianu mi venel".
 
 ## Calad a Ross
 
@@ -32,7 +33,7 @@ Edain nediar eneg egor odog crui mi eiliant: caran, malen, calen, luin...
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**A rainbow**: colours in the sky, after rain. *Eiliant* means "bridge in the sky".
+**A rainbow** (or *Ninniach*): colours in the sky, after rain. *Eiliant* means "bridge in the sky".
 
 ### Light and rain
 The light of the Sun is white, but in white light there are many colours. When the light of the Sun falls through rain, the rain gives all the colours. We see a rainbow when the Sun is behind us.

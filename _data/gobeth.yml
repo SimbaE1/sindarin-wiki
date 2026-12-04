@@ -562,12 +562,6 @@
   - eiliant
   - nen
   - roch
-- sindarin: cû
-  english: bow
-  tag: A
-  note: ''
-  pages:
-  - ninniach
 - sindarin: cuia-
   english: to live
   tag: A
@@ -615,7 +609,6 @@
   pages:
   - calad
   - lanthir
-  - ninniach
 - sindarin: dannad
   english: falling, setting
   tag: A
@@ -832,6 +825,12 @@
   - naur-anor
   - nen
   - rendir
+- sindarin: fanui
+  english: cloud
+  tag: A
+  note: ''
+  pages:
+  - fanui
 - sindarin: fara-
   english: to hunt
   tag: A
@@ -1164,6 +1163,12 @@
   - gil
   - ilu
   - tirgaud
+- sindarin: hail
+  english: fish
+  tag: A
+  note: a + soft → a chail
+  pages:
+  - craban
 - sindarin: hâl
   english: fish
   tag: A
@@ -1750,9 +1755,10 @@
 - sindarin: math
   english: food
   tag: E
-  note: ''
+  note: object → vath
   pages:
   - bas
+  - gwael
   - math
 - sindarin: maul
   english: flour
@@ -1787,7 +1793,6 @@
   note: na + soft → na venel
   pages:
   - nen
-  - ninniach
 - sindarin: meril
   english: rose
   tag: A
@@ -1832,6 +1837,12 @@
   - draug
   - gwael
   - roch
+- sindarin: mîw
+  english: tiny
+  tag: A
+  note: dae + soft → dae vîw
+  pages:
+  - fanui
 - sindarin: moe
   english: soft
   tag: A
@@ -1840,13 +1851,14 @@
   - ang
   - tinc
 - sindarin: morn
-  english: black
+  english: black, dark
   tag: A
   note: 'egor: no mutation'
   pages:
   - alph
   - crui
   - draug
+  - fanui
   - roch
 - sindarin: muig
   english: cat
@@ -1974,9 +1986,9 @@
 - sindarin: ninniach
   english: rainbow
   tag: A
-  note: ''
+  note: another word for eiliant
   pages:
-  - ninniach
+  - eiliant
 - sindarin: nîr
   english: tears
   tag: A
