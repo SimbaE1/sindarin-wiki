@@ -248,6 +248,7 @@
   note: ''
   pages:
   - aur
+  - genediad
   - lu
 - sindarin: balt
   english: force
@@ -1006,6 +1007,12 @@
   pages:
   - lam
   - lhyg-iaur
+- sindarin: genediad
+  english: reckoning, calendar
+  tag: A
+  note: object → 'enediad
+  pages:
+  - genediad
 - sindarin: ger
   english: ore, unrefined metal
   tag: E
@@ -1426,6 +1433,7 @@
   tag: A
   note: ''
   pages:
+  - genediad
   - lu
 - sindarin: ind
   english: mind, inner thought
@@ -1477,11 +1485,12 @@
   note: 'dae + soft: dae istui'
   pages:
   - craban
-- sindarin: Ithil
-  english: the Moon
+- sindarin: ithil
+  english: moon; month
   tag: A
   note: ''
   pages:
+  - genediad
   - ithil
 - sindarin: lad
   english: zero, nothing
@@ -1837,8 +1846,9 @@
 - sindarin: mel-
   english: to love
   tag: A
-  note: pl. melir → velir
+  note: 3sg mêl; relative i + soft → i vêl
   pages:
+  - mellon
   - muig
   - noss
 - sindarin: meleth
@@ -1855,6 +1865,7 @@
   - hu
   - levain
   - loth
+  - mellon
 - sindarin: meneg
   english: thousand
   tag: A
