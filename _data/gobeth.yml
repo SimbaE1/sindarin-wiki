@@ -294,6 +294,12 @@
   - aur
   - genediad
   - lu
+- sindarin: aur and
+  english: long day (midsummer)
+  tag: A
+  note: ''
+  pages:
+  - corod-gond
 - sindarin: balt
   english: force
   tag: A
@@ -397,6 +403,18 @@
   pages:
   - brog
   - taur
+- sindarin: cab-
+  english: to leap
+  tag: N
+  note: 3sg câb → gâb after a noun
+  pages:
+  - cabor
+- sindarin: cabor
+  english: frog
+  tag: A
+  note: pl. cebir
+  pages:
+  - cabor
 - sindarin: caeth
   english: cause, reason
   tag: E
@@ -627,9 +645,10 @@
 - sindarin: corod
   english: circle, ring
   tag: A
-  note: ab + soft → ab gorod; corod bân 'every ring'
+  note: i + soft → i gorod
   pages:
   - corf
+  - corod-gond
   - gelaidh-iaur
   - norn
   - saturn
@@ -762,6 +781,7 @@
   note: '[nd-]'
   pages:
   - bas
+  - cabor
   - dor-parch
   - dyr
   - edain
@@ -1256,8 +1276,9 @@
 - sindarin: gond
   english: stone
   tag: A
-  note: i 'ond; pl. gonn
+  note: 'o: no mutation'
   pages:
+  - corod-gond
   - gond
   - ithil
   - pluto
