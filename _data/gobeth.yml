@@ -636,6 +636,7 @@
   - ri
   - roch
   - sereg
+  - sir-heleg
 - sindarin: cordof
   english: apple (red apple)
   tag: A
@@ -1297,6 +1298,7 @@
   - gond
   - ithil
   - pluto
+  - sir-heleg
 - sindarin: gond hiriol
   english: lava, molten rock (lit. 'flowing stone')
   tag: C
@@ -2052,6 +2054,7 @@
   note: pl. megil → object vegil
   pages:
   - magol
+  - thand
 - sindarin: malen
   english: yellow
   tag: A
@@ -2887,6 +2890,12 @@
   - orod
   - rad
   - sir
+- sindarin: sîr heleg
+  english: glacier (lit. 'river of ice')
+  tag: C
+  note: sîr + heleg
+  pages:
+  - sir-heleg
 - sindarin: siria-
   english: to flow
   tag: A
@@ -3037,6 +3046,12 @@
   pages:
   - aew
   - hun
+- sindarin: thand
+  english: shield
+  tag: A
+  note: th unchanged by soft mutation
+  pages:
+  - thand
 - sindarin: tharn
   english: hard, rigid
   tag: A
@@ -3172,6 +3187,7 @@
   - hammad
   - loss
   - naurorod
+  - sir-heleg
 - sindarin: tobas
   english: roof
   tag: A
