@@ -450,6 +450,12 @@
   - gonoded
   - ithil
   - nen
+- sindarin: canthui
+  english: fourth
+  tag: A
+  note: after a noun → ganthui
+  pages:
+  - mars
 - sindarin: car-
   english: to make, do
   tag: A
@@ -1107,6 +1113,7 @@
   - linnas
   - lu
   - mab
+  - mars
   - teithad
 - sindarin: gelia-
   english: to learn
@@ -1159,6 +1166,7 @@
   pages:
   - amon
   - eirien
+  - minuial
   - roch
 - sindarin: glass
   english: joy
@@ -2029,6 +2037,12 @@
   pages:
   - gwanod
   - lu-heleg
+- sindarin: mîdh
+  english: dew
+  tag: A
+  note: ''
+  pages:
+  - minuial
 - sindarin: mín
   english: our
   tag: A
@@ -2558,6 +2572,7 @@
   note: attested 'wanderer'; planet sense coined here, like Greek planētēs. pl. rendir
   pages:
   - amar
+  - mars
   - rendir
 - sindarin: rem
   english: net, mesh

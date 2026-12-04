@@ -13,6 +13,8 @@ facts:
 words:
   - [minuial, "morning twilight, morning", A, "mi + soft → mi vinuial"]
   - [aew, bird, A, "pl. aewin"]
+  - [mîdh, dew, A, ""]
+  - [glae, grass, A, "or + soft → or 'lae"]
   - [echuia-, "to awake", A, "pl. echuiar"]
 ---
 
@@ -26,6 +28,10 @@ Mi vinuial, aewin linnar.
 
 Mi vinuial, Edain echuiar.
 
+## Mîdh
+
+Mi vinuial, mîdh or 'lae.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +42,7 @@ In the morning, birds sing.
 
 ### Morning and people
 In the morning, people wake.
+
+### Dew
+In the morning, there is dew on the grass.
 </details>

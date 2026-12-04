@@ -21,6 +21,10 @@ words:
 
 Uil 'ala mi nen gaear.
 
+## Uil a Levain
+
+Levain mi 'aear vedir uil.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -28,4 +32,7 @@ Uil 'ala mi nen gaear.
 
 ### Seaweed and water
 Seaweed grows in sea water.
+
+### Seaweed and animals
+Animals in the sea eat seaweed.
 </details>
