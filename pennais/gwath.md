@@ -34,7 +34,7 @@ Io Amar imbe Anor ah Ithil, gwath Amar doba Ithil. Ithil caran.
 
 ## Anorgaud
 
-Edain iaur nediar lû trî 'wath Anor.
+Mi lû iaur, Edain nediar lû trî 'wath Anor.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -51,5 +51,5 @@ When the Moon is between the Sun and Earth, the shadow of the Moon falls on Eart
 When Earth is between the Sun and the Moon, the shadow of Earth covers the Moon. The Moon is red.
 
 ### Sundial
-Old people (people of old) counted time through the shadow of the Sun.
+In ancient time, people counted time through the shadow of the Sun.
 </details>

@@ -379,7 +379,14 @@
   pages:
   - anor
   - calad
+  - calar
   - naur
+- sindarin: calar
+  english: lamp
+  tag: A
+  note: object / mi + soft → galar
+  pages:
+  - calar
 - sindarin: calen
   english: green
   tag: A
@@ -1103,6 +1110,7 @@
   - draug
   - egypt
   - greece
+  - india
   - linnas
   - maya
   - rome
@@ -1114,6 +1122,7 @@
   - gonodaud
   - gonoded
   - gwanod
+  - india
 - sindarin: gwath
   english: shadow
   tag: A
@@ -1306,6 +1315,7 @@
   note: ''
   pages:
   - eiliant
+  - ianu
   - rad
 - sindarin: iau
   english: grain, corn
@@ -1431,6 +1441,7 @@
   pages:
   - gonodaud
   - gwanod
+  - india
   - maya
 - sindarin: laer
   english: summer
@@ -1584,6 +1595,7 @@
   note: ''
   pages:
   - aras
+  - forodwaith
   - muig
   - roch
 - sindarin: lith
@@ -2455,6 +2467,7 @@
   note: pl. sîr
   pages:
   - ael
+  - ianu
   - nen
   - nil
   - orod
@@ -2743,6 +2756,7 @@
   - ethuil
   - falas
   - fend
+  - india
   - lhyg-iaur
   - tuilinn
 - sindarin: toloth

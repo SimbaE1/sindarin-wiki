@@ -14,6 +14,7 @@ facts:
 words:
   - [Forodwaith, "the Vikings (lit. 'north-people')", A, "forod + gwaith"]
   - [cair, ship, A, "object → gair"]
+  - [lint, swift, A, ""]
   - [renia-, "to wander, sail", A, "pl. reniar"]
 ---
 
@@ -21,7 +22,7 @@ words:
 
 ## Cair
 
-Forodwaith agorer gair anann. Trî gair, Forodwaith reniar or 'aear veleg.
+Cair Forodwaith: anann a lint. Trî gair, Forodwaith reniar or 'aear veleg.
 
 ## America
 
@@ -37,7 +38,7 @@ Forodwaith deithar mi dîw (runes).
 **The Vikings** ("north-people"): a people of the north, about 1200 years before now.
 
 ### Ships
-The Vikings made long ships. With (through) ships, the Vikings sailed over the great sea.
+The Viking ship: long and swift. With (through) the ship, the Vikings sailed over the great sea.
 
 ### America
 Leif Erikson came to America, about 1000 years before now.

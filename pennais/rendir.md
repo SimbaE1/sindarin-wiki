@@ -19,7 +19,7 @@ words:
   - [es-, "to name, call", A, "pl. estar"]
 ---
 
-**Rendir** naid veleg i reniar os Anor. Os Anor, toloth rendir.
+**Rendir** naid velig i reniar os Anor. Os Anor, toloth rendir.
 
 ## Rendir o Gond
 

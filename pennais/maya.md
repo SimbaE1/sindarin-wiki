@@ -21,7 +21,7 @@ words:
 
 ## Ceraid
 
-Edain Maya agorer geraid veleg o gond: Tikal, Chichen Itza.
+Edain Maya agorer geraid velig o gond: Tikal, Chichen Itza.
 
 ## Gwanod
 
