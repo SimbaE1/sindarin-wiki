@@ -327,6 +327,7 @@
   - henneth
   - sir
   - tavor
+  - tobas
 - sindarin: barad
   english: tower
   tag: A
@@ -359,6 +360,7 @@
   - pess
   - ram-china
   - ram
+  - tobas
 - sindarin: beriad
   english: vaccine (lit. 'protecting')
   tag: C
@@ -670,6 +672,7 @@
   - gelaidh-iaur
   - norn
   - saturn
+  - uranus
 - sindarin: craban
   english: crow
   tag: A
@@ -2071,6 +2074,7 @@
   - hwand
   - naurorod
   - nil
+  - salab
 - sindarin: maetha-
   english: to fight, compete
   tag: A
@@ -2362,6 +2366,7 @@
   pages:
   - nestad
   - penicillin
+  - salab
 - sindarin: nestad
   english: healing
   tag: A
@@ -2886,6 +2891,7 @@
   pages:
   - egypt
   - nestad
+  - salab
 - sindarin: sath
   english: part
   tag: A
@@ -3241,6 +3247,7 @@
   note: a + soft → a dobas
   pages:
   - bar
+  - tobas
 - sindarin: tofn
   english: deep, low
   tag: A
