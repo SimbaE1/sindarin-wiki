@@ -429,6 +429,12 @@
   - mercury
   - nen
   - venus
+- sindarin: both
+  english: fen, marsh
+  tag: A
+  note: '[mb-]; mi + soft → mi moth (PE17/165)'
+  pages:
+  - both
 - sindarin: bothol
   english: oven
   tag: E
@@ -465,6 +471,7 @@
   tag: A
   note: pl. cebir
   pages:
+  - both
   - cabor
   - lin
 - sindarin: caeth
@@ -864,7 +871,7 @@
   note: + morn → dath vorn
   pages:
   - dath-vorn
-  - fela
+  - feleg
 - sindarin: dín
   english: his, her, its
   tag: A
@@ -931,7 +938,7 @@
   - aur
   - calad
   - draug
-  - fela
+  - feleg
 - sindarin: duin
   english: (great) river
   tag: A
@@ -1161,12 +1168,12 @@
   - muig
   - rem
   - rusc
-- sindarin: fela
+- sindarin: feleg
   english: cave
   tag: E
-  note: Etymologies (PHEL); pl. fili; f unchanged by soft mutation
+  note: Noldorin; Eldamo suggests it (or groth) for 'cave', since S. fela means 'mine, tunnel'; f unchanged by soft mutation
   pages:
-  - fela
+  - feleg
 - sindarin: felf
   english: wave
   tag: N

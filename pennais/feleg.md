@@ -1,8 +1,8 @@
 ---
 layout: article
-title: Fela
+title: Feleg
 english: Cave
-permalink: /pennais/fela/
+permalink: /pennais/feleg/
 icon: "🕳️"
 category: Amar a Gaear
 level: tithen
@@ -10,20 +10,20 @@ order: 258
 facts:
   - [Mi Ingles, Cave]
 words:
-  - [fela, cave, E, "Etymologies (PHEL); pl. fili; f unchanged by soft mutation"]
+  - [feleg, cave, E, "Noldorin; Eldamo suggests it (or groth) for 'cave', since S. fela means 'mine, tunnel'; f unchanged by soft mutation"]
   - [dath, "hole, pit", A, "+ morn → dath vorn"]
   - [dû, "night, darkness", A, "predicate: no mutation"]
 ---
 
-**Fela** (cave): dath vorn mi [orod](../orod/).
+**Feleg** (cave): dath vorn mi [orod](../orod/).
 
 ## Dû
 
-Mi fela, dû.
+Mi feleg, dû.
 
 ## Edain Iaur
 
-Mi lû iaur, Edain guiar mi fela.
+Mi lû iaur, Edain guiar mi feleg.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

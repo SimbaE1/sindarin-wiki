@@ -11,7 +11,7 @@ Usage: python3 scripts/check_mutations.py [pennais/foo.md ...]
 import glob, re, sys
 
 MUTABLE = "bcdghmptsBCDGHMPTS"
-SKIP = {'guia', 'guiar', 'mâr', 'mair', 'mas', 'sindarin', 'mars', 'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
+SKIP = {'guia', 'guiar', 'moth', 'mâr', 'mair', 'mas', 'sindarin', 'mars', 'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
         'pae', 'meneg', 'toloth', 'taphaen', 'bain', 'bân', 'perin', 'laew', 'i', 'in'}
 VERBS = r"(vâd|mâd|gâr|gerir|aníra|anírar|anna|annar|nâb|nebir|thâg|thegir|vedir|genir|gên|cenif|deithar|agor|agorer|echad|chirir|farar|fara|gelir|gôl|velir|veriar|veria|doba|dobant|ora|nesta|nestar|dîr|lasta|lastar)"
 SUBJ = r"\b(Edain|Hîn|Rych|Hui|Droeg|Aewin|Hail|Lhŷg|Gelaidh|Galas|Levain|Gonodoed|Lais|Thoron|Muig|Hû|Draug|Roch|Anor|Ithil|Amar|Nîw|Athor|Sereg|Nen|Gwae|Aglad|Calad|Naur|Hûn|Gwelu)"
