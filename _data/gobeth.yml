@@ -219,6 +219,7 @@
   tag: A
   note: lit. 'long-snout'
   pages:
+  - annabon-iaur
   - annabon
 - sindarin: annon
   english: great door, gate
@@ -718,8 +719,9 @@
 - sindarin: cuia-
   english: to live
   tag: A
-  note: 'relative: i guia ''that lives'''
+  note: ú- + soft → ú-guia
   pages:
+  - annabon-iaur
   - anor
   - antarctica
   - beriad
@@ -1123,6 +1125,7 @@
   - lhyg-iaur
   - lu-heleg
   - lui-in
+  - midh
   - naur
   - ross
 - sindarin: firatha
@@ -1304,6 +1307,7 @@
   - aedh
   - amon
   - eirien
+  - midh
   - minuial
   - roch
 - sindarin: glass
@@ -1671,9 +1675,10 @@
 - sindarin: iaur
   english: old, ancient
   tag: A
-  note: ''
+  note: 'no plural attested: avoid'
   pages:
   - amar
+  - annabon-iaur
   - cair
 - sindarin: iavas
   english: autumn
@@ -2230,6 +2235,7 @@
   tag: A
   note: ''
   pages:
+  - midh
   - minuial
 - sindarin: mín
   english: our
