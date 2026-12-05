@@ -107,6 +107,12 @@
   - beriad
   - galileo
   - newton
+- sindarin: agorer
+  english: (they) made
+  tag: A
+  note: plural past of car- (VT50/18)
+  pages:
+  - naur-london
 - sindarin: alagos
   english: storm (of wind)
   tag: A
@@ -330,6 +336,7 @@
   - doron
   - draug
   - henneth
+  - naur-london
   - pompeii
   - sir
   - tavor
@@ -982,6 +989,7 @@
   note: ''
   pages:
   - gil-finnel
+  - osp
   - rad-nen
   - rhyn
   - sing
@@ -2280,6 +2288,7 @@
   - crui
   - draug
   - fanui
+  - osp
   - roch
 - sindarin: muig
   english: cat
@@ -2567,9 +2576,10 @@
 - sindarin: orna-
   english: to burn
   tag: E
-  note: pl. ornar
+  note: past ornant
   pages:
   - naur-anor
+  - naur-london
   - naur
   - tawar
 - sindarin: orod
@@ -2597,6 +2607,7 @@
   - naur
   - naurorod
   - noriod
+  - osp
   - thuiol
 - sindarin: othui
   english: seventh
