@@ -38,7 +38,7 @@ Lith, ab lû anann, câr gef vaer a ngalas. Hawai'i tol garnen o naurorod.
 
 ## Vesuvius
 
-Mi în 79, lith Vesuvius dobant i garas Pompeii.
+Mi în 79, lith Vesuvius dobant i garas [Pompeii](../pompeii/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -52,5 +52,5 @@ When a volcano wakes, an earthquake comes. Molten rock, smoke and ash rise to th
 Ash, after a long time, makes good soil for plants. Hawaii is an island made by volcanoes.
 
 ### Vesuvius
-In the year 79, the ash of Vesuvius covered the city of Pompeii.
+In the year 79, the ash of Vesuvius covered the city of [Pompeii](../pompeii/).
 </details>

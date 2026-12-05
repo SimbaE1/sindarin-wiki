@@ -40,7 +40,7 @@ Nad veleg, thaes veleg; nad vîw, thaes vîw. Amar dae veleg, ah i thaes dín be
 
 Se i gaeth i dhannar naid. Io orf dhanna o galadh, Amar thâg i orf.
 
-Mi în 1687, Isaac Newton deithant barf os Lungthaes.
+Mi în 1687, [Isaac Newton](../newton/) deithant barf os Lungthaes.
 
 ## Anor, Amar ah Ithil
 
@@ -61,7 +61,7 @@ A big thing, a big pull; a small thing, a small pull. Earth is very big, and its
 ### Falling
 That is the reason that things fall. When an apple falls from a tree, Earth pulls the apple.
 
-In the year 1687, Isaac Newton wrote a book about gravity.
+In the year 1687, [Isaac Newton](../newton/) wrote a book about gravity.
 
 ### Sun, Earth and Moon
 The Sun pulls Earth to its centre. But Earth runs fast: it does not fall to the Sun, but wanders around the Sun. The Moon wanders around Earth through gravity.

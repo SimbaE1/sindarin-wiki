@@ -22,7 +22,11 @@ words:
 
 ## Galileo
 
-Mi în 1609, Galileo dîr Ithil a Jupiter trî dîrgaud. Galileo genant ithil os Jupiter.
+Mi în 1609, [Galileo](../galileo/) dîr Ithil a Jupiter trî dîrgaud. Galileo genant ithil os Jupiter.
+
+## Newton
+
+[Isaac Newton](../newton/) agor dîrgaud vîw.
 
 ## Tîrgaud mi Ilu
 
@@ -38,7 +42,10 @@ Trî dîrgaud, cenif elchith chaer, a galad dae iaur.
 **A telescope** ("watch-device"): a device that gives us far sight.
 
 ### Galileo
-In the year 1609, Galileo looked at the Moon and Jupiter through a telescope. Galileo saw moons around Jupiter.
+In the year 1609, [Galileo](../galileo/) looked at the Moon and Jupiter through a telescope. Galileo saw moons around Jupiter.
+
+### Newton
+[Isaac Newton](../newton/) made a small telescope.
 
 ### Telescopes in space
 Now telescopes go around Earth in space: Hubble, James Webb. There, air does not cover the stars.

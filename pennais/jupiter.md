@@ -29,7 +29,7 @@ Mi Jupiter, fanui garan veleg: os 300 în.
 
 ## Ithil
 
-Os Jupiter, ithil Io, ithil Europa, ithil Ganymede a laew egil. Galileo genant Io ah Europa trî [dîrgaud](../tirgaud/).
+Os Jupiter, ithil Io, ithil Europa, ithil Ganymede a laew egil. [Galileo](../galileo/) genant Io ah Europa trî [dîrgaud](../tirgaud/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -43,5 +43,5 @@ Jupiter: a planet of gas.
 On Jupiter, there is a great red cloud: about 300 years (old).
 
 ### Moons
-Around Jupiter, the moon Io, the moon Europa, the moon Ganymede and many others. Galileo saw Io and Europa through a [telescope](../tirgaud/).
+Around Jupiter, the moon Io, the moon Europa, the moon Ganymede and many others. [Galileo](../galileo/) saw Io and Europa through a [telescope](../tirgaud/).
 </details>
