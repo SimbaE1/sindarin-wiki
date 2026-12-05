@@ -119,6 +119,7 @@
   note: plural past of car- (VT50/18)
   pages:
   - naur-london
+  - phoenicia
   - rapa-nui
   - troy
 - sindarin: alagos
@@ -498,6 +499,7 @@
   - gaearon
   - magellan
   - odog-naid
+  - phoenicia
 - sindarin: cair menel
   english: spaceship (lit. 'sky-ship')
   tag: C
@@ -533,6 +535,7 @@
   pages:
   - anorgared
   - crui
+  - glae
   - lass
   - thon
   - uil
@@ -1405,6 +1408,7 @@
   - aedh
   - amon
   - eirien
+  - glae
   - midh
   - minuial
   - roch
@@ -2239,6 +2243,7 @@
   pages:
   - anorgared
   - aras
+  - glae
   - hwand
   - orod
   - roch
@@ -3003,7 +3008,7 @@
   - gonodaud
   - rem-amar
 - sindarin: renia-
-  english: to wander, travel
+  english: to stray, wander; to sail
   tag: E
   note: Amar renia 'Earth wanders'
   pages:
@@ -3016,6 +3021,7 @@
   - hal
   - magellan
   - marco-polo
+  - phoenicia
   - rad-silk
   - reniad
 - sindarin: reniad
@@ -3351,6 +3357,7 @@
   - korea
   - lam
   - maya
+  - phoenicia
   - teithad
 - sindarin: thaes
   english: attraction, pull
