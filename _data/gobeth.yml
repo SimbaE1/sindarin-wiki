@@ -272,6 +272,7 @@
   tag: A
   note: pl. erain
   pages:
+  - aran
   - egypt
   - korea
   - orod
@@ -285,8 +286,9 @@
 - sindarin: ardh
   english: realm
   tag: A
-  note: 'predicate: no mutation'
+  note: 'object: vowel, no mutation'
   pages:
+  - aran
   - ardh-mongol
   - mali
   - persia
@@ -623,12 +625,19 @@
   pages:
   - celeth
   - sir
+- sindarin: cell
+  english: cell
+  tag: C
+  note: 'loanword: italic, unmutated'
+  pages:
+  - cell
 - sindarin: cen-
   english: to see
   tag: A
   note: pl. cenir; ú- + soft → ú-genir
   pages:
   - atom
+  - cell
   - galileo
   - gil
   - hen
@@ -1288,6 +1297,7 @@
   note: i 'aud
   pages:
   - cair-menel
+  - cell
   - gannel
   - gonodaud
   - gwelu
@@ -2954,6 +2964,7 @@
   tag: A
   note: rhond bân 'the whole body'
   pages:
+  - cell
   - hun
   - rhond
   - sereg
@@ -2972,8 +2983,9 @@
 - sindarin: rîn
   english: (crowned) queen
   tag: A
-  note: ''
+  note: r unchanged by soft mutation
   pages:
+  - aran
   - niw
   - ri
 - sindarin: rinc
@@ -3449,8 +3461,9 @@
 - sindarin: tog-
   english: to lead, bring
   tag: A
-  note: pl. tegir → degir
+  note: relative i + soft → i dôg
   pages:
+  - aran
   - galadh
   - magnet
 - sindarin: tol
