@@ -67,6 +67,7 @@
   pages:
   - ael
   - alph
+  - aztec
   - hal
   - sir
 - sindarin: aes
@@ -790,8 +791,9 @@
 - sindarin: danna-
   english: to fall
   tag: A
-  note: → dhanna (after subject)
+  note: → dhanna after a subject
   pages:
+  - aztec
   - calad
   - colosseum
   - lanthir
@@ -835,6 +837,7 @@
   note: pl. duil; mi + soft → mi dholl
   pages:
   - doll
+  - finnel
   - hen
   - rhond
   - ri
@@ -1130,8 +1133,9 @@
 - sindarin: finnel
   english: hair (braided)
   tag: A
-  note: ''
+  note: f unchanged by soft mutation
   pages:
+  - finnel
   - gil-finnel
 - sindarin: fir-
   english: to fade, die
@@ -1439,8 +1443,9 @@
 - sindarin: gwaith
   english: people, group
   tag: A
-  note: mi + soft → mi 'waith
+  note: 'predicate: no mutation'
   pages:
+  - aztec
   - china
   - draug
   - egypt
@@ -2301,10 +2306,11 @@
 - sindarin: mith
   english: grey
   tag: A
-  note: a + soft → a vith
+  note: 'predicate: no mutation'
   pages:
   - crui
   - draug
+  - finnel
   - gwael
   - roch
 - sindarin: mîw
@@ -3398,8 +3404,9 @@
 - sindarin: tol
   english: island
   tag: A
-  note: → tol garnen
+  note: or + soft → or dol
   pages:
+  - aztec
   - naurorod
   - tol
 - sindarin: tol-
@@ -3408,6 +3415,7 @@
   note: pl. telir → delir
   pages:
   - aras
+  - aztec
   - ethuil
   - falas
   - fend
