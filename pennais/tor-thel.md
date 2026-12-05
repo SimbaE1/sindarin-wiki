@@ -16,6 +16,9 @@ words:
   - [iell, daughter, A, ""]
   - [adar, father, A, ""]
   - [emel, mother, A, ""]
+  - [muindor, brother, E, "N.; pl. muindyr"]
+  - [muinthel, sister, E, "N.; pl. muinthil"]
+  - [gwanur, "kinsman, kinswoman", E, "N."]
 ---
 
 **Tôr a Thêl** (brother and sister): mi [noss](../noss/), hîn adar ah emel.
@@ -24,6 +27,10 @@ words:
 
 Tôr: ion. Thêl: iell.
 
+## Muindor, Muinthel
+
+*Muindor*: tôr. *Muinthel*: thêl. *Gwanur*: adan o [noss](../noss/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -31,4 +38,7 @@ Tôr: ion. Thêl: iell.
 
 ### Son and daughter
 A brother: a son. A sister: a daughter.
+
+### Muindor, Muinthel
+*Muindor*: a brother. *Muinthel*: a sister. *Gwanur*: a person of the [family](../noss/) (a kinsman or kinswoman).
 </details>

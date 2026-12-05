@@ -1549,6 +1549,12 @@
   - gonoded
   - gwanod
   - india
+- sindarin: gwanur
+  english: kinsman, kinswoman
+  tag: E
+  note: N.
+  pages:
+  - tor-thel
 - sindarin: gwath
   english: shadow
   tag: A
@@ -1624,6 +1630,7 @@
   pages:
   - gaearon
   - hal
+  - och
   - sir
 - sindarin: half
   english: seashell
@@ -2250,6 +2257,7 @@
   - aras
   - glae
   - hwand
+  - och
   - orod
   - roch
 - sindarin: mae
@@ -2474,6 +2482,18 @@
   pages:
   - hen
   - muig
+- sindarin: muindor
+  english: brother
+  tag: E
+  note: N.; pl. muindyr
+  pages:
+  - tor-thel
+- sindarin: muinthel
+  english: sister
+  tag: E
+  note: N.; pl. muinthil
+  pages:
+  - tor-thel
 - sindarin: nab-
   english: to take, grab
   tag: E
