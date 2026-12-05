@@ -447,6 +447,12 @@
   note: Gnomish; from brath- 'cook'
   pages:
   - bas
+- sindarin: brass
+  english: great cliff
+  tag: A
+  note: PE17/23; or + soft → or vrass. Not N. brass 'white heat'
+  pages:
+  - brass
 - sindarin: brassen
   english: white-hot
   tag: A
@@ -1257,6 +1263,7 @@
   note: na + soft → na 'aear
   pages:
   - amazonas
+  - brass
   - columbus
   - gaearon
   - nen
@@ -2713,9 +2720,10 @@
 - sindarin: orchal
   english: high, tall
   tag: A
-  note: a + vowel → ah orchal
+  note: 'vowel: no mutation'
   pages:
   - aglad
+  - brass
   - japan
   - laer
   - lanthir
@@ -2956,6 +2964,7 @@
   pages:
   - annon
   - bar
+  - brass
   - china
   - henneth
   - ram-china
