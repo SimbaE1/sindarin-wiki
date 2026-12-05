@@ -14,10 +14,10 @@ words:
   - [tavor, woodpecker, A, ""]
   - [bâr, house, A, "[mb-]; object → mâr"]
   - [lasta-, to listen, A, "1pl lastof"]
-  - [dam-, to hammer, A, "relative i + soft → i dham"]
+  - [damma-, to hammer, E, "[nd-]; relative i + soft → i namma"]
 ---
 
-**Tavor**: aew i dham 'aladh.
+**Tavor**: aew i namma 'aladh.
 
 ## Tavor mi Daur
 

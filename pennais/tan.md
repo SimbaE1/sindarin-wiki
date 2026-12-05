@@ -18,9 +18,9 @@ words:
 
 **Tân** (smith): adan i gâr naid o ang a [dinc](../tinc/).
 
-## Naur a Dam
+## Naur a Nam
 
-Mi naur, ang moe. Tân gâr [vegil](../magol/) trî [dham](../dam/).
+Mi naur, ang moe. Tân gâr [vegil](../magol/) trî [nam](../dam/).
 
 ## Tân Iaur
 

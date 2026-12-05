@@ -13,14 +13,14 @@ facts:
 words:
   - [magol, sword, A, "pl. megil → object vegil"]
   - [ang, iron, A, ""]
-  - [dam, hammer, A, "trî + soft → trî dham"]
+  - [dam, hammer, E, "[nd-]: trî + soft → trî nam"]
 ---
 
 **Magol** (sword): nad and o ang.
 
 ## Cared Magol
 
-Edain gerir vegil trî dham a naur.
+Edain gerir vegil trî nam a naur.
 
 ## Magol a Gû
 

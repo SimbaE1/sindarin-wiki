@@ -41,7 +41,7 @@ NOT_VERBS = {'tathar', 'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', '
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
         'glass', 'beleg', 'belig', 'born', 'brôg', 'bruig', 'dû', 'draug', 'droeg', 'dôr', 'dŷr', 'barad',
-        'baran', 'gil', 'bâr', 'bair', 'bas', 'doll', 'dagor', 'gaear', 'gaud', 'goed', 'gonodaud', 'gonodoed']
+        'baran', 'gil', 'bâr', 'bair', 'bas', 'doll', 'dagor', 'gaear', 'gaud', 'goed', 'gonodaud', 'gonodoed', 'dam', 'damma']
 PLURAL_OK = {'gelaidh', 'gonn', 'belig', 'bruig', 'droeg', 'dŷr', 'bair', 'goed', 'gonodoed'}
 
 def body(path):
@@ -122,6 +122,9 @@ for f in files:
         # Predicate after 'X:' (omitted 'is') takes no mutation: 'Japan: dôr', not 'Japan: nôr'.
         for m in re.finditer(r"\w[*)]*: (nôr|mâr|mair|vath|'alas|'aladh|'aear|garas|gair|vîr|'ond|dhôr)\b", line):
             print(f"{f}\tpred-mut\t{m.group(0)}")
+        # [nd-] words soften to n-, not dh- (dôr → nôr, dam → nam, damma- → namma).
+        for m in re.finditer(r"(?<![\w'])[Dd]h(ôr|am|amma|âm)\b", line):
+            print(f"{f}\tnd-word\t{m.group(0)} (→ n-)")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

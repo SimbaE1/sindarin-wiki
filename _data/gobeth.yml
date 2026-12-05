@@ -764,15 +764,15 @@
   - naur
 - sindarin: dam
   english: hammer
-  tag: A
-  note: trî + soft → trî dham
+  tag: E
+  note: '[nd-]: soft → nam (Eldamo, Ety/NDAM)'
   pages:
   - dam
   - magol
-- sindarin: dam-
+- sindarin: damma-
   english: to hammer
-  tag: A
-  note: 3sg dâm → dhâm after a noun
+  tag: E
+  note: '[nd-]; 3sg damma → namma after a noun; past dammant'
   pages:
   - dam
   - tavor

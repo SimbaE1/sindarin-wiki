@@ -11,8 +11,8 @@ facts:
   - [Mi Ingles, Hammer]
   - [O, "ang a tawar"]
 words:
-  - [dam, hammer, A, ""]
-  - [dam-, to hammer, A, "3sg dâm → dhâm after a noun"]
+  - [dam, hammer, E, "[nd-]: soft → nam (Eldamo, Ety/NDAM)"]
+  - [damma-, to hammer, E, "[nd-]; 3sg damma → namma after a noun; past dammant"]
   - [tân, smith, A, ""]
   - [tawar, wood, A, "a + soft → a dawar"]
 ---
@@ -21,11 +21,11 @@ words:
 
 ## Dam a Dân
 
-Tân dhâm ang mi naur.
+Tân namma ang mi naur.
 
 ## Dam Iaur
 
-Edain agorer dham o gond, os 3 000 000 în nui hí.
+Edain agorer nam o gond, os 3 000 000 în nui hí.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
