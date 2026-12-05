@@ -1,0 +1,42 @@
+---
+layout: article
+title: Charles Darwin
+english: Charles Darwin
+permalink: /pennais/darwin/
+icon: "🐢"
+category: Curu ah Ist
+level: beleg
+order: 270
+facts:
+  - [Mi Ingles, Charles Darwin]
+  - [Guia, "1809–1882"]
+  - [Mi, England]
+words:
+  - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
+  - [renia-, "to stray, wander; to sail", E, "past reniant; r unchanged after a noun"]
+  - [cen-, to see, A, "past cenant → genant after a noun"]
+  - [teitha-, to write, A, "past teithant → deithant after a noun"]
+  - [parf, book, A, "object → barf"]
+---
+
+**Charles Darwin** (1809–1882): adan istui mi England.
+
+## Galápagos
+
+Mi 1835, Darwin reniant na Galápagos. Mi Galápagos, Darwin genant laew [aewin](../aew/) a laew [levain](../levain/).
+
+## Parf
+
+Mi 1859, Darwin deithant barf os levain (*On the Origin of Species*).
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**Charles Darwin** (1809–1882): a learned man in England.
+
+### Galápagos
+In 1835, Darwin sailed to the Galápagos. In the Galápagos, Darwin saw many [birds](../aew/) and many [animals](../levain/).
+
+### Book
+In 1859, Darwin wrote a book about animals (*On the Origin of Species*).
+</details>

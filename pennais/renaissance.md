@@ -29,7 +29,7 @@ Michelangelo agor *David* o gond.
 
 ## Gutenberg
 
-Mi 1440, Gutenberg agor [deithgaud](../teithgaud/).
+Os 1440, Gutenberg agor [deithgaud](../teithgaud/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -43,5 +43,5 @@ Leonardo da Vinci: a person of art and knowledge.
 Michelangelo made *David* from stone.
 
 ### Gutenberg
-In 1440, Gutenberg made the [printing press](../teithgaud/).
+Around 1440, Gutenberg made the [printing press](../teithgaud/).
 </details>

@@ -9,7 +9,7 @@ level: beleg
 order: 147
 facts:
   - [Mi Ingles, Printing press]
-  - [Gutenberg, "1450, Germany"]
+  - [Gutenberg, "os 1440, Germany"]
 words:
   - [teithgaud, "printing press (lit. 'writing-device')", C, "teitha- + gaud; object/ab → deithgaud"]
   - [teitha-, to write, A, "relative i + soft → i deitha"]
@@ -21,7 +21,7 @@ words:
 
 ## Gutenberg
 
-Mi 1450, Gutenberg agor deithgaud mi Germany.
+Os 1440, Gutenberg agor deithgaud mi Germany.
 
 ## Tîw o Tinc
 
@@ -37,7 +37,7 @@ Ab deithgaud, laew meneg perf. Laew Edain istar teithad.
 **The printing press** ("writing-device"): a device that writes many books.
 
 ### Gutenberg
-In 1450, Gutenberg made a printing press in Germany.
+Around 1440, Gutenberg made a printing press in Germany.
 
 ### Letters of metal
 In a printing press, there are letters of metal.

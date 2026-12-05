@@ -665,6 +665,7 @@
   pages:
   - atom
   - cell
+  - darwin
   - galileo
   - gil
   - hen
@@ -1937,6 +1938,7 @@
   note: 'dae + soft: dae istui'
   pages:
   - craban
+  - darwin
   - galileo
   - newton
   - partham-alexandria
@@ -2928,6 +2930,7 @@
   note: '''paper'' sense used here'
   pages:
   - china
+  - darwin
   - imlad
   - lungthaes
   - partham-alexandria
@@ -3084,6 +3087,7 @@
   - ardh-mongol
   - carthage
   - columbus
+  - darwin
   - dyr
   - forodwaith
   - hal
@@ -3387,6 +3391,7 @@
   note: past teithant
   pages:
   - babylon
+  - darwin
   - inca
   - lam-gonodoed
   - lungthaes
