@@ -13,6 +13,8 @@ facts:
 words:
   - [osp, smoke, A, ""]
   - [eria-, to rise, A, ""]
+  - [maer, "good, useful", A, "ú- + soft → ú-vaer"]
+  - [thûl, breath, A, "an + nasal: th unchanged"]
   - [morn, black, A, ""]
 ---
 
@@ -26,6 +28,10 @@ Osp morn egor mith.
 
 [Naurorod](../naurorod/) anna osp veleg.
 
+## Osp a Thûl
+
+Osp ú-vaer an [thûl](../thuiol/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +42,7 @@ Smoke is black or grey.
 
 ### Smoke and volcano
 A [volcano](../naurorod/) gives great smoke.
+
+### Smoke and breath
+Smoke is not good for [breath](../thuiol/).
 </details>

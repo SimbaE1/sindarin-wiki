@@ -13,6 +13,7 @@ facts:
 words:
   - [doll, head, A, "pl. duil; mi + soft → mi dholl"]
   - [nem, nose, A, "a + soft → a vem"]
+  - [thuia-, to breathe, A, "pl. thuiar"]
   - [ind, "mind, inner thought", A, "i ind"]
 ---
 
@@ -26,6 +27,10 @@ Mi dholl, [hîn](../hen/), [lhaw](../lhaw/) a [vem](../nem/).
 
 Mi dholl, i ind.
 
+## Thûl
+
+Edain [thuiar](../thuiol/) trî vem.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +41,7 @@ In the head, the [eyes](../hen/), [ears](../lhaw/) and [nose](../nem/).
 
 ### Mind
 In the head, the mind.
+
+### Breath
+People [breathe](../thuiol/) through the nose.
 </details>

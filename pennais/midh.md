@@ -22,6 +22,10 @@ words:
 
 Mi aur, mîdh fîr.
 
+## Mîdh a Rhîw
+
+Mi rhîw, mîdh: [heleg](../loss/) vîw.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +33,7 @@ Mi aur, mîdh fîr.
 
 ### Dew and the Sun
 In the day, dew fades.
+
+### Dew and winter
+In winter, dew: small [ice](../loss/) (frost).
 </details>

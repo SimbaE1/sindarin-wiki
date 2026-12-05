@@ -13,6 +13,7 @@ facts:
 words:
   - [lind, song, A, "l unchanged by soft mutation"]
   - [linna-, to sing, A, "pl. linnar"]
+  - [lam, "tongue; language", A, "pl. lem"]
   - [pith, words, A, "pl. of peth; a + soft → a bith"]
 ---
 
@@ -26,6 +27,10 @@ Edain linnar lind.
 
 Aewin linnar. [Dúlin](../dulin/) linna mi dhû.
 
+## Lind ah Edain
+
+O lû anann, Edain linnar. Mi laew [lem](../lam/), laew lind.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +41,7 @@ People sing a song.
 
 ### Birds
 Birds sing. The [nightingale](../dulin/) sings at night.
+
+### Songs and people
+For a long time, people have sung. In many [languages](../lam/), many songs.
 </details>

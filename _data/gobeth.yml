@@ -1823,6 +1823,7 @@
   note: pl. lem
   pages:
   - lam
+  - lind
   - rhond
 - sindarin: lam gonodoed
   english: programming language (lit. 'tongue of computers')
@@ -2127,6 +2128,7 @@
   - hwand
   - naurorod
   - nil
+  - osp
   - salab
 - sindarin: maetha-
   english: to fight, compete
@@ -3239,6 +3241,7 @@
   note: thuiof 'we breathe'
   pages:
   - anorgared
+  - doll
   - galadh
   - hal
   - nem
@@ -3261,9 +3264,10 @@
 - sindarin: thûl
   english: breath
   tag: A
-  note: ''
+  note: 'an + nasal: th unchanged'
   pages:
   - amar
+  - osp
 - sindarin: tîn
   english: spark
   tag: A
