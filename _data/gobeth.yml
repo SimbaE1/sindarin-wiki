@@ -221,6 +221,7 @@
   pages:
   - annabon-iaur
   - annabon
+  - carthage
 - sindarin: annon
   english: great door, gate
   tag: A
@@ -445,6 +446,7 @@
   note: pl. cebir
   pages:
   - cabor
+  - lin
 - sindarin: caeth
   english: cause, reason
   tag: E
@@ -547,6 +549,7 @@
   - annon
   - bar
   - caras
+  - carthage
   - edain
   - naurorod
   - persia
@@ -1950,8 +1953,9 @@
 - sindarin: lîn
   english: pool
   tag: A
-  note: ''
+  note: l unchanged by soft mutation
   pages:
+  - lin
   - tathar
 - sindarin: lind
   english: song
@@ -2216,8 +2220,9 @@
 - sindarin: menel
   english: sky
   tag: A
-  note: na + soft → na venel
+  note: object → venel
   pages:
+  - lin
   - nen
 - sindarin: meril
   english: rose
@@ -2605,6 +2610,7 @@
   note: pl. eryd
   pages:
   - aeglir
+  - carthage
   - galileo
   - inca
   - orod
@@ -2832,6 +2838,7 @@
   note: Amar renia 'Earth wanders'
   pages:
   - anor
+  - carthage
   - dyr
   - forodwaith
   - hal
