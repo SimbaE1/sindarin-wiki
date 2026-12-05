@@ -24,7 +24,7 @@ O bloss, Edain gerir vaul a [mas](../bas/).
 
 ## Bloss mi Amar
 
-Bloss 'ala mi laew dôr.
+Bloss 'ala mi laew dŷr.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

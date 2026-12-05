@@ -23,7 +23,7 @@ words:
 
 ## Heleg Veleg
 
-Os 20 000 în nui hí, heleg doba laew dôr: Europe, America Forod.
+Os 20 000 în nui hí, heleg doba laew dŷr: Europe, America Forod.
 
 ## Levain Lû Heleg
 

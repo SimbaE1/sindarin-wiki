@@ -34,7 +34,7 @@ Edain gerir mas o lû anann. Bas brant mi vothol.
 
 ## Bas mi Amar
 
-Mi laew dôr, bas i vath vinui.
+Mi laew dŷr, bas i vath vinui.
 
 ## Bas Iaur
 

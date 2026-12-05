@@ -30,7 +30,7 @@ words:
 
 ## Echuiad
 
-Io naurorod echuia, cevembast dôl. Gond hiriol, osp a lith eriar na venel. Lith dhanna or laew dôr.
+Io naurorod echuia, cevembast dôl. Gond hiriol, osp a lith eriar na venel. Lith dhanna or laew dŷr.
 
 ## Naurorod Vaer
 

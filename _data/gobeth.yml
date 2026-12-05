@@ -1264,6 +1264,12 @@
   note: forod + gwaith
   pages:
   - forodwaith
+- sindarin: gach
+  english: cow
+  tag: E
+  note: ᴺS. [G.], kept by Eldamo; object / i → 'ach
+  pages:
+  - gach
 - sindarin: gaear
   english: sea
   tag: A
@@ -1412,6 +1418,7 @@
   - aedh
   - amon
   - eirien
+  - gach
   - glae
   - imlad
   - midh
@@ -1767,6 +1774,12 @@
   pages:
   - hun
   - sereg
+- sindarin: hunc
+  english: pig
+  tag: E
+  note: ᴺS. [G.], kept by Eldamo ('no good alternatives'); soft → chunc
+  pages:
+  - hunc
 - sindarin: hwand
   english: sponge, fungus
   tag: A
@@ -2255,7 +2268,9 @@
   pages:
   - anorgared
   - aras
+  - gach
   - glae
+  - hunc
   - hwand
   - och
   - orod
@@ -2504,6 +2519,7 @@
   - galadh
   - gwelu
   - iavas
+  - nigol
   - thond
   - thuiol
   - ungol
@@ -2512,6 +2528,7 @@
   tag: E
   note: pl. naid
   pages:
+  - hunc
   - lungthaes
   - nen
   - odog-naid
@@ -2619,6 +2636,12 @@
   note: gerund of nesta-
   pages:
   - nestad
+- sindarin: nigol
+  english: mouse, (lit.) small one
+  tag: E
+  note: ᴺS. [G.], adapted by Eldamo; n unchanged by soft mutation
+  pages:
+  - nigol
 - sindarin: nim
   english: white
   tag: A

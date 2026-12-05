@@ -30,7 +30,7 @@ PLURAL_NOUNS = ['aewin', 'droeg', 'eryd', 'gelaidh', 'hail', 'chail', 'hîn', 'c
                 'vellyn', 'felf', 'aech', 'eilph', 'bruig', 'niwrim', 'tîw', 'dîw', 'emyn', 'giliath', 'ñiliath']
 LAEW_SG = ['ael', 'amon', 'cair', 'lond', 'rusc', 'toss', 'pant', 'râd', 'hwand', 'galas', 'nen', 'ithil',
            'mellon', 'roch', 'adan', 'aew', 'galadh', 'orod', 'parf', 'lavan', 'nad', 'sath', 'randir', 'gaud',
-           'malt', 'lam', 'peth', 'hal', 'tol', 'barad', 'ost', 'aran', 'dor', 'ardh', 'thond', 'golf', 'lass']
+           'malt', 'lam', 'dôr', 'peth', 'hal', 'tol', 'barad', 'ost', 'aran', 'dor', 'ardh', 'thond', 'golf', 'lass']
 try:
     import yaml
     GOBETH = {str(e['sindarin']).lower().rstrip('-') for e in yaml.safe_load(open('_data/gobeth.yml'))}

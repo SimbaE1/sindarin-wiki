@@ -30,7 +30,7 @@ Sîr heleg gôl ast a 'ond.
 
 ## Lû Heleg
 
-Mi [Lû Heleg](../lu-heleg/), sîr heleg dobant laew dôr.
+Mi [Lû Heleg](../lu-heleg/), sîr heleg dobant laew dŷr.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
