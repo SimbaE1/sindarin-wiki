@@ -2343,6 +2343,7 @@
   note: ''
   pages:
   - nir
+  - orod-heleg
 - sindarin: nail
   english: third
   tag: A
@@ -2522,6 +2523,7 @@
   - cair-roval
   - dorrinc
   - falf-veleg
+  - orod-heleg
 - sindarin: nûr
   english: deep
   tag: A
@@ -2614,6 +2616,12 @@
   - galileo
   - inca
   - orod
+- sindarin: orod heleg
+  english: iceberg (lit. 'mountain of ice')
+  tag: C
+  note: orod + heleg
+  pages:
+  - orod-heleg
 - sindarin: os
   english: around, about
   tag: A
@@ -3370,6 +3378,7 @@
   - india
   - lhyg-iaur
   - olympics
+  - orod-heleg
   - reniad-aewin
   - tuilinn
 - sindarin: tollui

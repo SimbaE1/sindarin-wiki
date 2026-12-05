@@ -37,5 +37,5 @@ Hannibal reniant o Spain na Italia trî [eryd](../orod/) Alps, ah [annabon](../a
 Carthage: a city by the sea, like [Rome](../rome/).
 
 ### Hannibal
-Hannibal travelled from Spain to Italy through the [mountains](../orod/) of the Alps, and (with) [elephants](../annabon/).
+Hannibal travelled from Spain to Italy through the [mountains](../orod/) of the Alps, and (with) the [elephant](../annabon/).
 </details>
