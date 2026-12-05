@@ -290,6 +290,7 @@
   - aran
   - egypt
   - korea
+  - napoleon
   - orod
   - ri
 - sindarin: aras
@@ -803,6 +804,7 @@
   - columbus
   - imlad
   - meleth
+  - napoleon
 - sindarin: cuil
   english: life
   tag: A
@@ -840,8 +842,9 @@
 - sindarin: dagor
   english: battle
   tag: A
-  note: '[nd-] (root NDAK); mi + soft → mi nagor'
+  note: '[nd-]; starts the clause: no mutation'
   pages:
+  - napoleon
   - sparta
 - sindarin: dam
   english: hammer
@@ -1123,6 +1126,7 @@
   note: Eldamo NS; replaces doubtful eneth
   pages:
   - amar
+  - buddha
   - caesar
 - sindarin: esta-
   english: to name, call
@@ -1331,8 +1335,9 @@
 - sindarin: galadh
   english: tree
   tag: A
-  note: or + soft → or 'aladh
+  note: na + soft → na 'aladh
   pages:
+  - buddha
   - cordof
   - galadh
   - gelaidh-iaur
@@ -1941,6 +1946,7 @@
   note: past istant
   pages:
   - agladvalt
+  - buddha
   - cuil
   - gelaidh-iaur
   - naur
@@ -1949,6 +1955,7 @@
   tag: A
   note: 'after a noun: vowel unchanged'
   pages:
+  - buddha
   - confucius
   - craban
   - curie
@@ -3667,6 +3674,7 @@
   note: or + soft → or dol
   pages:
   - aztec
+  - napoleon
   - naurorod
   - rapa-nui
   - tol
