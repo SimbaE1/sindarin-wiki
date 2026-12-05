@@ -204,10 +204,11 @@
 - sindarin: ang
   english: iron
   tag: A
-  note: ''
+  note: 'object: vowel, no mutation'
   pages:
   - amar
   - ang
+  - magnet
   - magol
   - sereg
 - sindarin: aníra-
@@ -312,6 +313,12 @@
   pages:
   - hun
   - nestad
+- sindarin: atom
+  english: atom
+  tag: C
+  note: 'loanword: italic, unmutated'
+  pages:
+  - atom
 - sindarin: aur
   english: day, morning
   tag: A
@@ -619,8 +626,9 @@
 - sindarin: cen-
   english: to see
   tag: A
-  note: past cenant → genant after a noun
+  note: pl. cenir; ú- + soft → ú-genir
   pages:
+  - atom
   - galileo
   - gil
   - hen
@@ -1005,6 +1013,7 @@
   note: ''
   pages:
   - amar
+  - atom
   - dath-vorn
   - enedh-amar
   - lungthaes
@@ -2191,6 +2200,12 @@
   note: a + soft → a vaethar
   pages:
   - greece
+- sindarin: magnet
+  english: magnet
+  tag: C
+  note: 'loanword: italic, unmutated'
+  pages:
+  - magnet
 - sindarin: magol
   english: sword
   tag: A
@@ -2729,6 +2744,7 @@
   tag: A
   note: naid bain 'all things'
   pages:
+  - atom
   - ilu
   - lungthaes
 - sindarin: panas
@@ -3436,6 +3452,7 @@
   note: pl. tegir → degir
   pages:
   - galadh
+  - magnet
 - sindarin: tol
   english: island
   tag: A
