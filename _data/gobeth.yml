@@ -36,6 +36,7 @@
   tag: A
   note: ''
   pages:
+  - aduial
   - venus
 - sindarin: aedh
   english: nest
@@ -220,8 +221,9 @@
 - sindarin: annûn
   english: sunset, west
   tag: A
-  note: ''
+  note: 'mi: no change (vowel)'
   pages:
+  - aduial
   - anor
   - rhyn
 - sindarin: Anor
@@ -840,6 +842,7 @@
   tag: A
   note: a + soft → a dhû
   pages:
+  - aduial
   - aur
   - calad
   - draug
@@ -1680,6 +1683,7 @@
   tag: A
   note: ''
   pages:
+  - aduial
   - gwath
   - mesopotamia
   - tinnu
@@ -1911,8 +1915,9 @@
 - sindarin: lind
   english: song
   tag: A
-  note: ''
+  note: l unchanged by soft mutation
   pages:
+  - lind
   - linnas
 - sindarin: linna-
   english: to sing
@@ -1921,6 +1926,7 @@
   pages:
   - aew
   - dulin
+  - lind
   - linnas
 - sindarin: linnas
   english: music
@@ -2712,6 +2718,12 @@
   note: a + soft → a bilin
   pages:
   - cu
+- sindarin: pith
+  english: words
+  tag: A
+  note: pl. of peth; a + soft → a bith
+  pages:
+  - lind
 - sindarin: pruin
   english: charcoal
   tag: E

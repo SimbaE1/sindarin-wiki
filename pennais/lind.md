@@ -1,0 +1,39 @@
+---
+layout: article
+title: Lind
+english: Song
+permalink: /pennais/lind/
+icon: "🎤"
+category: Curu ah Ist
+level: tithen
+order: 212
+facts:
+  - [Mi Ingles, Song]
+  - [O, "linnas a bith"]
+words:
+  - [lind, song, A, "l unchanged by soft mutation"]
+  - [linna-, to sing, A, "pl. linnar"]
+  - [pith, words, A, "pl. of peth; a + soft → a bith"]
+---
+
+**Lind** (song): [linnas](../linnas/) a bith.
+
+## Linna-
+
+Edain linnar lind.
+
+## Aewin
+
+Aewin linnar. [Dúlin](../dulin/) linna mi dhû.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**A song**: [music](../linnas/) and words.
+
+### To sing
+People sing a song.
+
+### Birds
+Birds sing. The [nightingale](../dulin/) sings at night.
+</details>
