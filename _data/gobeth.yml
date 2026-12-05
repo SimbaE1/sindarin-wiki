@@ -227,6 +227,12 @@
   - galas
   - nen
   - tathar
+- sindarin: anna-
+  english: to give
+  tag: A
+  note: 3sg anna; object → soft
+  pages:
+  - curie
 - sindarin: annabon
   english: elephant
   tag: A
@@ -522,6 +528,7 @@
   - anor
   - calad
   - calar
+  - curie
   - naur
 - sindarin: calar
   english: lamp
@@ -665,6 +672,7 @@
   pages:
   - atom
   - cell
+  - curie
   - darwin
   - galileo
   - gil
@@ -1938,6 +1946,7 @@
   note: 'dae + soft: dae istui'
   pages:
   - craban
+  - curie
   - darwin
   - galileo
   - newton
@@ -2123,6 +2132,7 @@
   pages:
   - lind
   - linnas
+  - shakespeare
 - sindarin: linna-
   english: to sing
   tag: A
@@ -2383,6 +2393,7 @@
   - meleth
   - mellon
   - meril
+  - shakespeare
 - sindarin: mellon
   english: friend
   tag: A
@@ -2934,6 +2945,7 @@
   - imlad
   - lungthaes
   - partham-alexandria
+  - shakespeare
   - teithad
   - teithgaud
 - sindarin: partham
@@ -3396,6 +3408,7 @@
   - lam-gonodoed
   - lungthaes
   - newton
+  - shakespeare
   - teithgaud
   - troy
 - sindarin: teithad
