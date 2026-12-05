@@ -16,7 +16,7 @@ words:
   - [ast, "dust, sand", A, ""]
 ---
 
-**Dôr Barch** ("dry land", desert): nôr pen ross.
+**Dôr Barch** ("dry land", desert): dôr pen ross.
 
 ## Dôr Barch mi Amar
 

@@ -19,7 +19,7 @@ words:
   - [cuia-, to live, A, "ú- + soft → ú-guiar"]
 ---
 
-**Antarctica**: nôr veleg mi charad Amar.
+**Antarctica**: dôr veleg mi charad Amar.
 
 ## Heleg
 

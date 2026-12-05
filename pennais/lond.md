@@ -15,7 +15,7 @@ words:
   - [dartha-, "to stay, wait", A, "pl. darthar → dharthar"]
 ---
 
-**Lond**: nôr na 'aear. Gair dharthar ennas.
+**Lond**: dôr na 'aear. Gair dharthar ennas.
 
 ## Lond a Garas
 

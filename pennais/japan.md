@@ -18,7 +18,7 @@ words:
   - [dorrinc, earthquake, C, ""]
 ---
 
-**Japan**: nôr na 'aear, mi amrûn Asia.
+**Japan**: dôr na 'aear, mi amrûn Asia.
 
 ## Ess
 
@@ -30,7 +30,7 @@ Fuji: orod orchal mi Japan (3776 m). Fuji naurorod.
 
 ## Dorrinc
 
-Japan: nôr [dorrinc](../dorrinc/).
+Japan: dôr [dorrinc](../dorrinc/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

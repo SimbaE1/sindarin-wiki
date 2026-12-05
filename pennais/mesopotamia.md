@@ -17,7 +17,7 @@ words:
   - [luig, minutes, "?", "used in Hûn"]
 ---
 
-**Mesopotamia**: nôr imbe tâd sîr: Tigris ah Euphrates.
+**Mesopotamia**: dôr imbe tâd sîr: Tigris ah Euphrates.
 
 ## Ceraid Vinui
 

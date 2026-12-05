@@ -119,6 +119,9 @@ for f in files:
         # cuia- 'live' softens to guia; 'uia is a double mutation.
         for m in re.finditer(r"'uiar?\b", line):
             print(f"{f}\tcuia\t{m.group(0)} (cuia- → guia, not 'uia)")
+        # Predicate after 'X:' (omitted 'is') takes no mutation: 'Japan: dôr', not 'Japan: nôr'.
+        for m in re.finditer(r"\w[*)]*: (nôr|mâr|mair|vath|'alas|'aladh|'aear|garas|gair|vîr|'ond|dhôr)\b", line):
+            print(f"{f}\tpred-mut\t{m.group(0)}")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:
                 continue

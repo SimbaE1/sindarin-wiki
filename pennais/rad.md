@@ -18,7 +18,7 @@ words:
   - [cair roval, "airplane (lit. 'winged ship')", C, "mi gair roval"]
 ---
 
-**Râd**: nôr i reniar Edain ennas.
+**Râd**: dôr i reniar Edain ennas.
 
 ## Sîr, i Râd Iaur
 

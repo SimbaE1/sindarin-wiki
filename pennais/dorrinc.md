@@ -29,7 +29,7 @@ Dorrinc nuin i 'aear anna [falf veleg](../falf-veleg/).
 
 ## Dorrinc mi Amar
 
-Japan: nôr dorrinc. Mi 1960, dorrinc veleg mi Chile.
+Japan: dôr dorrinc. Mi 1960, dorrinc veleg mi Chile.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

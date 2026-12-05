@@ -16,7 +16,7 @@ words:
   - [tol-, to come, A, "pl. telir → delir"]
 ---
 
-**Falas**: nôr na 'aear.
+**Falas**: dôr na 'aear.
 
 ## Falas a Felf
 
