@@ -109,6 +109,7 @@
   note: object after it soft
   pages:
   - beriad
+  - constantinople
   - galileo
   - newton
   - renaissance
@@ -574,6 +575,7 @@
   - bar
   - caras
   - carthage
+  - constantinople
   - edain
   - naurorod
   - persia
@@ -829,6 +831,7 @@
   - aztec
   - calad
   - colosseum
+  - constantinople
   - golf
   - lanthir
   - rad-nen
@@ -3509,6 +3512,7 @@
   pages:
   - aras
   - aztec
+  - constantinople
   - ethuil
   - falas
   - fend

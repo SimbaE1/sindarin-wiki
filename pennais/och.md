@@ -10,7 +10,7 @@ order: 251
 facts:
   - [Mi Ingles, Egg]
 words:
-  - [och, egg, E, "ᴺS. adapted from Gnomish (Eldamo)"]
+  - [och, egg, E, "ᴺS. [G.], kept by Eldamo for Neo-Sindarin; pl. ych"]
   - [oetha-, "to lay eggs, nest", N, "Paul Strack; pl. oethar (vowel: no mutation)"]
   - [aew, bird, A, "pl. aewin"]
 ---
