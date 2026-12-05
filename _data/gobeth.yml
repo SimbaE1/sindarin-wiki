@@ -341,6 +341,7 @@
   - draug
   - henneth
   - naur-london
+  - panas
   - pompeii
   - sir
   - tavor
@@ -698,6 +699,7 @@
   tag: A
   note: i + soft → i gorod
   pages:
+  - colosseum
   - corf
   - corod-gond
   - corod
@@ -736,6 +738,7 @@
   - anor
   - antarctica
   - beriad
+  - meleth
 - sindarin: cuil
   english: life
   tag: A
@@ -790,6 +793,7 @@
   note: → dhanna (after subject)
   pages:
   - calad
+  - colosseum
   - lanthir
   - rad-nen
   - tathar
@@ -805,6 +809,7 @@
   note: avo + soft → avo dhartho
   pages:
   - aglad
+  - colosseum
   - golf
   - hith
   - hun
@@ -855,8 +860,9 @@
 - sindarin: dorrinc
   english: earthquake (lit. 'land-jerk')
   tag: C
-  note: dôr [nd] + rinc
+  note: dôr [nd] + rinc; ab + soft → ab norrinc
   pages:
+  - colosseum
   - dorrinc
   - japan
 - sindarin: draug
@@ -1412,9 +1418,10 @@
 - sindarin: gûr
   english: heart (inner mind)
   tag: A
-  note: ''
+  note: mi + soft → mi 'ûr
   pages:
   - hun
+  - meleth
 - sindarin: gwae
   english: wind
   tag: A
@@ -2214,6 +2221,7 @@
   note: mi + soft → mi veleth
   pages:
   - corf
+  - meleth
   - mellon
   - meril
 - sindarin: mellon
@@ -2664,18 +2672,14 @@
   note: Eldamo; vowel unchanged after a noun
   pages:
   - uranus
-- sindarin: pad-
-  english: to walk
-  tag: A
-  note: past pl. padrasser → badrasser
-  pages:
-  - cair-menel
 - sindarin: padra-
   english: to walk
   tag: A
-  note: past pl. padrasser → badrasser
+  note: 'past 3sg padrant (-nt); plural past unattested: avoid'
   pages:
+  - cair-menel
   - ithil
+  - panas
 - sindarin: padrad
   english: walking
   tag: A
@@ -2701,6 +2705,7 @@
   note: a + soft → a banas
   pages:
   - bar
+  - panas
 - sindarin: pant
   english: money
   tag: A
@@ -3344,8 +3349,9 @@
 - sindarin: tir-
   english: to watch, look at
   tag: A
-  note: relative i + soft → i dîr
+  note: pl. tirir → dirir after a noun
   pages:
+  - colosseum
   - forodtir
   - hu
   - nestad

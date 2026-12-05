@@ -123,7 +123,7 @@ for f in files:
         for m in re.finditer(r"\w[*)]*: (nôr|mâr|mair|vath|'alas|'aladh|'aear|garas|gair|vîr|'ond|dhôr)\b", line):
             print(f"{f}\tpred-mut\t{m.group(0)}")
         # [nd-] words soften to n-, not dh- (dôr → nôr, dam → nam, damma- → namma).
-        for m in re.finditer(r"(?<![\w'])[Dd]h(ôr|am|amma|âm)\b", line):
+        for m in re.finditer(r"(?<![\w'])[Dd]h(ôr|am|amma|âm|orrinc)\b", line):
             print(f"{f}\tnd-word\t{m.group(0)} (→ n-)")
         for m in re.finditer(GEN, line):
             if m.group(1).lower() in GEN_SKIP_PREV or m.group(2).lower() in NOT_VERBS:

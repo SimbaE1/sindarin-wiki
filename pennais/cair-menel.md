@@ -14,7 +14,7 @@ facts:
 words:
   - [cair menel, "spaceship (lit. 'sky-ship')", C, "pl. cair menel"]
   - [gaud, device, A, "i 'aud"]
-  - [pad-, to walk, A, "past pl. padrasser → badrasser"]
+  - [padra-, to walk, A, "past 3sg padrant (-nt); plural past unattested: avoid"]
   - [bâr, house, A, "[mb-]; mi mâr"]
 ---
 
@@ -26,7 +26,7 @@ Mi în 1957, Sputnik i 'aud vinui mi Ilu. Mi în 1961, Yuri Gagarin i adan vinui
 
 ## Ithil
 
-Mi în 1969, Edain badrasser mi Ithil.
+Mi în 1969, Neil Armstrong padrant mi Ithil.
 
 ## Bâr mi Ilu
 
@@ -45,7 +45,7 @@ Hí, goed reniar or Mars.
 In the year 1957, Sputnik was the first device in space. In the year 1961, Yuri Gagarin was the first person in space.
 
 ### The Moon
-In the year 1969, people walked on the Moon.
+In the year 1969, Neil Armstrong walked on the Moon.
 
 ### A house in space
 Now people live in a house in space: the ISS. The house goes around Earth 16 times in a day.
