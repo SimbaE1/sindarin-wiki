@@ -105,6 +105,7 @@
   note: object after it soft
   pages:
   - beriad
+  - galileo
   - newton
 - sindarin: alagos
   english: storm (of wind)
@@ -590,8 +591,9 @@
 - sindarin: cen-
   english: to see
   tag: A
-  note: cenif 'we see', genir 'they see' (soft)
+  note: past cenant → genant after a noun
   pages:
+  - galileo
   - gil
   - hen
   - newton
@@ -798,8 +800,9 @@
 - sindarin: doll
   english: head
   tag: A
-  note: 'Eldamo: mi + soft → mi dholl; pl. duil'
+  note: pl. duil; mi + soft → mi dholl
   pages:
+  - doll
   - hen
   - rhond
   - ri
@@ -1703,6 +1706,7 @@
   tag: A
   note: i ind
   pages:
+  - doll
   - hen
   - hun
   - ol
@@ -1751,6 +1755,7 @@
   note: 'dae + soft: dae istui'
   pages:
   - craban
+  - galileo
   - newton
   - partham-alexandria
 - sindarin: ithil
@@ -2367,8 +2372,9 @@
 - sindarin: nem
   english: nose
   tag: A
-  note: ''
+  note: a + soft → a vem
   pages:
+  - doll
   - nem
 - sindarin: nen
   english: water
@@ -2560,6 +2566,7 @@
   note: pl. eryd
   pages:
   - aeglir
+  - galileo
   - inca
   - orod
 - sindarin: os
