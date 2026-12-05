@@ -119,6 +119,7 @@
   note: plural past of car- (VT50/18)
   pages:
   - naur-london
+  - rapa-nui
   - troy
 - sindarin: alagos
   english: storm (of wind)
@@ -1273,6 +1274,7 @@
   note: → i 'aearon
   pages:
   - gaearon
+  - rapa-nui
 - sindarin: gaes
   english: steel
   tag: E
@@ -1553,6 +1555,7 @@
   pages:
   - galadh
   - gwelu
+  - gwimmaf
   - menel
   - orod
 - sindarin: gwil-
@@ -1575,6 +1578,12 @@
   note: ''
   pages:
   - gwilwileth
+- sindarin: gwimmaf
+  english: whale
+  tag: N
+  note: 'fan neologism (Eldamo): gwing + maf ''sheep of the waves''; i + soft → i ''wimmaf'
+  pages:
+  - gwimmaf
 - sindarin: hae
   english: far
   tag: A
@@ -3435,6 +3444,7 @@
   - anorgared
   - doll
   - galadh
+  - gwimmaf
   - hal
   - nem
 - sindarin: thuiad
@@ -3548,6 +3558,7 @@
   pages:
   - aztec
   - naurorod
+  - rapa-nui
   - tol
 - sindarin: tol-
   english: to come
@@ -3565,6 +3576,7 @@
   - olympics
   - orod-heleg
   - paw-vorn
+  - rapa-nui
   - reniad-aewin
   - tuilinn
 - sindarin: tollui

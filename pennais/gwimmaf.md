@@ -1,0 +1,32 @@
+---
+layout: article
+title: Gwimmaf
+english: Whale
+permalink: /pennais/gwimmaf/
+icon: "🐋"
+category: Levain
+level: tithen
+order: 261
+facts:
+  - [Mi Ingles, Whale]
+  - [Ess, "'sheep of the waves'"]
+words:
+  - [gwimmaf, whale, N, "fan neologism (Eldamo): gwing + maf 'sheep of the waves'; i + soft → i 'wimmaf"]
+  - [thuia-, to breathe, A, "th unchanged by soft mutation"]
+  - [gwelu, "air (as a substance)", E, "object → 'welu"]
+---
+
+**Gwimmaf** (whale): [lavan](../levain/) veleg mi ['aear](../gaearon/).
+
+## Thûl
+
+Gwimmaf guia mi 'aear, ach [thuia](../thuiol/) 'welu.
+
+<details class="en" markdown="1">
+<summary markdown="span">English translation</summary>
+
+**A whale**: a great [animal](../levain/) in the [sea](../gaearon/).
+
+### Breath
+A whale lives in the sea, but [breathes](../thuiol/) air.
+</details>
