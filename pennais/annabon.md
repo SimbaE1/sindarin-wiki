@@ -15,7 +15,7 @@ words:
   - [lung, heavy, A, "dae + soft → dae lung"]
 ---
 
-**Annabon** lavan dae veleg a dae lung. Annabon guia mi Africa ah Asia.
+**Annabon** lavan dae veleg a dhae lung. Annabon guia mi Africa ah Asia.
 
 ## Cuil Annabon
 

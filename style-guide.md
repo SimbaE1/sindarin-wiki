@@ -68,6 +68,7 @@ Mutations change the first consonant of a word. This is the part most likely to 
 | direct object after the verb | soft | *anna galad* "gives light" (calad) |
 | **verb directly after a noun subject** | soft | *i hûn chortha* "the heart drives" (hortha-) |
 | adverb *dae* "very" before a word | soft | *dae veleg* "very great" |
+| *dae* itself after a noun | **none** (house rule: an adverb, not the adjective) | *duin dae veleg* "a very great river"; but after *a* "and" it softens like any word: *a dhae lung* |
 | *mi* "in", *na* "to, at", *or* "over", *trî* "through", *ab* "after", *pen* "without", *sui* "like, as" | soft | *mi venel* "in the sky" (menel) |
 | *a/ah* "and" (*ah* before vowels) | soft | *bôr a galad* "heat and light" |
 | *ú-* "not", *avo* "don't" | soft | *ú-dhanna* "does not fall"; *avo díro* "don't look" |

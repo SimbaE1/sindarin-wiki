@@ -17,7 +17,7 @@ words:
   - [gaear, sea, A, "na + soft → na 'aear"]
 ---
 
-**Amazonas**: duin dhae veleg mi America Charad.
+**Amazonas**: duin dae veleg mi America Charad.
 
 ## And
 

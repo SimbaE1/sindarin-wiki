@@ -22,7 +22,7 @@ words:
 
 ## Cuil Hail
 
-Hail guiar mi 'aear, mi hîr a vi ael. Laew hail reniar mi 'waith veleg. Hail vedir levain dhae vîw a 'alas.
+Hail guiar mi 'aear, mi hîr a vi ael. Laew hail reniar mi 'waith veleg. Hail vedir levain dae vîw a 'alas.
 
 ## Hail ah Edain
 

@@ -805,6 +805,7 @@
   note: avo + soft → avo dhartho
   pages:
   - aglad
+  - golf
   - hith
   - hun
   - lond
@@ -1364,9 +1365,10 @@
 - sindarin: golf
   english: branch
   tag: A
-  note: ''
+  note: mi, or + soft → mi 'olf, or 'olf
   pages:
   - galadh
+  - golf
 - sindarin: gond
   english: stone
   tag: A
@@ -1830,6 +1832,7 @@
   note: pl. of lass
   pages:
   - aedh
+  - golf
 - sindarin: lam
   english: tongue; language
   tag: A
@@ -2303,6 +2306,7 @@
   pages:
   - fanui
   - half
+  - tin
 - sindarin: moe
   english: soft
   tag: A
@@ -2376,6 +2380,7 @@
   note: ''
   pages:
   - naur
+  - tin
 - sindarin: naurorod
   english: volcano (lit. 'fire-mountain')
   tag: C
@@ -3310,9 +3315,10 @@
 - sindarin: tîn
   english: spark
   tag: A
-  note: ''
+  note: 'o: no mutation'
   pages:
   - agladvalt
+  - tin
 - sindarin: tinc
   english: metal
   tag: A

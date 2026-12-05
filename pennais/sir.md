@@ -28,7 +28,7 @@ words:
 
 ## Celeth a Hîr
 
-Sîr 'ala o laew celith. Duin: sîr veleg. Nil duin dhae and. Amazonas duin dhae veleg.
+Sîr 'ala o laew celith. Duin: sîr veleg. Nil duin dae and. Amazonas duin dae veleg.
 
 ## Sîr ah Edain
 

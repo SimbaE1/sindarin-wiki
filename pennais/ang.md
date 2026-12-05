@@ -39,7 +39,7 @@ Tân: adan i gâr naid o ang. Tân ora i ang mi naur. Ang vorn moe. Ennas i dân
 
 ## Gaes
 
-Gaes: ang a hath dhae vîw o pruin. Gaes dae tharn.
+Gaes: ang a hath dae vîw o pruin. Gaes dae tharn.
 
 ## Ang mi Hereg
 

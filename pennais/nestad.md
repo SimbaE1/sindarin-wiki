@@ -33,7 +33,7 @@ Athor nesta Edain. Athor dîr i rhond a lasta i chûn.
 
 ## Paw
 
-Paw: rhond lhaew. Laew poe delir o levain dhae vîw, i ú-genif.
+Paw: rhond lhaew. Laew poe delir o levain dae vîw, i ú-genif.
 
 ## Athae
 
