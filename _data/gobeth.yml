@@ -85,6 +85,7 @@
   note: pl. aewin
   pages:
   - aew
+  - both
   - minuial
   - och
 - sindarin: aglad
@@ -787,7 +788,9 @@
   - anor
   - antarctica
   - beriad
+  - both
   - columbus
+  - imlad
   - meleth
 - sindarin: cuil
   english: life
@@ -1313,6 +1316,7 @@
   - cordof
   - galadh
   - gelaidh-iaur
+  - imlad
 - sindarin: galas
   english: plant, growth
   tag: A
@@ -1409,6 +1413,7 @@
   - amon
   - eirien
   - glae
+  - imlad
   - midh
   - minuial
   - roch
@@ -2868,6 +2873,7 @@
   note: '''paper'' sense used here'
   pages:
   - china
+  - imlad
   - lungthaes
   - partham-alexandria
   - teithad

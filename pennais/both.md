@@ -12,6 +12,8 @@ facts:
 words:
   - [both, "fen, marsh", A, "[mb-]; mi + soft → mi moth (PE17/165)"]
   - [cabor, frog, A, "pl. cebir"]
+  - [aew, bird, A, "pl. aewin"]
+  - [cuia-, to live, A, "after a subject → guiar"]
 ---
 
 **Both** (marsh): dôr o nen.
@@ -20,6 +22,10 @@ words:
 
 Mi moth, laew [cebir](../cabor/).
 
+## Aewin
+
+Laew [aewin](../aew/) guiar mi moth.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -27,4 +33,7 @@ Mi moth, laew [cebir](../cabor/).
 
 ### Frogs
 In a marsh, many [frogs](../cabor/).
+
+### Birds
+Many [birds](../aew/) live in a marsh.
 </details>
