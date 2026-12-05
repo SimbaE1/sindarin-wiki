@@ -13,12 +13,12 @@ facts:
 words:
   - [corf, "(finger) ring", A, "object → gorf"]
   - [corod, "circle, ring", A, ""]
-  - [lebed, finger, A, ""]
+  - [leber, finger, A, "pl. lebir (Tolkien's final form; lebed/lebid were transient)"]
   - [minui, first, A, "after a noun → vinui"]
   - [meleth, love, A, "mi + soft → mi veleth"]
 ---
 
-**Corf**: corod vîw o malt egor celeb, mi lebed.
+**Corf**: corod vîw o malt egor celeb, mi leber.
 
 ## Corf a Veleth
 

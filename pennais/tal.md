@@ -12,14 +12,14 @@ facts:
   - [Lebid, "leben (5)"]
 words:
   - [tâl, foot, A, "trî + soft → trî dâl"]
-  - [lebed, "finger, toe", A, "pl. lebid"]
+  - [leber, "finger, toe", A, "pl. lebir (Tolkien's final form; lebed/lebid were transient)"]
 ---
 
 **Tâl** sath rhond. Trî dâl, Edain nerir a reniar.
 
 ## Tâl a Lebid
 
-Mi dâl, leben lebid.
+Mi dâl, leben lebir.
 
 ## Tâl Levain
 

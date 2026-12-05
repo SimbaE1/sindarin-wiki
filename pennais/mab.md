@@ -12,12 +12,12 @@ facts:
   - [Lebid, "leben (5)"]
 words:
   - [mâb, hand, A, "pl. mîf; trî + soft → trî vîf"]
-  - [lebed, finger, A, "pl. lebid"]
+  - [leber, finger, A, "pl. lebir (Tolkien's final form; lebed/lebid were transient)"]
   - [leben, five, A, ""]
   - [gaud, "device, tool", A, "pl. goed → 'oed (object)"]
 ---
 
-**Mâb** sath rhond. Mi vâb, leben lebid.
+**Mâb** sath rhond. Mi vâb, leben lebir.
 
 ## Mîf ah Edain
 
@@ -25,7 +25,7 @@ Edain gerir 'oed a deithar trî vîf.
 
 ## Gwanod
 
-Edain nediar mi bae: tâd mîf, pae lebid.
+Edain nediar mi bae: tâd mîf, pae lebir.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

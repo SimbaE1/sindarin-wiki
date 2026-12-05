@@ -9,9 +9,9 @@ level: tithen
 order: 110
 facts:
   - [Mi Ingles, Teeth]
-  - [Mîn, "nêl"]
+  - [Mîn, "neleg"]
 words:
-  - [nêl, tooth, A, "pl. nelig"]
+  - [neleg, tooth, E, "pl. nelig; Eldamo NS prefers neleg to nêl"]
   - [tharn, hard, A, "dae + soft → dae tharn"]
 ---
 

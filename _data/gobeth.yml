@@ -563,6 +563,7 @@
   - persia
   - pompeii
   - sir
+  - sparta
   - tan
 - sindarin: cared
   english: making
@@ -775,6 +776,12 @@
   - hwand
   - levain
   - naur
+- sindarin: dagor
+  english: battle
+  tag: A
+  note: '[nd-] (root NDAK); mi + soft → mi nagor'
+  pages:
+  - sparta
 - sindarin: dam
   english: hammer
   tag: E
@@ -1152,6 +1159,7 @@
   - midh
   - naur
   - ross
+  - sparta
 - sindarin: firatha
   english: will fade
   tag: A
@@ -1909,21 +1917,21 @@
   pages:
   - levain
   - roch
-- sindarin: lebed
-  english: finger, toe
-  tag: A
-  note: pl. lebid
-  pages:
-  - corf
-  - gwanod
-  - mab
-  - tal
 - sindarin: leben
   english: five
   tag: A
   note: ''
   pages:
   - mab
+- sindarin: leber
+  english: finger, toe
+  tag: A
+  note: pl. lebir (Tolkien's final form; lebed/lebid were transient)
+  pages:
+  - corf
+  - gwanod
+  - mab
+  - tal
 - sindarin: levnui
   english: fifth
   tag: A
@@ -2431,12 +2439,6 @@
   note: regular passive participle (-nnen) of attested nedia-; form not attested
   pages:
   - gwath
-- sindarin: nêl
-  english: tooth
-  tag: A
-  note: pl. nelig
-  pages:
-  - nelig
 - sindarin: neledh
   english: three
   tag: A
@@ -2444,6 +2446,12 @@
   pages:
   - gonoded
   - naur
+- sindarin: neleg
+  english: tooth
+  tag: E
+  note: pl. nelig; Eldamo NS prefers neleg to nêl
+  pages:
+  - nelig
 - sindarin: nella-
   english: to reflect
   tag: N
@@ -2973,7 +2981,7 @@
 - sindarin: rochben
   english: rider
   tag: A
-  note: pl. rochbin
+  note: 'pl. rochbin (WJ/376: only the last element changes)'
   pages:
   - ardh-mongol
   - roch

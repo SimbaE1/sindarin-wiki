@@ -18,7 +18,7 @@ words:
   - [gwanod, number, A, "pl. gwenyd; mi + soft → mi 'wenyd"]
   - [nedia-, to count, A, "nediof 'we count'"]
   - [nediad, counting, A, "gerund of nedia-"]
-  - [lebed, finger, A, "pl. lebid"]
+  - [leber, finger, A, "pl. lebir (Tolkien's final form; lebed/lebid were transient)"]
   - [ammen, "to us, for us", A, ""]
   - [host, "gross (144)", A, ""]
   - [lad, "zero, nothing", N, Elaran]
@@ -39,7 +39,7 @@ words:
 
 ## Pae ah Imp
 
-Nediof mi bae, a phae lebid ammen. Gwaith egel nediar mi imp. Imp imp: host.
+Nediof mi bae, a phae lebir ammen. Gwaith egel nediar mi imp. Imp imp: host.
 
 ## Lad
 
