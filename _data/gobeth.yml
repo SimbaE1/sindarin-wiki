@@ -86,6 +86,7 @@
   pages:
   - aew
   - minuial
+  - och
 - sindarin: aglad
   english: lightning
   tag: N
@@ -110,6 +111,7 @@
   - beriad
   - galileo
   - newton
+  - renaissance
 - sindarin: agorer
   english: (they) made
   tag: A
@@ -2204,9 +2206,10 @@
 - sindarin: maenas
   english: craft, art
   tag: A
-  note: ''
+  note: 'o: no mutation'
   pages:
   - linnas
+  - renaissance
 - sindarin: maer
   english: good, useful
   tag: A
@@ -2635,6 +2638,7 @@
   pages:
   - aew
   - niw
+  - och
 - sindarin: odog
   english: seven
   tag: A
@@ -2649,6 +2653,12 @@
   note: Elaran, Fiona Jallings
   pages:
   - hun
+- sindarin: oetha-
+  english: to lay eggs, nest
+  tag: N
+  note: 'Paul Strack; pl. oethar (vowel: no mutation)'
+  pages:
+  - och
 - sindarin: ôl
   english: dream
   tag: A
@@ -3270,8 +3280,9 @@
 - sindarin: teithgaud
   english: printing press (lit. 'writing-device')
   tag: C
-  note: teitha- + gaud; object/ab → deithgaud
+  note: object → deithgaud
   pages:
+  - renaissance
   - teithgaud
 - sindarin: têw
   english: letter, sign
