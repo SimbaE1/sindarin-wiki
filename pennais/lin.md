@@ -12,6 +12,7 @@ facts:
 words:
   - [lîn, pool, A, "l unchanged by soft mutation"]
   - [cabor, frog, A, "pl. cebir"]
+  - [laew, "frequent, many", E, "+ plural; lîn has the same plural"]
   - [menel, sky, A, "object → venel"]
 ---
 
@@ -25,6 +26,10 @@ Laew [cebir](../cabor/) mi lîn.
 
 Mi lîn, cenif venel.
 
+## Lîn a Ross
+
+Ab [ross](../ross/), laew lîn.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +40,7 @@ There are many [frogs](../cabor/) in a pool.
 
 ### The sky in a pool
 In a pool, we see the sky.
+
+### Pools and rain
+After [rain](../ross/), many pools.
 </details>

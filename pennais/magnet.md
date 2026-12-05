@@ -12,6 +12,8 @@ facts:
 words:
   - [magnet, magnet, C, "loanword: italic, unmutated"]
   - [tog-, "to lead, bring", A, "3sg tôg; relative i + soft → i dôg"]
+  - [malt, gold, A, "object after ú-dôg + soft → valt"]
+  - [ach, but, A, ""]
   - [ang, iron, A, "object: vowel, no mutation"]
 ---
 
@@ -25,6 +27,10 @@ Mi [forodtir](../forodtir/), *magnet*.
 
 [Amar](../amar/): *magnet* veleg.
 
+## Ang a Valt
+
+*Magnet* dôg ang, ach ú-dôg [valt](../malt/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +41,7 @@ In a [compass](../forodtir/), a magnet.
 
 ### The Earth
 The [Earth](../amar/): a great magnet.
+
+### Iron and gold
+A magnet pulls iron, but does not pull [gold](../malt/).
 </details>

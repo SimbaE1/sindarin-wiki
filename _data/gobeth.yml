@@ -5,6 +5,7 @@
   note: ''
   pages:
   - lungthaes
+  - magnet
 - sindarin: ad-
   english: again
   tag: A
@@ -1879,8 +1880,9 @@
 - sindarin: laew
   english: frequent, many
   tag: E
-  note: 'ᴺS. from N. lhaew (Etymologies), HSD-vetted; house rule: before a plural noun, unmutated'
+  note: + plural; lîn has the same plural
   pages:
+  - lin
   - sparta
 - sindarin: lais
   english: leaves
@@ -2236,8 +2238,9 @@
 - sindarin: malt
   english: gold
   tag: A
-  note: ''
+  note: object after ú-dôg + soft → valt
   pages:
+  - magnet
   - mali
   - malt
   - olympics
@@ -2854,8 +2857,9 @@
 - sindarin: peth
   english: word
   tag: A
-  note: pl. pith → a bith
+  note: pl. pith
   pages:
+  - atom
   - linnas
   - peth
   - teithad

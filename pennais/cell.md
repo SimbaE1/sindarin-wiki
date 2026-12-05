@@ -26,6 +26,10 @@ Mi *cell*, enedh: *nucleus*.
 
 Edain ú-genir *cells* pen 'aud.
 
+## Galas a Levain
+
+Galas a levain: o *cells*.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +40,7 @@ In a cell, the centre: the nucleus.
 
 ### Not seen
 People do not see cells without a device (microscope).
+
+### Plants and animals
+Plants and animals: of cells.
 </details>
