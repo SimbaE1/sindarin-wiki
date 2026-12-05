@@ -215,9 +215,10 @@
 - sindarin: aníra-
   english: to desire, need
   tag: A
-  note: ''
+  note: 'vowel: no mutation'
   pages:
   - anorgared
+  - galas
   - nen
   - tathar
 - sindarin: annabon
@@ -547,6 +548,7 @@
   pages:
   - aedh
   - cuil
+  - galas
   - norn
   - rad-nen
   - teithad
@@ -1262,6 +1264,7 @@
   - celeth
   - cuil
   - finnel
+  - galas
   - hen-child
   - ithil
 - sindarin: galadh
@@ -1280,6 +1283,7 @@
   - anorgared
   - cef
   - galadh
+  - galas
 - sindarin: ganna-
   english: to play a harp
   tag: A
@@ -1303,6 +1307,7 @@
   - gonodaud
   - gwelu
   - linnas
+  - lu-goed
   - lu
   - mab
   - mars
@@ -2105,6 +2110,12 @@
   - ilu
   - lu
   - rhiw
+- sindarin: lû goed
+  english: Industrial Revolution (lit. 'time of machines')
+  tag: C
+  note: lû + goed (pl. of gaud)
+  pages:
+  - lu-goed
 - sindarin: lûath
   english: times, seasons
   tag: C
@@ -2170,6 +2181,7 @@
   note: mi + soft → mi vâb
   pages:
   - gonodaud
+  - lu-goed
   - mab
   - rhond
 - sindarin: mad-
@@ -2721,6 +2733,7 @@
   tag: A
   note: ''
   pages:
+  - lu-goed
   - naur
   - naurorod
   - noriod
