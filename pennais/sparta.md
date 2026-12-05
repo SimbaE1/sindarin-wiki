@@ -15,6 +15,7 @@ words:
   - [caras, city, A, ""]
   - [dagor, battle, A, "[nd-] (root NDAK); mi + soft → mi nagor"]
   - [fir-, "to fade, die", A, "3sg fîr; f unchanged"]
+  - [laew, "frequent, many", E, "ᴺS. from N. lhaew (Etymologies), HSD-vetted; house rule: before a plural noun, unmutated"]
 ---
 
 **Sparta**: [caras](../caras/) iaur mi [Greece](../greece/).

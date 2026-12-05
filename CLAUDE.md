@@ -49,6 +49,7 @@ Body: Sindarin in markdown, then a `<details class="en" markdown="1">` block hol
 - *sui* "as, like" (attested in Tolkien's Sindarin Lord's Prayer), *nad* "thing" (Noldorin, listed in Eldamo NS). Use *ess* "name" (Eldamo NS), not *eneth*. *anann* is an adverb "(for) long": use the adjective *and* "long" after nouns (*râd and*); *lû anann* "for a long time" is fine. "Head" is *doll*, after *mi* → *mi dholl* (pl. *duil*).
 - No real word for "have", "become", "because". Rephrase instead.
 - "Live" is ***cuia-***: after a subject, relative *i* or *ú-* it becomes *guia* (*Edain guiar*, *ú-guia*). Never *'uia*. Plural past of A-verbs (*-nt*) is unattested: avoid it; *agorer* "(they) made" is attested.
+- ***a/ah* "and" takes soft mutation here (house rule).** Eldamo's own Neo-Sindarin recommendation is *a(h)* with **sibilant** mutation (*a* + p/t/c → ph/th/ch, l/r → lh/rh) and notes Tolkien's *a* had no clear mutation effect. Changing it would touch hundreds of sentences: the owner's decision, not ours. Before consonantal *i-* we write *ah* (*ah iâf*); Eldamo only says "*ah* before vowels".
 - **[nd-] words** soften to *n-*, never *dh-*: *dôr* → *nôr*, *dam* "hammer" → *nam*, *damma-* "to hammer" → *namma*. Check Eldamo for [nd-]/[mb-]/[ñ-] before mutating any word starting with *d-*, *b-* or *g-*.
 - The linter cannot check **attributive adjectives** (*ast garan* "red dust", *gond vorn* "hot stone"). Check every noun + adjective by hand; only a predicate after an omitted "is" stays unmutated (*Mars caran* "Mars is red").
 

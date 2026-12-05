@@ -24,6 +24,7 @@
   pages:
   - lam
   - noss
+  - tor-thel
 - sindarin: adel
   english: behind
   tag: A
@@ -114,6 +115,7 @@
   note: plural past of car- (VT50/18)
   pages:
   - naur-london
+  - troy
 - sindarin: alagos
   english: storm (of wind)
   tag: A
@@ -565,6 +567,7 @@
   - sir
   - sparta
   - tan
+  - troy
 - sindarin: cared
   english: making
   tag: A
@@ -989,6 +992,7 @@
   pages:
   - lam
   - noss
+  - tor-thel
 - sindarin: enchui
   english: sixth
   tag: A
@@ -1740,6 +1744,7 @@
   pages:
   - hen-child
   - noss
+  - tor-thel
 - sindarin: ilaurui
   english: daily
   tag: A
@@ -1791,10 +1796,11 @@
 - sindarin: ion
   english: son
   tag: A
-  note: ''
+  note: 'consonantal i-: ah ion (house rule)'
   pages:
   - hen-child
   - noss
+  - tor-thel
 - sindarin: ir
   english: when
   tag: A
@@ -1851,6 +1857,12 @@
   pages:
   - laer
   - lui-in
+- sindarin: laew
+  english: frequent, many
+  tag: E
+  note: 'ᴺS. from N. lhaew (Etymologies), HSD-vetted; house rule: before a plural noun, unmutated'
+  pages:
+  - sparta
 - sindarin: lais
   english: leaves
   tag: A
@@ -2978,6 +2990,7 @@
   - ardh-mongol
   - persia
   - roch
+  - troy
 - sindarin: rochben
   english: rider
   tag: A
@@ -3182,6 +3195,7 @@
   - panas
   - taur
   - tawar
+  - troy
   - ylf
 - sindarin: teitha-
   english: to write
@@ -3194,6 +3208,7 @@
   - lungthaes
   - newton
   - teithgaud
+  - troy
 - sindarin: teithad
   english: writing
   tag: A
@@ -3276,9 +3291,10 @@
 - sindarin: thêl
   english: sister
   tag: A
-  note: ''
+  note: 'th unchanged by soft mutation: a thêl'
   pages:
   - noss
+  - tor-thel
 - sindarin: thent
   english: short
   tag: A
@@ -3463,6 +3479,7 @@
   note: ''
   pages:
   - noss
+  - tor-thel
 - sindarin: toss
   english: bush, low tree
   tag: A

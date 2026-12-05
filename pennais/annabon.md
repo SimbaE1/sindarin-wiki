@@ -19,7 +19,7 @@ words:
 
 ## Cuil Annabon
 
-Annabon vâd 'lae, lais a iâf. Annabon guia os 70 în.
+Annabon vâd 'lae, lais ah iâf. Annabon guia os 70 în.
 
 ## Annabon a Noss
 

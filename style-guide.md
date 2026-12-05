@@ -161,7 +161,7 @@ Encyclopedic text is mostly present tense. Use past forms only for dated history
 
 ## 8. Numbers
 
-Cardinal numbers and *laew* "many" **come before** the noun, unmutated (as in Welsh): *tâd saith* "two parts", *meneg în* "a thousand years", *laew gelaidh* "many trees". Ordinals follow the noun like adjectives, with soft mutation: *i randir nail* "the third planet", *i adan vinui* "the first man" (minui). *pân* "all" follows its noun with soft mutation (*rhond bân* "the whole body", plural *naid bain* "all things"), but stands alone unmutated at the start of a phrase (*Pân i guia* "all that lives").
+Cardinal numbers and *laew* "many" **come before** the noun, unmutated (as in Welsh): *tâd saith* "two parts", *meneg în* "a thousand years", *laew gelaidh* "many trees". (Eldamo lists *laew* "frequent, many" as an adjective, adapted from Noldorin *lhaew*; putting it before the noun is our house choice, by analogy with numbers. Eldamo gives no rule either way.) Ordinals follow the noun like adjectives, with soft mutation: *i randir nail* "the third planet", *i adan vinui* "the first man" (minui). *pân* "all" follows its noun with soft mutation (*rhond bân* "the whole body", plural *naid bain* "all things"), but stands alone unmutated at the start of a phrase (*Pân i guia* "all that lives").
 
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
