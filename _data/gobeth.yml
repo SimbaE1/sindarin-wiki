@@ -799,6 +799,7 @@
   note: after a noun
   pages:
   - mali
+  - marco-polo
 - sindarin: doll
   english: head
   tag: A
@@ -1231,6 +1232,12 @@
   - mab
   - mars
   - teithad
+- sindarin: gaud lû
+  english: clock (lit. 'device of time')
+  tag: C
+  note: gaud + lû; pl. goed lû
+  pages:
+  - gaud-lu
 - sindarin: gelia-
   english: to learn
   tag: N
@@ -1418,6 +1425,7 @@
   tag: A
   note: trî + soft → trî 'wath
   pages:
+  - gaud-lu
   - gwath
   - lu
 - sindarin: gwelu
@@ -2336,8 +2344,9 @@
 - sindarin: nedia-
   english: to count
   tag: A
-  note: nediof 'we count'
+  note: 'relative i: n unchanged'
   pages:
+  - gaud-lu
   - gonodaud
   - gwanod
   - lu
@@ -2798,12 +2807,14 @@
   - dyr
   - forodwaith
   - hal
+  - marco-polo
   - reniad
 - sindarin: reniad
   english: voyage, wandering
   tag: C
   note: gerund of renia-
   pages:
+  - marco-polo
   - reniad-aewin
   - reniad
 - sindarin: reniar
