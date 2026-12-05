@@ -110,6 +110,7 @@
   note: object after it soft
   pages:
   - beriad
+  - caesar
   - constantinople
   - galileo
   - newton
@@ -529,6 +530,7 @@
   - calad
   - calar
   - curie
+  - einstein
   - naur
 - sindarin: calar
   english: lamp
@@ -1121,6 +1123,7 @@
   note: Eldamo NS; replaces doubtful eneth
   pages:
   - amar
+  - caesar
 - sindarin: esta-
   english: to name, call
   tag: A
@@ -1395,6 +1398,7 @@
   tag: A
   note: object → 'enediad
   pages:
+  - caesar
   - genediad
 - sindarin: ger
   english: ore, unrefined metal
@@ -1948,6 +1952,7 @@
   - craban
   - curie
   - darwin
+  - einstein
   - galileo
   - newton
   - partham-alexandria
@@ -2942,6 +2947,7 @@
   pages:
   - china
   - darwin
+  - einstein
   - imlad
   - lungthaes
   - partham-alexandria
@@ -3097,10 +3103,12 @@
   pages:
   - anor
   - ardh-mongol
+  - caesar
   - carthage
   - columbus
   - darwin
   - dyr
+  - einstein
   - forodwaith
   - hal
   - magellan
@@ -3291,6 +3299,7 @@
   pages:
   - ael
   - babylon
+  - caesar
   - celeth
   - ianu
   - imlad
@@ -3404,6 +3413,7 @@
   pages:
   - babylon
   - darwin
+  - einstein
   - inca
   - lam-gonodoed
   - lungthaes
