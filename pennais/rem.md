@@ -23,7 +23,7 @@ Edain farar chail trî rem.
 
 ## Rem Lhing
 
-[Lhing](../lhing/) gâr rem.
+[Ungol](../ungol/) gâr rem.
 
 ## Rem Amar
 
@@ -38,7 +38,7 @@ Edain farar chail trî rem.
 People hunt fish with (through) a net.
 
 ### The spider's net
-The [spider](../lhing/) makes a net (web).
+The [spider](../ungol/) makes a net (web).
 
 ### The world net
 [Rem Amar](../rem-amar/) (the Internet): a net of computers.

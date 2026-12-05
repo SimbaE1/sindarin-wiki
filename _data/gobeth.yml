@@ -2044,11 +2044,11 @@
   - lhaw
   - lhon
 - sindarin: lhing
-  english: spider; spider's web
-  tag: A
-  note: ''
+  english: spider's web, cobweb
+  tag: E
+  note: 'ᴺS. from N. lhing; Eldamo: use only for ''web'''
   pages:
-  - lhing
+  - ungol
 - sindarin: lhôn
   english: sound
   tag: A
@@ -2481,6 +2481,7 @@
   - iavas
   - thond
   - thuiol
+  - ungol
 - sindarin: nad
   english: thing
   tag: E
@@ -2997,9 +2998,9 @@
   note: Noldorin
   pages:
   - gonodaud
-  - lhing
   - rem-amar
   - rem
+  - ungol
 - sindarin: Rem Amar
   english: the Internet (lit. 'Earth-net')
   tag: C
@@ -3254,7 +3255,6 @@
   tag: A
   note: pen + soft → pen dâl
   pages:
-  - lhing
   - lhug
   - rhond
   - tal
@@ -3637,6 +3637,12 @@
   note: uil 'it rains' (impersonal)
   pages:
   - ross
+- sindarin: ungol
+  english: spider
+  tag: A
+  note: 'vowel: no mutation; Eldamo''s recommended word'
+  pages:
+  - ungol
 - sindarin: urun
   english: copper
   tag: N
