@@ -17,7 +17,7 @@ words:
   - [carnen, made, A, "passive participle of car-; → garnen after a noun"]
   - [maul, flour, N, ""]
   - [sing, salt, E, "a + soft → a hing"]
-  - [bloss, wheat, E, ""]
+  - [bloss, wheat, E, "[mb-] (Eldamo)"]
   - [iau, "grain, corn", A, ""]
   - [egor, or, A, ""]
   - [brant, "cooked, baked", E, "Gnomish; from brath- 'cook'"]

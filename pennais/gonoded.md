@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Mathematics]
   - [Pythagoras, "a² + b² = c²"]
 words:
-  - [gonoded, "counting, reckoning; mathematics", A, ""]
+  - [gonoded, "counting, reckoning; mathematics", N, ""]
   - [gwanod, number, A, "pl. gwenyd"]
   - [cant, shape, A, "pl. cent"]
   - [neledh, three, A, ""]

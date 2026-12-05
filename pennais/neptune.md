@@ -14,7 +14,7 @@ facts:
 words:
   - [tollui, eighth, A, "Eldamo (VT42); after a noun → dollui"]
   - [haer, "far, remote", A, "after a noun → chaer"]
-  - [gonoded, mathematics, A, "trî + soft → trî 'onoded"]
+  - [gonoded, mathematics, N, "trî + soft → trî 'onoded"]
 ---
 
 **Neptune**: i randir dollui o Anor, ah i randir chaer.

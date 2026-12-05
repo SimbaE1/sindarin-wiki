@@ -12,7 +12,7 @@ facts:
   - [O, Italia]
   - [America, "1492"]
 words:
-  - [renia-, "to wander, travel", A, "past 3sg reniant"]
+  - [renia-, "to wander, travel", E, "past 3sg reniant"]
   - [gaear, sea, A, "trî + soft → trî 'aear"]
   - [cair, ship, A, "pl. cîr"]
   - [neledh, three, A, "before a plural noun, unmutated"]

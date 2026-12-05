@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Food]
   - [Math vinui, "galas o Anor"]
 words:
-  - [math, food, "?", ""]
+  - [math, food, E, ""]
   - [aes, "cooked food", A, ""]
   - [fara-, to hunt, A, "pl. farar"]
   - [hir-, to find, A, "a + soft → a chirir"]

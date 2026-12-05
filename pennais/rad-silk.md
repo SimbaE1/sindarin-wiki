@@ -15,7 +15,7 @@ words:
   - [râd, "road, path", A, "r unchanged by soft mutation"]
   - [and, long, A, "vowel: no mutation"]
   - [col-, "to carry, bear", A, "pl. celir (o → e) → gelir after a noun"]
-  - [renia-, "to wander, travel", A, "past reniant"]
+  - [renia-, "to wander, travel", E, "past reniant"]
   - [silk, silk, C, "loanword: italic, unmutated"]
 ---
 

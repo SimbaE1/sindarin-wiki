@@ -13,7 +13,7 @@ words:
   - [tîn, spark, A, "o: no mutation"]
   - [mîw, tiny, A, "after a noun → vîw"]
   - [naur, fire, A, ""]
-  - [tinc, metal, A, "a + soft → a dinc"]
+  - [tinc, metal, E, "a + soft → a dinc"]
   - [gail, bright, A, "predicate: no mutation"]
 ---
 

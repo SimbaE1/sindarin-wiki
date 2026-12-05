@@ -13,7 +13,7 @@ facts:
 words:
   - [doron, oak, A, ""]
   - [tharn, "stiff, hard", A, "th unchanged: a tharn"]
-  - [iâf, fruit, A, ""]
+  - [iâf, fruit, N, ""]
   - [bâr, house, A, "[mb-]; pl. bair → object mair"]
   - [tawar, wood, A, "o: no mutation"]
 ---

@@ -13,7 +13,7 @@ facts:
   - [Hí, "Khufu erui"]
 words:
   - [odog, seven, A, "numbers before the noun, unmutated"]
-  - [nad, thing, N, "pl. naid → naid velig"]
+  - [nad, thing, E, "pl. naid → naid velig"]
   - [erui, "single, alone", A, ""]
   - [cair, ship, A, "pl. cîr; an + nasal → a chîr"]
 ---

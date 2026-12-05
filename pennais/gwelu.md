@@ -12,7 +12,7 @@ facts:
   - [N₂, "78 %"]
   - [O₂, "21 %"]
 words:
-  - [gwelu, air, A, "i 'welu; object → 'welu"]
+  - [gwelu, air, E, "i 'welu; object → 'welu"]
   - [fanu, "gas, vapour", N, ""]
   - [thuiad, breathing, A, "gerund of thuia-"]
   - [thuiol, lungs, C, ""]

@@ -15,7 +15,7 @@ words:
   - [harad, south, A, "mi + soft → mi charad"]
   - [heleg, ice, A, ""]
   - [ring, cold, A, ""]
-  - [gwil-, to fly, A, "3sg gwîl; ú- + soft → ú-'wîl"]
+  - [gwil-, to fly, E, "3sg gwîl; ú- + soft → ú-'wîl"]
   - [cuia-, to live, A, "ú- + soft → ú-guiar"]
 ---
 

@@ -13,7 +13,7 @@ facts:
   - [Magellan, "1519–1522"]
 words:
   - [reniad, "voyage, wandering", C, "gerund of renia-"]
-  - [renia-, "to wander, sail", A, ""]
+  - [renia-, "to wander, sail", E, ""]
   - [os, "around, about", A, "no mutation"]
 ---
 

@@ -30,7 +30,7 @@ words:
   - [sîr, river, A, ""]
   - [siria-, to flow, A, ""]
   - [ad-, again, A, "prefix: aderia 'rises again'"]
-  - [nad, thing, "?", "pl. naid"]
+  - [nad, thing, E, "pl. naid"]
   - [cant, "shape, form", A, "pl. cent"]
 ---
 

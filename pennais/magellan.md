@@ -12,7 +12,7 @@ facts:
   - [O, Portugal]
   - [Os Amar, "1519–1522"]
 words:
-  - [renia-, "to wander, travel", A, "past 3sg reniant"]
+  - [renia-, "to wander, travel", E, "past 3sg reniant"]
   - [os, around, A, "no mutation"]
   - [cair, ship, A, "i + soft → i gair"]
   - [fir-, "to fade, die", A, "3sg fîr"]

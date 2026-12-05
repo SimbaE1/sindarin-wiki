@@ -13,7 +13,7 @@ facts:
 words:
   - [dorrinc, "earthquake (lit. 'land-jerk')", C, "dôr [nd] + rinc"]
   - [rinc, "twitch, jerk", A, ""]
-  - [sath, part, A, "pl. saith"]
+  - [sath, part, N, "pl. saith"]
   - [nuin, under, A, ""]
 ---
 

@@ -42,7 +42,7 @@
   - venus
 - sindarin: aedh
   english: nest
-  tag: A
+  tag: E
   note: pl. aedh
   pages:
   - aedh
@@ -408,7 +408,7 @@
 - sindarin: bloss
   english: wheat
   tag: E
-  note: ''
+  note: '[mb-] (Eldamo)'
   pages:
   - bas
   - bloss
@@ -1488,7 +1488,7 @@
   - gonodaud
 - sindarin: gonoded
   english: counting, reckoning; mathematics
-  tag: A
+  tag: N
   note: David Salo
   pages:
   - gonoded
@@ -1560,7 +1560,7 @@
   - orod
 - sindarin: gwil-
   english: to fly, float
-  tag: N
+  tag: E
   note: Fiona Jallings; pl. gwilir → 'wilir
   pages:
   - aew
@@ -1760,7 +1760,7 @@
   - penicillin
 - sindarin: iâf
   english: fruit
-  tag: A
+  tag: N
   note: ''
   pages:
   - doron
@@ -2478,7 +2478,7 @@
   - thuiol
 - sindarin: nad
   english: thing
-  tag: '?'
+  tag: E
   note: pl. naid
   pages:
   - lungthaes
@@ -3154,7 +3154,7 @@
   - salab
 - sindarin: sath
   english: part
-  tag: A
+  tag: N
   note: pl. saith
   pages:
   - dorrinc
@@ -3479,7 +3479,7 @@
   - tin
 - sindarin: tinc
   english: metal
-  tag: A
+  tag: E
   note: 'o: no mutation'
   pages:
   - korea

@@ -14,7 +14,7 @@ facts:
 words:
   - [aew, "(small) bird", A, "pl. aewin"]
   - [roval, winged, A, ""]
-  - [gwil-, "to fly, float", N, "Fiona Jallings; pl. gwilir → 'wilir"]
+  - [gwil-, "to fly, float", E, "Fiona Jallings; pl. gwilir → 'wilir"]
   - [pess, feather, N, "pl. pis"]
   - [aedh, nest, E, "pl. aedh"]
   - [och, egg, E, "pl. ych"]

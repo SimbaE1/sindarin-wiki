@@ -15,7 +15,7 @@ words:
   - [ardh, realm, A, "predicate: no mutation"]
   - [roch, horse, A, "pl. rych; o: no mutation"]
   - [rochben, rider, A, "pl. rochbin (WJ/376: only the last element changes)"]
-  - [renia-, "to wander, travel", A, "pl. reniar; past 3sg reniant"]
+  - [renia-, "to wander, travel", E, "pl. reniar; past 3sg reniant"]
   - [minui, first, A, "after a noun → vinui"]
 ---
 

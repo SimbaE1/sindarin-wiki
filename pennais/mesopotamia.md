@@ -14,7 +14,7 @@ facts:
 words:
   - [imbe, between, A, ""]
   - [cef, "soil, clay", A, "or + soft → or gef"]
-  - [luig, minutes, "?", "used in Hûn"]
+  - [luig, minutes, N, "used in Hûn"]
 ---
 
 **Mesopotamia**: dôr imbe tâd sîr: Tigris ah Euphrates.

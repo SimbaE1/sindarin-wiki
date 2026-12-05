@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Nest]
   - [Mi, "galadh (tree)"]
 words:
-  - [aedh, nest, A, ""]
+  - [aedh, nest, E, ""]
   - [glae, grass, A, "o: no mutation"]
   - [lais, leaves, A, "pl. of lass"]
   - [car-, "to make", A, "3sg câr → gâr after a noun"]

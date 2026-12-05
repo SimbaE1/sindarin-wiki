@@ -14,7 +14,7 @@ words:
   - [eredh, seed, A, ""]
   - [col-, to carry, A, "3sg côl → gôl"]
   - [iau, "corn, grain", A, ""]
-  - [bloss, wheat, N, ""]
+  - [bloss, wheat, E, ""]
 ---
 
 **Eredh**: o eredh, galas gîw 'ala.

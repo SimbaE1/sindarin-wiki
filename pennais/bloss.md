@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Wheat]
   - [Anna, "eredh, maul (flour)"]
 words:
-  - [bloss, wheat, N, ""]
+  - [bloss, wheat, E, ""]
   - [maul, flour, N, "object → vaul"]
   - [bas, bread, A, "[mb-]: a + soft → a mas"]
 ---

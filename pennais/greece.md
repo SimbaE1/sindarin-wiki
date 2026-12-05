@@ -14,7 +14,7 @@ facts:
 words:
   - [gwaith, "a people", A, ""]
   - [ist, knowledge, A, ""]
-  - [gonoded, "counting, mathematics", A, ""]
+  - [gonoded, "counting, mathematics", N, ""]
   - [têw, letter, A, "pl. tîw"]
   - [maetha-, "to fight, compete", A, "a + soft → a vaethar"]
 ---

@@ -15,7 +15,7 @@ words:
   - [têw, "letter, sign", A, "pl. tîw; object → dîw"]
   - [aran, king, A, ""]
   - [imbe, between, A, ""]
-  - [tinc, metal, A, "o: no mutation"]
+  - [tinc, metal, E, "o: no mutation"]
   - [dôr, land, A, "[nd-]; predicate: no mutation"]
 ---
 

@@ -15,7 +15,7 @@ words:
   - [Forodwaith, "the Vikings (lit. 'north-people')", A, "forod + gwaith"]
   - [cair, ship, A, "object → gair"]
   - [lint, swift, A, ""]
-  - [renia-, "to wander, sail", A, "pl. reniar"]
+  - [renia-, "to wander, sail", E, "pl. reniar"]
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 

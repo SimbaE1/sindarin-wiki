@@ -18,7 +18,7 @@ words:
   - [thaes, "attraction, pull", N, Hialmr]
   - [thag-, "to draw, pull", N, "Hialmr; 3sg thâg, pl. thegir"]
   - [balt, force, A, "→ i valt"]
-  - [nad, thing, "?", "pl. naid"]
+  - [nad, thing, E, "pl. naid"]
   - [egel, other, N, "pl. egil"]
   - [pân, all, A, "after a noun: soft → bân, pl. bain"]
   - [enedh, centre, A, ""]

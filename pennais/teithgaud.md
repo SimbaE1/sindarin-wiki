@@ -13,7 +13,7 @@ facts:
 words:
   - [teithgaud, "printing press (lit. 'writing-device')", C, "teitha- + gaud; object/ab → deithgaud"]
   - [teitha-, to write, A, "relative i + soft → i deitha"]
-  - [tinc, metal, A, "o: no mutation"]
+  - [tinc, metal, E, "o: no mutation"]
   - [parf, book, A, "pl. perf: laew perf 'many books'"]
 ---
 

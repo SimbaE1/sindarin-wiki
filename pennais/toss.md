@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Bush, shrub]
 words:
   - [toss, "bush, low tree", A, "mi + soft → mi doss; pl. tyss"]
-  - [aedh, nest, N, ""]
+  - [aedh, nest, E, ""]
 ---
 
 **Toss** galadh vîw.

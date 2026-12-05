@@ -12,7 +12,7 @@ facts:
   - [Guia, "1254–1324"]
   - [Reniad, "Italia → China"]
 words:
-  - [renia-, "to wander, travel", A, "past reniant"]
+  - [renia-, "to wander, travel", E, "past reniant"]
   - [reniad, "voyage, wandering", C, ""]
   - [dín, "his, her, its", A, "after its noun"]
 ---

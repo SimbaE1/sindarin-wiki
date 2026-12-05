@@ -13,7 +13,7 @@ facts:
 words:
   - [ethuil, spring, A, ""]
   - [tol-, to come, A, "pl. telir → delir"]
-  - [aedh, nest, N, ""]
+  - [aedh, nest, E, ""]
 ---
 
 **Ethuil**: i lû ab rhîw. Loss fîr, a lais gîw delir.

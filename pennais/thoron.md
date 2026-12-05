@@ -13,8 +13,8 @@ facts:
 words:
   - [thoron, eagle, A, ""]
   - [talion, strong, A, "→ thalion (soft)"]
-  - [gwil-, to fly, A, "3sg gwîl → 'wîl"]
-  - [aedh, nest, N, ""]
+  - [gwil-, to fly, E, "3sg gwîl → 'wîl"]
+  - [aedh, nest, E, ""]
 ---
 
 **Thoron** aew veleg a thalion. Thoron 'wîl orchal a gên dae hae.

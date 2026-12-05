@@ -13,7 +13,7 @@ facts:
   - [Hannibal, "218 BC"]
 words:
   - [caras, city, A, ""]
-  - [renia-, "to wander, travel", A, "past reniant"]
+  - [renia-, "to wander, travel", E, "past reniant"]
   - [annabon, elephant, A, "ah before a vowel: ah annabon"]
   - [orod, mountain, A, "pl. eryd"]
 ---
