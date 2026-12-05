@@ -105,6 +105,7 @@
   note: object after it soft
   pages:
   - beriad
+  - newton
 - sindarin: alagos
   english: storm (of wind)
   tag: A
@@ -215,8 +216,9 @@
 - sindarin: annon
   english: great door, gate
   tag: A
-  note: ''
+  note: pl. ennyn
   pages:
+  - annon
   - fend
 - sindarin: annûn
   english: sunset, west
@@ -530,6 +532,7 @@
   tag: A
   note: pl. ceraid; mi + soft → mi geraid
   pages:
+  - annon
   - bar
   - caras
   - edain
@@ -591,6 +594,7 @@
   pages:
   - gil
   - hen
+  - newton
   - ol
   - penicillin
 - sindarin: cenedril
@@ -1747,6 +1751,7 @@
   note: 'dae + soft: dae istui'
   pages:
   - craban
+  - newton
   - partham-alexandria
 - sindarin: ithil
   english: moon; month
@@ -2744,6 +2749,7 @@
   tag: A
   note: pl. rem
   pages:
+  - annon
   - bar
   - china
   - henneth
@@ -3064,6 +3070,7 @@
   - inca
   - lam-gonodoed
   - lungthaes
+  - newton
   - teithgaud
 - sindarin: teithad
   english: writing
