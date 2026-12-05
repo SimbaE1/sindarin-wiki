@@ -864,6 +864,7 @@
   note: + morn → dath vorn
   pages:
   - dath-vorn
+  - fela
 - sindarin: dín
   english: his, her, its
   tag: A
@@ -930,6 +931,7 @@
   - aur
   - calad
   - draug
+  - fela
 - sindarin: duin
   english: (great) river
   tag: A
@@ -1159,6 +1161,12 @@
   - muig
   - rem
   - rusc
+- sindarin: fela
+  english: cave
+  tag: E
+  note: Etymologies (PHEL); pl. fili; f unchanged by soft mutation
+  pages:
+  - fela
 - sindarin: felf
   english: wave
   tag: N
@@ -1805,6 +1813,12 @@
   - korea
   - mesopotamia
   - tinnu
+- sindarin: imlad
+  english: deep valley
+  tag: A
+  note: 'as in Imladris; vowel: no mutation'
+  pages:
+  - imlad
 - sindarin: în
   english: year
   tag: A
@@ -2733,6 +2747,7 @@
   - aeglir
   - carthage
   - galileo
+  - imlad
   - inca
   - orod
 - sindarin: orod heleg
@@ -3163,6 +3178,7 @@
   - babylon
   - celeth
   - ianu
+  - imlad
   - lunt
   - nen
   - nil
