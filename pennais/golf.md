@@ -12,6 +12,7 @@ facts:
 words:
   - [golf, branch, A, "mi, or + soft → mi 'olf, or 'olf"]
   - [lais, leaves, A, "plural"]
+  - [danna-, to fall, A, "→ dhanna after a subject"]
   - [dartha-, "to stay, remain", A, "pl. darthar → dharthar after a noun"]
 ---
 
@@ -25,6 +26,10 @@ Mi 'olf, lais.
 
 [Aewin](../aew/) dharthar or 'olf.
 
+## Golf a 'Wae
+
+Mi [alagos](../alagos-veleg/), golf dhanna.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +40,7 @@ On a branch, leaves.
 
 ### Birds
 [Birds](../aew/) stay on a branch.
+
+### Branch and wind
+In a [storm](../alagos-veleg/), a branch falls.
 </details>

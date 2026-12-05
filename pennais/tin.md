@@ -13,6 +13,8 @@ words:
   - [tîn, spark, A, "o: no mutation"]
   - [mîw, tiny, A, "after a noun → vîw"]
   - [naur, fire, A, ""]
+  - [tinc, metal, A, "a + soft → a dinc"]
+  - [gail, bright, A, "predicate: no mutation"]
 ---
 
 **Tîn** (spark): [naur](../naur/) vîw.
@@ -21,6 +23,10 @@ words:
 
 O tîn, naur veleg.
 
+## Tîn o Gond
+
+O [gond](../gond/) a [dinc](../tinc/), tîn. Mi dhû, tîn gail.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -28,4 +34,7 @@ O tîn, naur veleg.
 
 ### Spark and fire
 From a spark, a great fire.
+
+### Spark from stone
+From [stone](../gond/) and [metal](../tinc/), a spark. At night, a spark is bright.
 </details>

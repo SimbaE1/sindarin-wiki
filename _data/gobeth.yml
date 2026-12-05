@@ -282,8 +282,9 @@
 - sindarin: ardh
   english: realm
   tag: A
-  note: ''
+  note: 'predicate: no mutation'
   pages:
+  - ardh-mongol
   - mali
   - persia
 - sindarin: ast
@@ -796,6 +797,7 @@
   - aztec
   - calad
   - colosseum
+  - golf
   - lanthir
   - rad-nen
   - tathar
@@ -1218,6 +1220,7 @@
   pages:
   - malt
   - mir
+  - tin
   - tinc
 - sindarin: gala-
   english: to grow
@@ -1227,6 +1230,7 @@
   - aeglir
   - celeth
   - cuil
+  - finnel
   - hen-child
   - ithil
 - sindarin: galadh
@@ -1734,6 +1738,7 @@
   note: here 'always'
   pages:
   - anor
+  - finnel
   - loss
 - sindarin: ilu
   english: universe, cosmos
@@ -2281,8 +2286,9 @@
 - sindarin: minui
   english: first
   tag: A
-  note: → vinui (soft, after noun)
+  note: after a noun → vinui
   pages:
+  - ardh-mongol
   - bas
   - corf
   - ithil
@@ -2876,6 +2882,7 @@
   note: Amar renia 'Earth wanders'
   pages:
   - anor
+  - ardh-mongol
   - carthage
   - dyr
   - forodwaith
@@ -2958,15 +2965,17 @@
 - sindarin: roch
   english: horse
   tag: A
-  note: pl. rych
+  note: 'pl. rych; o: no mutation'
   pages:
+  - ardh-mongol
   - persia
   - roch
 - sindarin: rochben
   english: rider
   tag: A
-  note: Noldorin; roch + pen
+  note: pl. rochbin
   pages:
+  - ardh-mongol
   - roch
 - sindarin: rod
   english: pipe, tube (blood vessel)
@@ -3162,6 +3171,7 @@
   - dam
   - doron
   - naur
+  - panas
   - taur
   - tawar
   - ylf
@@ -3339,6 +3349,7 @@
   - malt
   - pant
   - teithgaud
+  - tin
   - tinc
 - sindarin: tiniath
   english: constellation, star cluster

@@ -12,6 +12,8 @@ facts:
 words:
   - [finnel, "hair (braided)", A, "f unchanged by soft mutation"]
   - [doll, head, A, "or + soft → or dholl"]
+  - [gala-, to grow, A, "after a noun → 'ala"]
+  - [ilaurui, daily, A, ""]
   - [mith, grey, A, "predicate: no mutation"]
 ---
 
@@ -21,6 +23,10 @@ words:
 
 Finnel adan iaur: mith.
 
+## Finnel 'Ala
+
+Finnel 'ala ilaurui.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -28,4 +34,7 @@ Finnel adan iaur: mith.
 
 ### Grey hair
 The hair of an old person: grey.
+
+### Hair grows
+Hair grows daily.
 </details>

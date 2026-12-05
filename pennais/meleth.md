@@ -21,6 +21,10 @@ words:
 
 Mi [noss](../noss/), meleth.
 
+## Lind
+
+Laew [lind](../lind/) o meleth.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -28,4 +32,7 @@ Mi [noss](../noss/), meleth.
 
 ### Love and family
 In a [family](../noss/), love.
+
+### Songs
+Many [songs](../lind/) of love.
 </details>
