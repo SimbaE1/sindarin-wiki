@@ -23,6 +23,7 @@ A Jekyll site on GitHub Pages: a small encyclopedia written in Neo-Sindarin abou
 4b. **Run the linter**: `python3 scripts/check_mutations.py pennais/<new>.md`. It flags likely missed soft mutations (object after verb, verb after subject, after prepositions). Hits are only suspects: check each against §3 of the style guide. Careful with *h-*: a hit like *cenif half* or *mi half* is a real error (soft h → ch: *cenif chalf*); only words that are already mutated forms of *s-* (*hîr* from *sîr*) are fine.
 4c. **Check links**: `python3 scripts/check_links.py` (link to `../<slug>/`, where `<slug>` is the article's file name, e.g. Snow and Ice is `../loss/`).
 4d. **Check the translation lines up**: `python3 scripts/check_parallel.py pennais/<new>.md` (same sections, same sentence count per section).
+4e. **Check tags agree**: `<venv>/bin/python scripts/check_tags.py` (a word must carry the same A/E/N/C/? tag in every article; copy the tag from `_data/gobeth.yml`).
 5. **Tag new words** in the article's `words:` front matter and add any new ones to `_data/gobeth.yml`.
 6. **The English translation must match the Sindarin**, meaning for meaning. Don't let it smooth over what the Sindarin actually says.
 

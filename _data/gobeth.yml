@@ -1947,8 +1947,9 @@
 - sindarin: istui
   english: learned, knowing
   tag: A
-  note: 'dae + soft: dae istui'
+  note: 'after a noun: vowel unchanged'
   pages:
+  - confucius
   - craban
   - curie
   - darwin
@@ -1956,6 +1957,7 @@
   - galileo
   - newton
   - partham-alexandria
+  - socrates
 - sindarin: ithil
   english: moon; month
   tag: A
@@ -2392,8 +2394,9 @@
 - sindarin: meleth
   english: love
   tag: A
-  note: mi + soft → mi veleth
+  note: a + soft → a veleth
   pages:
+  - confucius
   - corf
   - meleth
   - mellon
@@ -2740,6 +2743,7 @@
   tag: A
   note: ''
   pages:
+  - confucius
   - noss
 - sindarin: nui
   english: before
@@ -2872,6 +2876,7 @@
   - anor
   - magellan
   - reniad
+  - socrates
   - tol
 - sindarin: osp
   english: smoke
@@ -2946,12 +2951,14 @@
   note: '''paper'' sense used here'
   pages:
   - china
+  - confucius
   - darwin
   - einstein
   - imlad
   - lungthaes
   - partham-alexandria
   - shakespeare
+  - socrates
   - teithad
   - teithgaud
 - sindarin: partham
@@ -3419,6 +3426,7 @@
   - lungthaes
   - newton
   - shakespeare
+  - socrates
   - teithgaud
   - troy
 - sindarin: teithad
