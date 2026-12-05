@@ -16,7 +16,7 @@ words:
   - [genediad, "reckoning, calendar", A, "object → 'enediad"]
   - [renia-, "to stray, wander; to sail", E, "past reniant"]
   - [sîr, river, A, "na + soft → na hîr"]
-  - [ess, name, A, ""]
+  - [ess, name, N, ""]
 ---
 
 **Julius Caesar** (100–44 BC): adan o [Rome](../rome/).
