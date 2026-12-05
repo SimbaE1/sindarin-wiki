@@ -511,8 +511,10 @@
 - sindarin: cant
   english: shape, form
   tag: A
-  note: pl. cent → gent (object)
+  note: pl. cent; a + soft → a gent
   pages:
+  - babylon
+  - corod
   - gil
   - gonoded
   - ithil
@@ -542,12 +544,14 @@
   - crui
   - lass
   - loth
+  - menel
 - sindarin: caras
   english: city
   tag: A
   note: pl. ceraid; mi + soft → mi geraid
   pages:
   - annon
+  - babylon
   - bar
   - caras
   - carthage
@@ -685,9 +689,10 @@
 - sindarin: corn
   english: round
   tag: A
-  note: ''
+  note: 'after a noun → gorn; predicate: corn'
   pages:
   - anor
+  - corod
 - sindarin: corod
   english: circle, ring
   tag: A
@@ -695,6 +700,7 @@
   pages:
   - corf
   - corod-gond
+  - corod
   - gelaidh-iaur
   - norn
   - saturn
@@ -1364,8 +1370,9 @@
 - sindarin: gond
   english: stone
   tag: A
-  note: 'o: no mutation'
+  note: mi + soft → mi 'ond
   pages:
+  - babylon
   - corod-gond
   - gond
   - ithil
@@ -1458,6 +1465,7 @@
   pages:
   - galadh
   - gwelu
+  - menel
   - orod
 - sindarin: gwil-
   english: to fly, float
@@ -2057,6 +2065,7 @@
   pages:
   - crui
   - loth
+  - menel
   - uranus
 - sindarin: lung
   english: heavy
@@ -2225,6 +2234,7 @@
   note: object → venel
   pages:
   - lin
+  - menel
   - nen
 - sindarin: meril
   english: rose
@@ -2310,6 +2320,7 @@
   - crui
   - draug
   - fanui
+  - menel
   - osp
   - roch
 - sindarin: muig
@@ -3033,6 +3044,7 @@
   note: pl. sîr
   pages:
   - ael
+  - babylon
   - celeth
   - ianu
   - lunt
@@ -3140,8 +3152,9 @@
 - sindarin: teitha-
   english: to write
   tag: A
-  note: ú- + soft → ú-deithar
+  note: past teithant
   pages:
+  - babylon
   - inca
   - lam-gonodoed
   - lungthaes
@@ -3221,8 +3234,9 @@
 - sindarin: theinas
   english: law, rule
   tag: N
-  note: ''
+  note: th unchanged by soft mutation
   pages:
+  - babylon
   - lam-gonodoed
   - lam
 - sindarin: thêl
