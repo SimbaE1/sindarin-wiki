@@ -1066,6 +1066,7 @@
   - hal
   - math
   - muig
+  - rem
   - rusc
 - sindarin: felf
   english: wave
@@ -1174,6 +1175,7 @@
   pages:
   - aeglir
   - cuil
+  - hen-child
   - ithil
 - sindarin: galadh
   english: tree
@@ -1452,11 +1454,12 @@
   - neptune
   - tirgaud
 - sindarin: hail
-  english: fish
+  english: fish (pl.)
   tag: A
   note: a + soft → a chail
   pages:
   - craban
+  - rem
 - sindarin: hâl
   english: fish
   tag: A
@@ -1539,6 +1542,7 @@
   note: pl. hîn
   pages:
   - aras
+  - hen-child
   - noss
 - sindarin: henneth
   english: window
@@ -1656,6 +1660,7 @@
   tag: A
   note: ''
   pages:
+  - hen-child
   - noss
 - sindarin: ilaurui
   english: daily
@@ -1706,6 +1711,7 @@
   tag: A
   note: ''
   pages:
+  - hen-child
   - noss
 - sindarin: ir
   english: when
@@ -2747,6 +2753,7 @@
   - gonodaud
   - lhing
   - rem-amar
+  - rem
 - sindarin: Rem Amar
   english: the Internet (lit. 'Earth-net')
   tag: C

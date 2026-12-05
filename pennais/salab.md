@@ -23,7 +23,7 @@ O lû anann, Edain nestar trî halab. (Sui [nestad](../nestad/).)
 
 ## Salab a Math
 
-Edain gerir math vaer trî halab.
+Edain gerir vath vaer trî halab.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

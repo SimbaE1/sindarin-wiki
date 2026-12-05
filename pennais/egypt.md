@@ -31,7 +31,7 @@ Edain Egypt deithar mi dîw: hieroglyphs.
 
 ## Pyramids
 
-Edain Egypt agorer pyramids o gond. Pyramid veleg: Khufu, 146 m.
+Edain Egypt agorer *pyramids* o gond. Pyramid veleg: Khufu, 146 m.
 
 ## Aran
 
