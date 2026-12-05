@@ -457,6 +457,7 @@
   - cair
   - forodwaith
   - gaearon
+  - odog-naid
 - sindarin: cair menel
   english: spaceship (lit. 'sky-ship')
   tag: C
@@ -1000,6 +1001,7 @@
   pages:
   - amar
   - gil
+  - odog-naid
 - sindarin: erynor
   english: forest fire
   tag: N
@@ -2316,6 +2318,7 @@
   pages:
   - lungthaes
   - nen
+  - odog-naid
 - sindarin: naeth
   english: woe, grief
   tag: A
@@ -2517,10 +2520,11 @@
 - sindarin: odog
   english: seven
   tag: A
-  note: ''
+  note: numbers before the noun, unmutated
   pages:
   - dyr
   - eiliant
+  - odog-naid
 - sindarin: odophaen
   english: seventy
   tag: N

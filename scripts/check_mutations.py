@@ -51,6 +51,8 @@ def body(path):
 files = sys.argv[1:] or sorted(f for f in glob.glob('pennais/*.md') if not f.endswith('index.md'))
 for f in files:
     for n, line in enumerate(body(f).split('\n'), 1):
+        # Read links as their text, so 'o [dinc](../tinc/)' is checked like 'o dinc'.
+        line = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", line)
         if line.startswith(('|', '`')):
             continue
         for kind, pat in (('object', VERBS + WORD), ('verb', SUBJ + WORD), ('prep', PREP + WORD)):
@@ -109,7 +111,7 @@ for f in files:
         for m in re.finditer(r"\b[Ll]aew (" + "|".join(LAEW_SG) + r")\b", line):
             print(f"{f}\tlaew-sg\t{m.group(0)}")
         # o/os/egor take no mutation: flag g/b/d words that are softened c/p/t words (o gû → o cû).
-        for m in re.finditer(r"(?<![\w'])([Oo]s?|egor) ([gbdGBD][\wâêîôûŷ']*)", line):
+        for m in re.finditer(r"(?<![\w'])([Oo]s?|egor) \[?([gbdGBD][\wâêîôûŷ']*)", line):
             w = m.group(2).lower()
             base = {'g': 'c', 'b': 'p', 'd': 't'}[w[0]] + w[1:]
             if base in GOBETH and w not in GOBETH:
