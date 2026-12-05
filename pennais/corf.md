@@ -20,7 +20,7 @@ words:
 
 **Corf**: corod vîw o malt egor celeb, mi lebed.
 
-## Corf a Meleth
+## Corf a Veleth
 
 Edain annar gorf mi veleth.
 

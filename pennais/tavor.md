@@ -23,7 +23,7 @@ words:
 
 Tavor guia mi daur.
 
-## Tavor a Galadh
+## Tavor a 'Aladh
 
 Tavor gâr mâr mi 'aladh.
 

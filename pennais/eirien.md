@@ -19,11 +19,11 @@ words:
 
 **Eirien**: loth nim a valen.
 
-## Eirien a Glae
+## Eirien a 'Lae
 
 Eirien 'ala mi 'lae.
 
-## Aur a Dû
+## Aur a Dhû
 
 Mi aur, eirien edra; mi dhû, eirien ú-edra.
 

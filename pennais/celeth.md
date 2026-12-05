@@ -17,7 +17,7 @@ words:
 
 **Celeth** (stream): [sîr](../sir/) vîw.
 
-## Celith a Sîr
+## Celith a Hîr
 
 Sîr 'ala o laew celith.
 

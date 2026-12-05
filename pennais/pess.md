@@ -23,7 +23,7 @@ words:
 
 Pis veriar i aew o rhîw.
 
-## Pess a Teithad
+## Pess a Deithad
 
 Mi lû iaur, pess: gaud teithad.
 

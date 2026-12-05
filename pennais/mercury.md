@@ -19,7 +19,7 @@ words:
 
 **Mercury**: i randir vinui o Anor, ah i randir vîw.
 
-## Aur a Dû
+## Aur a Dhû
 
 Mi aur, Mercury dae vorn; mi dhû, dae ring.
 

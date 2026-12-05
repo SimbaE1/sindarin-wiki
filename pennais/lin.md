@@ -17,7 +17,7 @@ words:
 
 **Lîn** (pool): [ael](../ael/) vîw.
 
-## Lîn a Cebir
+## Lîn a Gebir
 
 Laew [cebir](../cabor/) mi lîn.
 

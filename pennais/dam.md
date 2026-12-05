@@ -19,7 +19,7 @@ words:
 
 **Dam**: gaud o ang a dawar.
 
-## Dam a Tân
+## Dam a Dân
 
 Tân dhâm ang mi naur.
 

@@ -18,7 +18,7 @@ words:
 
 **Pluto**: randir vîw, haer o Anor.
 
-## Heleg a Gond
+## Heleg a 'Ond
 
 Pluto: heleg a 'ond.
 

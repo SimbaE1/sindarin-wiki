@@ -21,7 +21,7 @@ words:
 
 O lû anann, Edain nestar trî halab. (Sui [nestad](../nestad/).)
 
-## Salab a Math
+## Salab a Vath
 
 Edain gerir vath vaer trî halab.
 

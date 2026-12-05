@@ -21,7 +21,7 @@ words:
 
 Thand o tawar egor ang.
 
-## Thand a Magol
+## Thand a Vagol
 
 Mi lû iaur, Edain agorer thand a [vagol](../magol/).
 

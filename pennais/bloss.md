@@ -18,7 +18,7 @@ words:
 
 **Bloss** (wheat): galas i anna [eredh](../eredh/).
 
-## Bloss a Bas
+## Bloss a Mas
 
 O bloss, Edain gerir vaul a [mas](../bas/).
 

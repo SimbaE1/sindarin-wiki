@@ -18,7 +18,7 @@ words:
 
 **Sing**: ast nim mi 'aear.
 
-## Sing a Math
+## Sing a Vath
 
 Edain annar hing na vath.
 

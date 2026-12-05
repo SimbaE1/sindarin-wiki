@@ -19,7 +19,7 @@ words:
 
 **Cef** (soil): gond vîw, nen, gwelu a 'alas firiol.
 
-## Cef a Galas
+## Cef a 'Alas
 
 Galas 'ala mi gef. I thynd galas mi gef.
 

@@ -24,7 +24,7 @@ words:
 
 Aran a rîn gelir rî.
 
-## Rî a Mîr
+## Rî a Vîr
 
 Mi rî, laew mîr.
 

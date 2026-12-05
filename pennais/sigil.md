@@ -17,7 +17,7 @@ words:
 
 **Sigil** (knife): [magol](../magol/) vîw.
 
-## Sigil a Math
+## Sigil a Vath
 
 Edain ristar math trî higil.
 

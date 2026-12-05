@@ -26,7 +26,7 @@ Mi 'aud, ech o ang. I ech dîr forod.
 
 Edain China agorer forodtir vinui, os 2000 în nui hí.
 
-## Forodtir a Cair
+## Forodtir a Gair
 
 Trî forodtir, cair renia or 'aear.
 

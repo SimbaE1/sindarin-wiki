@@ -24,7 +24,7 @@ words:
 
 Laew sîr heleg mi eryd a vi [Antarctica](../antarctica/).
 
-## Ast a Gond
+## Ast a 'Ond
 
 Sîr heleg gôl ast a 'ond.
 

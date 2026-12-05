@@ -26,7 +26,7 @@ Nîr delir o naeth egor o glass.
 
 Nîr veriar i chîn.
 
-## Nîr a Sing
+## Nîr a Hing
 
 Nîr: nen a [hing](../sing/).
 
