@@ -479,8 +479,10 @@
   note: → i gair, mi gair
   pages:
   - cair
+  - columbus
   - forodwaith
   - gaearon
+  - magellan
   - odog-naid
 - sindarin: cair menel
   english: spaceship (lit. 'sky-ship')
@@ -768,6 +770,7 @@
   - anor
   - antarctica
   - beriad
+  - columbus
   - meleth
 - sindarin: cuil
   english: life
@@ -1186,6 +1189,7 @@
   - lhyg-iaur
   - lu-heleg
   - lui-in
+  - magellan
   - midh
   - naur
   - ross
@@ -1237,6 +1241,7 @@
   note: na + soft → na 'aear
   pages:
   - amazonas
+  - columbus
   - gaearon
   - nen
 - sindarin: gaearon
@@ -2500,8 +2505,9 @@
 - sindarin: neledh
   english: three
   tag: A
-  note: ''
+  note: before a plural noun, unmutated
   pages:
+  - columbus
   - gonoded
   - naur
 - sindarin: neleg
@@ -2739,6 +2745,7 @@
   note: no mutation
   pages:
   - anor
+  - magellan
   - reniad
   - tol
 - sindarin: osp
@@ -2960,9 +2967,11 @@
   - anor
   - ardh-mongol
   - carthage
+  - columbus
   - dyr
   - forodwaith
   - hal
+  - magellan
   - marco-polo
   - rad-silk
   - reniad
