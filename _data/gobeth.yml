@@ -193,6 +193,7 @@
   - lui-in
   - lur
   - nil
+  - rad-silk
   - ram-china
   - ram
   - rhiw
@@ -664,6 +665,7 @@
   - eredh
   - hun
   - iaf
+  - rad-silk
   - ri
   - roch
   - sereg
@@ -2799,9 +2801,10 @@
 - sindarin: râd
   english: path, road
   tag: A
-  note: pl. raid
+  note: r unchanged by soft mutation
   pages:
   - rad-nen
+  - rad-silk
   - rad
   - rome
   - sir
@@ -2851,6 +2854,7 @@
   - forodwaith
   - hal
   - marco-polo
+  - rad-silk
   - reniad
 - sindarin: reniad
   english: voyage, wandering
@@ -3008,6 +3012,12 @@
   note: pl. sigil; trî / object → higil
   pages:
   - sigil
+- sindarin: silk
+  english: silk
+  tag: C
+  note: 'loanword: italic, unmutated'
+  pages:
+  - rad-silk
 - sindarin: sing
   english: salt
   tag: E

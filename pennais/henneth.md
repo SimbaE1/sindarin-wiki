@@ -26,6 +26,10 @@ Trî chenneth, calad dôl na mâr.
 
 Hí, laew hennith o [heledh](../heledh/).
 
+## Gwae a Venel
+
+Trî chenneth, gwae dôl. Mi dhû, trî chenneth cenif venel.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +40,7 @@ Through a window, light comes into the house.
 
 ### Glass
 Now, many windows are of [glass](../heledh/).
+
+### Wind and sky
+Through a window, wind comes. At night, through a window we see the sky.
 </details>

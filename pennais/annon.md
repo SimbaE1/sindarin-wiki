@@ -25,6 +25,10 @@ Mi [ram](../ram/), annon.
 
 Mi lû iaur, ennyn velig mi geraid.
 
+## Annon Ishtar
+
+Mi Babylon, annon Ishtar: annon luin.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +39,7 @@ In a [wall](../ram/), a gate.
 
 ### Ancient gates
 In the old time, great gates in cities.
+
+### The Ishtar Gate
+In Babylon, the Ishtar Gate: a blue gate.
 </details>
