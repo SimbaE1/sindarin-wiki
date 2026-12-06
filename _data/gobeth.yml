@@ -220,6 +220,7 @@
   - ram
   - rhiw
   - sir
+  - vietnam
 - sindarin: ang
   english: iron
   tag: A
@@ -443,9 +444,11 @@
   - hal
   - kenya
   - morocco
+  - nepal
   - nigeria
   - peru
   - torchal
+  - vietnam
 - sindarin: beria-
   english: to protect
   tag: A
@@ -676,6 +679,7 @@
   - kenya
   - morocco
   - naurorod
+  - nepal
   - nigeria
   - persia
   - peru
@@ -686,6 +690,7 @@
   - tan
   - troy
   - turkey
+  - vietnam
 - sindarin: cared
   english: making
   tag: A
@@ -1032,6 +1037,7 @@
   - korea
   - mexico
   - morocco
+  - nepal
   - nigeria
   - peru
   - reniad-aewin
@@ -1040,6 +1046,7 @@
   - sahara
   - spain
   - turkey
+  - vietnam
 - sindarin: doron
   english: oak
   tag: A
@@ -1442,6 +1449,7 @@
   - gaearon
   - iceland
   - nen
+  - vietnam
 - sindarin: gaearon
   english: ocean, great sea
   tag: A
@@ -1860,6 +1868,7 @@
   - morocco
   - reniad-aewin
   - rhyn
+  - vietnam
 - sindarin: harna-
   english: to wound
   tag: A
@@ -2233,6 +2242,7 @@
   - nigeria
   - peru
   - rhond
+  - vietnam
 - sindarin: lam gonodoed
   english: programming language (lit. 'tongue of computers')
   tag: C
@@ -3119,6 +3129,7 @@
   - lanthir
   - lhon
   - linnas
+  - nepal
   - orod
 - sindarin: oreth
   english: hour
@@ -3158,6 +3169,7 @@
   - imlad
   - inca
   - naeag
+  - nepal
   - orod
   - peru
 - sindarin: orod heleg
@@ -3642,6 +3654,7 @@
   - orod
   - rad
   - sir
+  - vietnam
 - sindarin: sîr heleg
   english: glacier (lit. 'river of ice')
   tag: C

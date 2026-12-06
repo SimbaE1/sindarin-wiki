@@ -18,7 +18,7 @@ words:
   - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
 ---
 
-**Siddhartha Gautama** (os 563–483 BC): adan istui mi [India](../india/).
+**Siddhartha Gautama** (os 563–483 BC): adan istui mi [India](../india/). Siddhartha o Lumbini, mi [Nepal](../nepal/).
 
 ## Ess
 
@@ -31,7 +31,7 @@ Na ['aladh](../galadh/), Siddhartha istas.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Siddhartha Gautama** (about 563–483 BC): a learned person in [India](../india/).
+**Siddhartha Gautama** (about 563–483 BC): a learned person in [India](../india/). Siddhartha was from Lumbini, in [Nepal](../nepal/).
 
 ### Name
 His name: *Buddha*.
