@@ -31,6 +31,12 @@ PLURAL_NOUNS = ['aewin', 'droeg', 'eryd', 'gelaidh', 'hail', 'chail', 'hîn', 'c
 LAEW_SG = ['ael', 'amon', 'cair', 'lond', 'rusc', 'toss', 'pant', 'râd', 'hwand', 'galas', 'nen', 'ithil',
            'mellon', 'roch', 'adan', 'aew', 'galadh', 'orod', 'parf', 'lavan', 'nad', 'sath', 'randir', 'gaud',
            'malt', 'lam', 'dôr', 'peth', 'hal', 'tol', 'barad', 'ost', 'aran', 'dor', 'ardh', 'thond', 'golf', 'lass']
+# Every word-list singular with a different plural in its notes ('pl. lais') also counts.
+for _e in open('_data/gobeth.yml', encoding='utf-8').read().split('\n- ')[1:]:
+    _m = re.match(r"sindarin: ([\wâêîôûŷ']+)\n", _e)
+    _p = re.search(r"pl\. ([\wâêîôûŷ']+)", _e)
+    if _m and _p and _p.group(1) not in ('of', _m.group(1)) and _m.group(1) not in LAEW_SG:
+        LAEW_SG.append(_m.group(1))
 try:
     import yaml
     GOBETH = {str(e['sindarin']).lower().rstrip('-') for e in yaml.safe_load(open('_data/gobeth.yml'))}

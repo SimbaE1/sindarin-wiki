@@ -64,6 +64,7 @@
   - aeglir
   - alps
   - andes
+  - morocco
 - sindarin: ael
   english: lake, pool
   tag: A
@@ -436,10 +437,12 @@
   pages:
   - argentina
   - brazil
+  - ethiopia
   - gwaew
   - gwimmaf
   - hal
   - kenya
+  - morocco
   - nigeria
   - peru
   - torchal
@@ -666,10 +669,12 @@
   - constantinople
   - edain
   - england
+  - ethiopia
   - france
   - germany
   - italy
   - kenya
+  - morocco
   - naurorod
   - nigeria
   - persia
@@ -1019,12 +1024,14 @@
   - dyr
   - edain
   - england
+  - ethiopia
   - france
   - germany
   - italy
   - kenya
   - korea
   - mexico
+  - morocco
   - nigeria
   - peru
   - reniad-aewin
@@ -1401,6 +1408,7 @@
   - aew
   - gil
   - mexico
+  - morocco
   - nil
   - rhyn
   - russia
@@ -1849,6 +1857,7 @@
   - antarctica
   - australia
   - loss
+  - morocco
   - reniad-aewin
   - rhyn
 - sindarin: harna-
@@ -2214,11 +2223,13 @@
   - canada
   - chile
   - england
+  - ethiopia
   - france
   - gobem
   - kenya
   - lam
   - lind
+  - morocco
   - nigeria
   - peru
   - rhond
@@ -3574,6 +3585,7 @@
   note: pl. saith
   pages:
   - dorrinc
+  - ethiopia
   - gaearon
 - sindarin: semp
   english: flute, pipe
@@ -4032,6 +4044,7 @@
   - aras
   - aztec
   - constantinople
+  - ethiopia
   - ethuil
   - falas
   - fend
