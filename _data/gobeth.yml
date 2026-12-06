@@ -59,9 +59,11 @@
 - sindarin: aeglir
   english: range of peaks
   tag: A
-  note: ''
+  note: 'predicate: no mutation'
   pages:
   - aeglir
+  - alps
+  - andes
 - sindarin: ael
   english: lake, pool
   tag: A
@@ -190,6 +192,7 @@
   note: adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb
   pages:
   - aeglir
+  - andes
   - aur
   - barad
   - china
@@ -1705,9 +1708,10 @@
 - sindarin: harad
   english: south
   tag: A
-  note: mi + soft → mi charad
+  note: after a noun → charad
   pages:
   - aew
+  - andes
   - antarctica
   - loss
   - reniad-aewin
@@ -1739,6 +1743,7 @@
   - antarctica
   - brog
   - gil-finnel
+  - greenland
   - iceland
   - loss
   - lu-heleg
@@ -2221,6 +2226,7 @@
   tag: A
   note: 'or + soft: l unchanged'
   pages:
+  - alps
   - fuji
   - loss
   - lui-in
@@ -2855,6 +2861,7 @@
   note: 'vowel: no mutation'
   pages:
   - aglad
+  - alps
   - brass
   - japan
   - laer
@@ -2902,8 +2909,9 @@
 - sindarin: orod heleg
   english: iceberg (lit. 'mountain of ice')
   tag: C
-  note: orod + heleg
+  note: pl. eryd heleg
   pages:
+  - greenland
   - orod-heleg
 - sindarin: os
   english: around, about
@@ -3707,6 +3715,7 @@
   note: or + soft → or dol
   pages:
   - aztec
+  - greenland
   - iceland
   - napoleon
   - naurorod

@@ -17,7 +17,7 @@ words:
   - [renia-, "to wander", E, "pl. reniar"]
 ---
 
-Mi Amar, odog dôr veleg: Africa, Asia, Europe, America Forod, America Harad, Australia ah Antarctica.
+Mi Amar, odog dôr veleg: Africa, Asia, Europe, America Forod, America Charad, Australia ah Antarctica.
 
 ## Dŷr Reniar
 
