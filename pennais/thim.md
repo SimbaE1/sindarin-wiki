@@ -13,6 +13,8 @@ words:
   - [thim, "milk (after separation)", E, "ᴺS. [G.], kept by Eldamo; th unchanged by soft mutation"]
   - [gach, cow, E, "o: no mutation"]
   - [naeag, goat, N, "a + soft: n unchanged"]
+  - [hên, child, A, "pl. hîn"]
+  - [sog-, to drink, E, "N. (Eldamo keeps it); 3sg sôg → hôg after a noun; plural unattested"]
   - [ylf, "drinking vessel, cup", A, ""]
 ---
 
@@ -20,7 +22,11 @@ words:
 
 ## Ylf
 
-Mi ylf, thim.
+Mi [ylf](../ylf/), thim.
+
+## Hên
+
+Hên hôg thim.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -28,5 +34,8 @@ Mi ylf, thim.
 **Milk**: a thing from the [cow](../gach/) and the [goat](../naeag/).
 
 ### Cup
-In a cup, milk.
+In a [cup](../ylf/), milk.
+
+### Child
+A child drinks milk.
 </details>

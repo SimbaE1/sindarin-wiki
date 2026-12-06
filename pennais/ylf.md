@@ -13,6 +13,7 @@ facts:
 words:
   - [ylf, "drinking vessel, cup", A, "pl. ylf"]
   - [tawar, "wood (material)", A, ""]
+  - [sog-, to drink, E, "N. (Eldamo keeps it); 3sg sôg → hôg after a noun; plural unattested"]
   - [heledh, glass, A, ""]
 ---
 
@@ -26,6 +27,10 @@ Mi lû iaur, Edain agorer ylf o gond, o tawar ah o malt.
 
 Hí, laew ylf o [heledh](../heledh/).
 
+## Sog-
+
+Mi ylf, nen. Adan hôg nen o ylf.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +41,7 @@ In the old time, people made cups of stone, of wood and of gold.
 
 ### Glass
 Now, many cups are of [glass](../heledh/).
+
+### Drinking
+In a cup, water. A person drinks water from a cup.
 </details>

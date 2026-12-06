@@ -1788,6 +1788,7 @@
   - aras
   - hen-child
   - noss
+  - thim
 - sindarin: henneth
   english: window
   tag: A
@@ -3432,6 +3433,14 @@
   - agladvalt
   - nen
   - sir
+- sindarin: sog-
+  english: to drink
+  tag: E
+  note: N. (Eldamo keeps it); 3sg sôg → hôg after a noun; plural unattested
+  pages:
+  - herw
+  - thim
+  - ylf
 - sindarin: sui
   english: like, as
   tag: A

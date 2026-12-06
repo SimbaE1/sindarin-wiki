@@ -13,6 +13,7 @@ words:
   - [herw, wine, A, "S., PE23/139 (published 2024); object → cherw"]
   - [carnen, made, A, "passive participle of car-; → garnen after a noun"]
   - [mirybin, "grape, (lit.) wine-berry", N, "Paul Strack"]
+  - [sog-, to drink, E, "N. (Eldamo keeps it); 3sg sôg → hôg after a noun; plural unattested"]
   - [miru, wine, E, "ᴺS. [G.], loan from Quenya; Eldamo's own choice"]
 ---
 
@@ -22,6 +23,10 @@ words:
 
 *Herw*: peth Sindarin (PE23). *Miru*: peth o Quenya. Mi Neo-Sindarin, *herw* egor *miru*.
 
+## Ylf
+
+Mi [ylf](../ylf/), herw. Adan hôg cherw.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +34,7 @@ words:
 
 ### Herw and Miru
 *Herw*: a Sindarin word (PE23). *Miru*: a word from Quenya. In Neo-Sindarin, *herw* or *miru*.
+
+### Cup
+In a [cup](../ylf/), wine. A person drinks wine.
 </details>
