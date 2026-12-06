@@ -13,6 +13,8 @@ facts:
 words:
   - [lunt, boat, A, "pl. lynt"]
   - [sîr, river, A, "or + soft → or hîr"]
+  - [fara-, to hunt, A, "pl. farar"]
+  - [hâl, fish, A, "pl. hail; object → chail"]
 ---
 
 **Lunt** (boat): [cair](../cair/) vîw.
@@ -25,6 +27,10 @@ Edain reniar mi lynt or hîr.
 
 Mi lû iaur, Edain agorer lynt o tawar.
 
+## Lunt a Chail
+
+Mi lynt, Edain farar [chail](../hal/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +41,7 @@ People travel in boats on rivers.
 
 ### The ancient boat
 In the old time, people made boats of wood.
+
+### Boats and fish
+In boats, people hunt [fish](../hal/).
 </details>

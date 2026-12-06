@@ -12,6 +12,7 @@ facts:
 words:
   - [tol, island, A, "predicate: no mutation"]
   - [heleg, ice, A, "or + soft → or cheleg"]
+  - [cuia-, to live, A, "after a subject → guia"]
   - [orod heleg, "iceberg (lit. 'mountain of ice')", C, "pl. eryd heleg"]
 ---
 
@@ -25,6 +26,10 @@ Or Greenland, [cheleg](../loss/).
 
 O Greenland, laew [eryd heleg](../orod-heleg/).
 
+## Edain
+
+Mi Greenland, Inuit guiar.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +40,7 @@ On Greenland, [ice](../loss/).
 
 ### Icebergs
 From Greenland, many [icebergs](../orod-heleg/).
+
+### People
+In Greenland, the Inuit live.
 </details>

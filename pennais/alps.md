@@ -26,6 +26,10 @@ I orod orchal mi Alps: Mont Blanc.
 
 Or Alps, [loss](../loss/).
 
+## Dŷr
+
+Mi Alps, [France](../france/), [Italia](../italy/), Switzerland ah Austria.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +40,7 @@ The high mountain in the Alps: Mont Blanc.
 
 ### Snow
 On the Alps, [snow](../loss/).
+
+### Lands
+In the Alps, [France](../france/), [Italy](../italy/), Switzerland and Austria.
 </details>
