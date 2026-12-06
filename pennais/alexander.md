@@ -16,6 +16,7 @@ words:
   - [renia-, "to stray, wander; to sail", E, "past reniant"]
   - [agor, made, A, "3sg past of car-; object → soft"]
   - [caras, city, A, "object → garas"]
+  - [gelia-, to learn, N, "past geliant → 'eliant after a noun"]
 ---
 
 **Alexander** (356–323 BC): [aran](../aran/) o Macedon, na [Greece](../greece/).
@@ -28,6 +29,10 @@ Alexander reniant o Greece na [Persia](../persia/), [Egypt](../egypt/) ah [India
 
 Mi Egypt, Alexander agor garas: Alexandria.
 
+## Aristotle
+
+Alexander 'eliant o [Aristotle](../aristotle/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +43,7 @@ Alexander travelled from Greece to [Persia](../persia/), [Egypt](../egypt/) and 
 
 ### Alexandria
 In Egypt, Alexander made a city: Alexandria.
+
+### Aristotle
+Alexander learned from [Aristotle](../aristotle/).
 </details>
