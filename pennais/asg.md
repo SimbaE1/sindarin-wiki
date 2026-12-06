@@ -13,6 +13,7 @@ words:
   - [asg, bone, E, "ᴺS. [ᴱN.], Eldamo's preference (not ach, which is S. 'neck')"]
   - [doll, head, A, "mi + soft → mi dholl"]
   - [ranc, arm, E, "pl. renc"]
+  - [teleg, leg, N, "mi + soft → mi deleg"]
 ---
 
 **Asg** (bone): sath rhond.
@@ -25,6 +26,10 @@ Mi [dholl](../doll/), asg.
 
 Mi [ranc](../ranc/), asg.
 
+## Teleg
+
+Mi [deleg](../teleg/), asg.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +40,7 @@ In the [head](../doll/), a bone.
 
 ### Arm
 In the [arm](../ranc/), a bone.
+
+### Leg
+In the [leg](../teleg/), a bone.
 </details>

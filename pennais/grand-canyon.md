@@ -14,6 +14,8 @@ words:
   - [imlad, "deep valley", A, "vowel: no mutation"]
   - [nûr, deep, A, "n unchanged by soft mutation"]
   - [sîr, river, A, ""]
+  - [gond, stone, A, "predicate: no mutation"]
+  - [iaur, "old, ancient", A, "vowel: no mutation"]
 ---
 
 **Grand Canyon**: [imlad](../imlad/) nûr mi America.
@@ -22,6 +24,10 @@ words:
 
 Mi imlad, [sîr](../sir/) *Colorado*.
 
+## Gond
+
+Gond mi imlad: [gond](../gond/) iaur.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +35,7 @@ Mi imlad, [sîr](../sir/) *Colorado*.
 
 ### River
 In the valley, the [river](../sir/) *Colorado*.
+
+### Stone
+The stone in the valley: old [stone](../gond/).
 </details>

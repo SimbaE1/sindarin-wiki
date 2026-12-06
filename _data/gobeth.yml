@@ -1619,6 +1619,7 @@
   - babylon
   - corod-gond
   - gond
+  - grand-canyon
   - ithil
   - michelangelo
   - pluto
@@ -1978,6 +1979,7 @@
   - amar
   - annabon-iaur
   - cair
+  - grand-canyon
   - italy
   - mexico
   - turkey
@@ -2311,6 +2313,7 @@
   tag: A
   note: l unchanged by soft mutation
   pages:
+  - gobem
   - lind
   - linnas
   - shakespeare
@@ -2321,6 +2324,7 @@
   pages:
   - aew
   - dulin
+  - gobem
   - lind
   - linnas
 - sindarin: linnas
@@ -3708,8 +3712,9 @@
 - sindarin: teleg
   english: leg
   tag: N
-  note: Elaran; pl. telig (regular); na + soft → na deleg
+  note: mi + soft → mi deleg
   pages:
+  - asg
   - teleg
 - sindarin: têw
   english: letter, sign
@@ -3953,6 +3958,7 @@
   - ethuil
   - falas
   - fend
+  - gobem
   - india
   - lhyg-iaur
   - olympics
