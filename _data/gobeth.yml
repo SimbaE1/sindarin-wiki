@@ -1615,6 +1615,7 @@
   note: fan neologism (Eldamo), from ᴺS. pemp 'lip'; mi / trî + soft → 'obem
   pages:
   - gobem
+  - neleg
 - sindarin: gobeth
   english: dictionary, word list
   tag: N
@@ -2239,6 +2240,7 @@
   - hu
   - hun
   - lhaw
+  - lheweg
   - mellon
   - nestad
   - tavor
@@ -2261,8 +2263,9 @@
 - sindarin: leben
   english: five
   tag: A
-  note: ''
+  note: before the noun (house choice)
   pages:
+  - leber
   - mab
 - sindarin: leber
   english: finger, toe
@@ -2271,6 +2274,7 @@
   pages:
   - corf
   - gwanod
+  - leber
   - mab
   - tal
 - sindarin: levnui
@@ -2288,12 +2292,19 @@
   - math
   - nestad
 - sindarin: lhaw
-  english: ears (pair)
+  english: ears (pair, of one person)
   tag: A
-  note: mi + soft → mi lhaw
+  note: PE23/136
   pages:
   - lhaw
+  - lheweg
   - lhon
+- sindarin: lheweg
+  english: ear
+  tag: A
+  note: pl. lhewig; lh unchanged by mutation
+  pages:
+  - lheweg
 - sindarin: lhing
   english: spider's web, cobweb
   tag: E
@@ -2494,6 +2505,7 @@
   note: mi + soft → mi vâb
   pages:
   - gonodaud
+  - leber
   - lu-goed
   - mab
   - ranc
@@ -2853,6 +2865,7 @@
   - gaud-lu
   - gonodaud
   - gwanod
+  - leber
   - lu
 - sindarin: nediad
   english: counting
@@ -2877,8 +2890,9 @@
 - sindarin: neleg
   english: tooth
   tag: E
-  note: pl. nelig; Eldamo NS prefers neleg to nêl
+  note: N. (Eldamo prefers it to nêl); pl. nelig
   pages:
+  - neleg
   - nelig
 - sindarin: nella-
   english: to reflect
@@ -3637,6 +3651,7 @@
   tag: A
   note: before the noun (house choice)
   pages:
+  - lheweg
   - ranc
   - teleg
 - sindarin: tadui
@@ -4035,6 +4050,7 @@
   note: Gábor Lőrinczi
   pages:
   - hal
+  - neleg
   - torchal
 - sindarin: toss
   english: bush, low tree
