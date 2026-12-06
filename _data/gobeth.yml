@@ -625,6 +625,7 @@
   pages:
   - ang
   - australia
+  - caran
   - crui
   - lass
   - loth
@@ -824,9 +825,12 @@
   note: crui bain 'all colours'
   pages:
   - calad
+  - caran
   - crui
   - eiliant
+  - luin
   - nen
+  - nim
   - roch
 - sindarin: cû
   english: bow
@@ -1426,6 +1430,7 @@
   - galadh
   - gelaidh-iaur
   - imlad
+  - nim
 - sindarin: galas
   english: plant, growth
   tag: A
@@ -2377,10 +2382,11 @@
 - sindarin: luin
   english: blue
   tag: A
-  note: ''
+  note: l unchanged by soft mutation
   pages:
   - crui
   - loth
+  - luin
   - menel
   - uranus
 - sindarin: lung
@@ -2850,6 +2856,7 @@
   - brass
   - crui
   - loth
+  - nim
   - roch
 - sindarin: ninniach
   english: rainbow
@@ -3123,15 +3130,18 @@
 - sindarin: parf
   english: book; paper
   tag: A
-  note: '''paper'' sense used here'
+  note: mi + soft → mi barf
   pages:
+  - caran
   - china
   - confucius
   - darwin
   - einstein
   - imlad
   - leonardo
+  - luin
   - lungthaes
+  - nim
   - partham-alexandria
   - shakespeare
   - socrates
