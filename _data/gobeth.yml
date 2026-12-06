@@ -214,6 +214,7 @@
   - linnas
   - lui-in
   - lur
+  - nem
   - nil
   - rad-silk
   - ram-china
@@ -245,6 +246,7 @@
   pages:
   - anorgared
   - galas
+  - hammad
   - nen
   - tathar
 - sindarin: anna-
@@ -262,6 +264,7 @@
   - annabon
   - carthage
   - kenya
+  - nem
 - sindarin: annon
   english: great door, gate
   tag: A
@@ -1720,8 +1723,9 @@
 - sindarin: gwae
   english: wind
   tag: A
-  note: → i 'wae
+  note: 'o: no mutation'
   pages:
+  - amon
   - gaearon
   - gwae
   - gwaew
@@ -2214,6 +2218,7 @@
   tag: A
   note: ''
   pages:
+  - hammad
   - laer
   - lui-in
 - sindarin: laew
@@ -3274,6 +3279,7 @@
   tag: A
   note: mi + soft → mi barf
   pages:
+  - amon
   - baran
   - calen
   - caran

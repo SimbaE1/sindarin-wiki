@@ -13,6 +13,8 @@ facts:
 words:
   - [nem, nose, A, ""]
   - [thuia-, to breathe, A, "thuiof 'we breathe'"]
+  - [annabon, elephant, A, "lit. 'long-snout'"]
+  - [and, long, A, "dae + soft: vowel unchanged"]
 ---
 
 **Nem** sath rhond mi dholl. Trî nem, thuiof 'welu.
@@ -25,6 +27,10 @@ Hû: nem dae vaer. Hû chîr levain trî nem.
 
 Trî nem, i 'welu renia na thuiol.
 
+## Nem Annabon
+
+Nem [annabon](../annabon/): dae and.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +41,7 @@ A dog: a very good nose. A dog finds animals through the nose.
 
 ### The nose and the lungs
 Through the nose, the air goes (wanders) to the lungs.
+
+### The elephant's nose
+The nose of an [elephant](../annabon/): very long.
 </details>
