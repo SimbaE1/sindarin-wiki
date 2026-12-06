@@ -312,6 +312,12 @@
   - ardh-mongol
   - mali
   - persia
+- sindarin: asg
+  english: bone
+  tag: E
+  note: ᴺS. [ᴱN.], Eldamo's preference (not ach, which is S. 'neck')
+  pages:
+  - asg
 - sindarin: ast
   english: dust; pollen
   tag: A
@@ -922,8 +928,9 @@
 - sindarin: doll
   english: head
   tag: A
-  note: pl. duil; mi + soft → mi dholl
+  note: mi + soft → mi dholl
   pages:
+  - asg
   - doll
   - finnel
   - hen
@@ -2320,6 +2327,7 @@
   - gonodaud
   - lu-goed
   - mab
+  - ranc
   - rhond
 - sindarin: mad-
   english: to eat
@@ -3125,6 +3133,13 @@
   - henneth
   - ram-china
   - ram
+- sindarin: ranc
+  english: arm
+  tag: E
+  note: pl. renc
+  pages:
+  - asg
+  - ranc
 - sindarin: randir
   english: planet (lit. 'wanderer')
   tag: C
@@ -3391,6 +3406,12 @@
   note: ''
   pages:
   - gwae
+- sindarin: tâd
+  english: two
+  tag: A
+  note: before the noun (house choice)
+  pages:
+  - ranc
 - sindarin: tadui
   english: second
   tag: A
