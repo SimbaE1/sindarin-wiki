@@ -15,7 +15,7 @@ words:
   - [galadh, tree, A, "pl. gelaidh; mi + soft → mi 'aladh"]
   - [corod, "circle, ring", A, "ab + soft → ab gorod; corod bân 'every ring'"]
   - [hallas, height, N, ""]
-  - [ista-, to know, A, "pl. istar"]
+  - [ista-, to know, E, "pl. istar"]
 ---
 
 **Gelaidh Iaur**: laew gelaidh guiar laew meneg în.

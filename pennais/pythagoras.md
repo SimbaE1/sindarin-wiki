@@ -16,7 +16,7 @@ words:
   - [gonoded, "counting, reckoning; mathematics", N, "David Salo; object, mi → 'onoded"]
   - [cen-, to see, A, "past cenant → genant after a noun"]
   - [linnas, music, N, "lind + -as"]
-  - [ista-, to know, A, "pl. istar"]
+  - [ista-, to know, E, "pl. istar"]
   - [ess, name, N, "object: vowel unchanged"]
 ---
 

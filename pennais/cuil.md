@@ -14,7 +14,7 @@ words:
   - [cuil, life, A, ""]
   - [gala-, to grow, A, "relative → i 'alar"]
   - [car-, to make, A, "a + soft → a gerir"]
-  - [ista-, to know, A, "pl. istar"]
+  - [ista-, to know, E, "pl. istar"]
 ---
 
 **Cuil**: naid i 'alar, a vedir, a gerir chîn.

@@ -12,6 +12,7 @@ facts:
   - [O Anor, "i randir dollui (8)"]
   - [Gwae, "2000 km/h"]
 words:
+  - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
   - [tollui, eighth, A, "Eldamo (VT42); after a noun → dollui"]
   - [haer, "far, remote", A, "after a noun → chaer"]
   - [gonoded, mathematics, N, "trî + soft → trî 'onoded"]
@@ -29,7 +30,7 @@ Mi Neptune, gwae dae lim: 2000 km/h.
 
 ## Gonoded
 
-Mi 1846, Le Verrier istant Neptune trî 'onoded, a Galle genant Neptune.
+Mi 1846, Le Verrier istas Neptune trî 'onoded, a Galle genant Neptune.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

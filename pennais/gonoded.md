@@ -11,6 +11,7 @@ facts:
   - [Mi Ingles, Mathematics]
   - [Pythagoras, "a² + b² = c²"]
 words:
+  - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
   - [gonoded, "counting, reckoning; mathematics", N, ""]
   - [gwanod, number, A, "pl. gwenyd"]
   - [cant, shape, A, "pl. cent"]
@@ -26,7 +27,7 @@ Mi 'onoded, nediof a gerif o gwenyd: tâd a dâd: canad.
 
 ## Cent
 
-Mi 'onoded, istof gent: corod (circle) a gent egil. *a² + b² = c²*: [Pythagoras](../pythagoras/) istant se.
+Mi 'onoded, istof gent: corod (circle) a gent egil. *a² + b² = c²*: [Pythagoras](../pythagoras/) istas se.
 
 ## Gonoded mi Ist Bân
 

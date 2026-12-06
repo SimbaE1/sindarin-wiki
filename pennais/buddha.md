@@ -15,7 +15,7 @@ words:
   - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
   - [ess, name, N, ""]
   - [galadh, tree, A, "na + soft → na 'aladh"]
-  - [ista-, to know, A, "past istant"]
+  - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
 ---
 
 **Siddhartha Gautama** (os 563–483 BC): adan istui mi [India](../india/).
@@ -26,7 +26,7 @@ Ess dín: *Buddha*.
 
 ## Galadh
 
-Na ['aladh](../galadh/), Siddhartha istant.
+Na ['aladh](../galadh/), Siddhartha istas.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

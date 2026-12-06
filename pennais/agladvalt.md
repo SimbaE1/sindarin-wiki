@@ -22,7 +22,7 @@ words:
   - [gonodaud, computer, C, "pl. gonodoed → 'onodoed (object)"]
   - [dag-, to slay, A, "[nd-]; 3sg dâg"]
   - [nab-, "to take, grab", E, "avo nabo 'don't grab'"]
-  - [ista-, to know, A, "past istant"]
+  - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
 ---
 
 **Agladvalt** ("aglad-balt", lightning-force) i valt mi aglad. Aglad i agladvalt mi venel. Tîn: agladvalt vîw.
@@ -37,7 +37,7 @@ Edain gerir agladvalt o naur, o nen hiriol, o gwae ah o calad Anor.
 
 ## Agladvalt Iaur
 
-Mi în 1752, Benjamin Franklin istant: aglad agladvalt.
+Mi în 1752, Benjamin Franklin istas: aglad agladvalt.
 
 ## Agladvalt mi Rhond
 
