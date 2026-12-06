@@ -300,6 +300,7 @@
   pages:
   - aran
   - egypt
+  - france
   - korea
   - napoleon
   - orod
@@ -616,9 +617,10 @@
 - sindarin: caran
   english: red
   tag: A
-  note: pl. cerain
+  note: after a noun → garan
   pages:
   - ang
+  - australia
   - crui
   - lass
   - loth
@@ -635,6 +637,7 @@
   - carthage
   - constantinople
   - edain
+  - france
   - naurorod
   - persia
   - pompeii
@@ -948,13 +951,16 @@
 - sindarin: dôr
   english: land
   tag: A
-  note: '[nd-]'
+  note: '[nd-]; predicate: no mutation'
   pages:
+  - australia
   - bas
+  - brazil
   - cabor
   - dor-parch
   - dyr
   - edain
+  - france
   - korea
   - reniad-aewin
   - ross
@@ -1340,8 +1346,9 @@
 - sindarin: gaearon
   english: ocean, great sea
   tag: A
-  note: → i 'aearon
+  note: mi + soft → mi 'aearon
   pages:
+  - australia
   - gaearon
   - rapa-nui
 - sindarin: gaes
@@ -1541,8 +1548,9 @@
 - sindarin: gond
   english: stone
   tag: A
-  note: mi + soft → mi 'ond
+  note: 'predicate: no mutation'
   pages:
+  - australia
   - babylon
   - corod-gond
   - gond
@@ -1737,6 +1745,7 @@
   - aew
   - andes
   - antarctica
+  - australia
   - loss
   - reniad-aewin
   - rhyn
@@ -2066,8 +2075,9 @@
 - sindarin: lam
   english: tongue; language
   tag: A
-  note: pl. lem
+  note: 'predicate: no mutation'
   pages:
+  - brazil
   - gobem
   - lam
   - lind
@@ -3795,8 +3805,9 @@
 - sindarin: tol
   english: island
   tag: A
-  note: or + soft → or dol
+  note: 'predicate: no mutation'
   pages:
+  - australia
   - aztec
   - greenland
   - iceland

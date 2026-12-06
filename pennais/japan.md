@@ -26,7 +26,7 @@ Mi lam Japan, ess i nôr: *Nihon*, "i nôr i Anor eria".
 
 ## Fuji
 
-Fuji: orod orchal mi Japan (3776 m). Fuji naurorod.
+[Fuji](../fuji/): orod orchal mi Japan (3776 m). Fuji naurorod.
 
 ## Dorrinc
 
@@ -41,7 +41,7 @@ Japan: dôr [dorrinc](../dorrinc/).
 In the Japanese language, the name of the land: *Nihon*, "the land where the Sun rises".
 
 ### Fuji
-Fuji: a high mountain in Japan (3776 m). Fuji is a volcano.
+[Fuji](../fuji/): a high mountain in Japan (3776 m). Fuji is a volcano.
 
 ### Earthquakes
 Japan: a land of [earthquakes](../dorrinc/).
