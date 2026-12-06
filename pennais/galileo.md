@@ -14,7 +14,7 @@ facts:
 words:
   - [istui, "learned, knowing", A, ""]
   - [agor, made, A, "3sg past of car-"]
-  - [cen-, to see, A, "past cenant → genant after a noun"]
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [orod, mountain, A, "pl. eryd"]
   - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
@@ -27,11 +27,11 @@ Mi 1609, Galileo agor [dîrgaud](../tirgaud/).
 
 ## Jupiter
 
-Galileo genant ithil Io ah ithil Europa os [Jupiter](../jupiter/).
+Galileo egin ithil Io ah ithil Europa os [Jupiter](../jupiter/).
 
 ## Ithil
 
-Galileo genant eryd mi [Ithil](../ithil/).
+Galileo egin eryd mi [Ithil](../ithil/).
 
 ## Anor
 

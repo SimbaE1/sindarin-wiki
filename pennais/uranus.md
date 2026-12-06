@@ -12,6 +12,7 @@ facts:
   - [O Anor, "i randir othui (7)"]
   - [Herschel, "1781"]
 words:
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [othui, seventh, A, "Eldamo; vowel unchanged after a noun"]
   - [luin, blue, A, ""]
   - [corod, "circle, ring", A, ""]
@@ -38,7 +39,7 @@ Os Uranus, corod vîw.
 
 ## Herschel
 
-Mi 1781, Herschel genant Uranus trî [dîrgaud](../tirgaud/).
+Mi 1781, Herschel egin Uranus trî [dîrgaud](../tirgaud/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

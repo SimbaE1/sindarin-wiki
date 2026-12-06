@@ -13,7 +13,7 @@ import glob, re, sys
 MUTABLE = "bcdghmptsBCDGHMPTS"
 SKIP = {'guia', 'guiar', 'moth', 'mâr', 'mair', 'mas', 'sindarin', 'mars', 'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
         'pae', 'meneg', 'toloth', 'taphaen', 'bain', 'bân', 'perin', 'laew', 'i', 'in'}
-VERBS = r"(vâd|mâd|gâr|gerir|aníra|anírar|anna|annar|nâb|nebir|thâg|thegir|vedir|genir|gên|cenif|deithar|agor|agorer|echad|chirir|farar|fara|gelir|gôl|velir|veriar|veria|doba|dobant|ora|nesta|nestar|dîr|lasta|lastar|sôg|hôg)"
+VERBS = r"(vâd|mâd|gâr|gerir|aníra|anírar|anna|annar|nâb|nebir|thâg|thegir|vedir|genir|gên|cenif|deithar|agor|agorer|echad|chirir|farar|fara|gelir|gôl|velir|veriar|veria|doba|dobant|ora|nesta|nestar|dîr|lasta|lastar|sôg|hôg|egin)"
 SUBJ = r"\b(Edain|Hîn|Rych|Hui|Droeg|Aewin|Hail|Lhŷg|Gelaidh|Galas|Levain|Gonodoed|Lais|Thoron|Muig|Hû|Draug|Roch|Anor|Ithil|Amar|Nîw|Athor|Sereg|Nen|Gwae|Aglad|Calad|Naur|Hûn|Gwelu)"
 PREP = r"\b([Mm]i|[Nn]a|[Oo]r|[Tt]rî|[Aa]b|[Pp]en|[Ss]ui)"
 WORD = r"\s+([" + MUTABLE + r"][\wâêîôûŷ']*)"
@@ -127,6 +127,9 @@ for f in files:
             w = m.group(2).lower()
             if w in H_BASE and ('s' + w[1:] not in GOBETH or 's' + w[1:] in ('sui', 'sîn', 'sen')):
                 print(f"{f}\th-soft\t{m.group(0)} (→ ch{w[1:]})")
+        # Unattested pasts: cen- 'see' → egin (like men- → evin), ista- 'know' → istas.
+        for m in re.finditer(r"\b([cg]enant|istant)\b", line):
+            print(f"{f}\tpast\t{m.group(0)} (→ {'istas' if m.group(1) == 'istant' else 'egin'})")
         # cuia- 'live' softens to guia; 'uia is a double mutation.
         for m in re.finditer(r"'uiar?\b", line):
             print(f"{f}\tcuia\t{m.group(0)} (cuia- → guia, not 'uia)")

@@ -15,14 +15,14 @@ words:
   - [hwand, "sponge, fungus", A, "pl. hwaind"]
   - [nesta-, to heal, A, ""]
   - [paw, sickness, A, "pl. poe"]
-  - [cen-, to see, A, "past cenant → genant after a noun"]
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
 ---
 
 **Penicillin**: [nestad](../nestad/) o [hwand](../hwand/).
 
 ## Fleming
 
-Mi 1928, Alexander Fleming genant *penicillin* o hwand.
+Mi 1928, Alexander Fleming egin *penicillin* o hwand.
 
 ## Nestad
 

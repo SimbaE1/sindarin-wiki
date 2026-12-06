@@ -14,7 +14,7 @@ facts:
 words:
   - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
   - [gonoded, "counting, reckoning; mathematics", N, "David Salo; object, mi → 'onoded"]
-  - [cen-, to see, A, "past cenant → genant after a noun"]
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [linnas, music, N, "lind + -as"]
   - [ista-, to know, E, "pl. istar"]
   - [ess, name, N, "object: vowel unchanged"]
@@ -24,7 +24,7 @@ words:
 
 ## Linnas
 
-Pythagoras genant 'onoded mi [linnas](../linnas/).
+Pythagoras egin 'onoded mi [linnas](../linnas/).
 
 ## Ess
 

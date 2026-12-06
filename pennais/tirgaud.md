@@ -12,6 +12,7 @@ facts:
   - [Galileo, "1609"]
   - [Mi Ilu, "Hubble, James Webb"]
 words:
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [tîrgaud, "telescope (lit. 'watch-device')", C, "tir- + gaud"]
   - [tir-, "to watch, look at", A, ""]
   - [haer, "far, remote", A, "→ chaer"]
@@ -22,7 +23,7 @@ words:
 
 ## Galileo
 
-Mi în 1609, [Galileo](../galileo/) dîr Ithil a Jupiter trî dîrgaud. Galileo genant ithil os Jupiter.
+Mi în 1609, [Galileo](../galileo/) dîr Ithil a Jupiter trî dîrgaud. Galileo egin ithil os Jupiter.
 
 ## Newton
 

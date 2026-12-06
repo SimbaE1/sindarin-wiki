@@ -13,7 +13,7 @@ facts:
   - [Mi, "Poland, France"]
 words:
   - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
-  - [cen-, to see, A, "past cenant → genant after a noun"]
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [anna-, to give, A, "3sg anna; object → soft"]
   - [calad, light, A, "object → galad"]
 ---
@@ -22,7 +22,7 @@ words:
 
 ## Radium
 
-Mi 1898, Marie Curie genant *radium* a *polonium*.
+Mi 1898, Marie Curie egin *radium* a *polonium*.
 
 ## Calad
 

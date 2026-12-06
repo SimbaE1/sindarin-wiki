@@ -14,7 +14,7 @@ facts:
 words:
   - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
   - [renia-, "to stray, wander; to sail", E, "past reniant; r unchanged after a noun"]
-  - [cen-, to see, A, "past cenant → genant after a noun"]
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [teitha-, to write, A, "past teithant → deithant after a noun"]
   - [parf, book, A, "object → barf"]
 ---
@@ -23,7 +23,7 @@ words:
 
 ## Galápagos
 
-Mi 1835, Darwin reniant na Galápagos. Mi Galápagos, Darwin genant laew [aewin](../aew/) a laew [levain](../levain/).
+Mi 1835, Darwin reniant na Galápagos. Mi Galápagos, Darwin egin laew [aewin](../aew/) a laew [levain](../levain/).
 
 ## Parf
 

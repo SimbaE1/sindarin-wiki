@@ -14,7 +14,7 @@ facts:
 words:
   - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
   - [teitha-, to write, A, "past teithant → deithant after a noun"]
-  - [cen-, to see, A, "past cenant → genant after a noun"]
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [agor, made, A, "3sg past of car-; object → soft"]
 ---
 
@@ -26,11 +26,11 @@ Mi în 1687, Isaac Newton deithant barf os [Lungthaes](../lungthaes/).
 
 ## Cordof
 
-Newton genant [gordof](../cordof/) i dhanna.
+Newton egin [gordof](../cordof/) i dhanna.
 
 ## Calad
 
-Newton genant grui bain mi galad, sui [eiliant](../eiliant/).
+Newton egin grui bain mi galad, sui [eiliant](../eiliant/).
 
 ## Tîrgaud
 

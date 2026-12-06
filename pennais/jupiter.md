@@ -12,6 +12,7 @@ facts:
   - [O Anor, "i randir levnui (5)"]
   - [Ithil, "Io, Europa, Ganymede, Callisto…"]
 words:
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [levnui, fifth, A, "after a noun: l unchanged"]
   - [fanu, "gas, vapour", N, ""]
   - [fanui, cloud, A, "+ caran → fanui garan"]
@@ -30,7 +31,7 @@ Mi Jupiter, fanui garan veleg: os 300 în.
 
 ## Ithil
 
-Os Jupiter, ithil Io, ithil Europa, ithil Ganymede a laew egil. [Galileo](../galileo/) genant Io ah Europa trî [dîrgaud](../tirgaud/).
+Os Jupiter, ithil Io, ithil Europa, ithil Ganymede a laew egil. [Galileo](../galileo/) egin Io ah Europa trî [dîrgaud](../tirgaud/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

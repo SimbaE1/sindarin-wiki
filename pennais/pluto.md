@@ -12,6 +12,7 @@ facts:
   - [O, "heleg a gond"]
   - [New Horizons, "2015"]
 words:
+  - [cen-, to see, A, "past egin (augment + vowel change, like men- → evin, PE17/93; not cenant)"]
   - [gond, stone, A, "a + soft → a 'ond"]
   - [esta-, to call, A, "ú- + soft → ú-estar"]
 ---
@@ -24,7 +25,7 @@ Pluto: heleg a 'ond.
 
 ## New Horizons
 
-Mi 2015, gaud menel (New Horizons) genant Pluto.
+Mi 2015, gaud menel (New Horizons) egin Pluto.
 
 ## Randir?
 
