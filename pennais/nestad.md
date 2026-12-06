@@ -19,7 +19,7 @@ words:
   - [lasta-, to listen, A, ""]
   - [paw, sickness, A, "pl. poe; object → baw"]
   - [lhaew, sick, A, ""]
-  - [athae, "medicine, healing herb", "?", ""]
+  - [athae, "healing herb, healing", A, "S. (element in athelas)"]
   - [salab, herb, A, "trî + soft → trî halab"]
   - [beria-, to protect, A, ""]
   - [beriad, "vaccine (lit. 'protecting')", C, "gerund of beria-; 'vaccine' sense coined here"]

@@ -12,7 +12,7 @@ facts:
   - [O, "ang, gond"]
 words:
   - [sigil, "dagger, knife", A, "pl. sigil; trî / object → higil"]
-  - [rista-, "to cut", "?", "pl. ristar; source unverified"]
+  - [rista-, "to cut", E, "ᴺS. from N. rhista-, vetted by HSD; pl. ristar"]
 ---
 
 **Sigil** (knife): [magol](../magol/) vîw.

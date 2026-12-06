@@ -15,7 +15,7 @@ words:
   - [linnas, music, N, "lind + -as"]
   - [maenas, "craft, art", A, ""]
   - [lhôn, sound, A, "pl. lhuin"]
-  - [glim, voice, "?", ""]
+  - [glim, voice, A, ""]
   - [gaud, "device, instrument", A, "pl. goed"]
   - [gwaith, "a people", A, "gwaith bân 'every people'"]
   - [orchal, high, A, ""]

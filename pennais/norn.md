@@ -16,7 +16,7 @@ words:
   - [perna-, to turn, N, "relative i berna"]
   - [drogol, cart, E, "Gnomish; i dhrogol"]
   - [noriod, "car (lit. 'run-device')", N, "Luinyelle"]
-  - [nui, before, "?", ""]
+  - [nui, before, E, ""]
   - [car-, to make, A, "past pl. agorer"]
 ---
 

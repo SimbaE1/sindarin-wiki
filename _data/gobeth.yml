@@ -337,9 +337,9 @@
   - sahara
   - saturn
 - sindarin: athae
-  english: medicine, healing herb
-  tag: '?'
-  note: ''
+  english: healing herb, healing
+  tag: A
+  note: S. (element in athelas)
   pages:
   - nestad
 - sindarin: athor
@@ -1156,6 +1156,7 @@
   - amar
   - buddha
   - caesar
+  - rhyn
 - sindarin: esta-
   english: to name, call
   tag: A
@@ -1499,7 +1500,7 @@
   - niw
 - sindarin: glim
   english: voice
-  tag: '?'
+  tag: A
   note: ''
   pages:
   - linnas
@@ -1660,12 +1661,6 @@
   - antarctica
   - pillor
   - thoron
-- sindarin: gwilwen
-  english: wild
-  tag: '?'
-  note: after noun → 'wilwen; tentative
-  pages:
-  - roch
 - sindarin: gwilwileth
   english: butterfly
   tag: A
@@ -2819,7 +2814,7 @@
   - noss
 - sindarin: nui
   english: before
-  tag: '?'
+  tag: E
   note: ''
   pages:
   - norn
@@ -3240,12 +3235,6 @@
   - hun
   - rhond
   - sereg
-- sindarin: rhyn
-  english: directions, regions (here)
-  tag: '?'
-  note: tentative plural of rhân 'region'
-  pages:
-  - rhyn
 - sindarin: rî
   english: crown
   tag: A
@@ -3278,8 +3267,8 @@
   - nen
 - sindarin: rista-
   english: to cut
-  tag: '?'
-  note: pl. ristar; source unverified
+  tag: E
+  note: ᴺS. from N. rhista-, vetted by HSD; pl. ristar
   pages:
   - sigil
 - sindarin: roch

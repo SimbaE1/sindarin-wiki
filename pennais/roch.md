@@ -28,7 +28,6 @@ words:
   - [mith, grey, A, ""]
   - [nim, white, A, ""]
   - [morn, black, A, "a + soft → a vorn"]
-  - [gwilwen, "wild", "?", "after noun → 'wilwen; tentative"]
 ---
 
 **Roch** lavan veleg a lint. Rych nerir lim, a vedir 'lae.
@@ -43,7 +42,7 @@ Roch guia os taphaen a leben în. Laew crui mi rych: baran, mith, nim a vorn.
 
 ## Rych mi Amar
 
-Hí, laew meneg meneg rych mi Amar. Rych 'wilwen guiar pen Edain.
+Hí, laew meneg meneg rych mi Amar. Laew rych guiar pen Edain.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -57,5 +56,5 @@ For a long time, horses have carried people. A rider: a person on a horse.
 A horse lives about twenty-five years. There are many colours among horses: brown, grey, white and black.
 
 ### Horses on Earth
-Now there are many thousand thousand horses on Earth. Wild horses live without people.
+Now there are many thousand thousand horses on Earth. Many horses live without people (wild).
 </details>
