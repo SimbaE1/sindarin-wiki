@@ -433,6 +433,7 @@
   - gwaew
   - gwimmaf
   - peru
+  - torchal
 - sindarin: beria-
   english: to protect
   tag: A
@@ -1784,6 +1785,7 @@
   - hal
   - och
   - sir
+  - torchal
 - sindarin: half
   english: seashell
   tag: A
@@ -2485,6 +2487,7 @@
   - och
   - orod
   - roch
+  - torchal
   - uil
 - sindarin: mae
   english: well
@@ -3987,6 +3990,12 @@
   pages:
   - noss
   - tor-thel
+- sindarin: torchal
+  english: shark, large predatory fish
+  tag: N
+  note: Gábor Lőrinczi; from taur 'mighty' + hâl 'fish'
+  pages:
+  - torchal
 - sindarin: toss
   english: bush, low tree
   tag: A
