@@ -408,6 +408,7 @@
   note: pl. beraid; i varad
   pages:
   - barad
+  - france
 - sindarin: baran
   english: brown
   tag: A
@@ -432,6 +433,7 @@
   - brazil
   - gwaew
   - gwimmaf
+  - hal
   - peru
   - torchal
 - sindarin: beria-
@@ -869,6 +871,7 @@
   - imlad
   - meleth
   - nigol
+  - rusc
 - sindarin: cuil
   english: life
   tag: A
@@ -2172,6 +2175,7 @@
   - brazil
   - canada
   - england
+  - france
   - gobem
   - lam
   - lind
@@ -3041,6 +3045,7 @@
   - alps
   - andes
   - brass
+  - france
   - japan
   - laer
   - lanthir
@@ -3360,6 +3365,7 @@
   - dyr
   - einstein
   - forodwaith
+  - fuji
   - hal
   - magellan
   - marco-polo
@@ -3993,8 +3999,9 @@
 - sindarin: torchal
   english: shark, large predatory fish
   tag: N
-  note: Gábor Lőrinczi; from taur 'mighty' + hâl 'fish'
+  note: Gábor Lőrinczi
   pages:
+  - hal
   - torchal
 - sindarin: toss
   english: bush, low tree

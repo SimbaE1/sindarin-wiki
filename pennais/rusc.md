@@ -13,9 +13,10 @@ facts:
 words:
   - [rusc, fox, A, "pl. rysc"]
   - [fara-, to hunt, A, "3sg fara"]
+  - [cuia-, to live, A, "after a subject → guia"]
 ---
 
-**Rusc** lavan vîw a lint. Crui dín caran.
+**Rusc** lavan vîw a lint. Crui dín [caran](../caran/).
 
 ## Cuil Rusc
 
@@ -25,14 +26,21 @@ Rusc fara levain vîw. Mi dhû, rusc fara.
 
 Hí, laew rysc guiar mi geraid.
 
+## Rusc mi Amar
+
+Rusc guia mi Europe, mi Asia a vi America.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**The fox** is a small and swift animal. Its colour is red.
+**The fox** is a small and swift animal. Its colour is [red](../caran/).
 
 ### The life of the fox
 A fox hunts small animals. At night, a fox hunts.
 
 ### Foxes and people
 Now many foxes live in cities.
+
+### Foxes in the world
+The fox lives in Europe, in Asia and in America.
 </details>
