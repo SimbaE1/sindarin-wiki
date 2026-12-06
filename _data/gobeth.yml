@@ -398,11 +398,12 @@
   - bas
   - bloss
 - sindarin: beleg
-  english: great
+  english: big, great
   tag: A
   note: after a noun → veleg
   pages:
   - gwaew
+  - gwimmaf
 - sindarin: beria-
   english: to protect
   tag: A
@@ -513,6 +514,7 @@
   - columbus
   - forodwaith
   - gaearon
+  - gwimmaf
   - magellan
   - odog-naid
   - phoenicia
@@ -1336,6 +1338,7 @@
   - cuil
   - finnel
   - galas
+  - glae
   - hen-child
   - ithil
 - sindarin: galadh
@@ -2697,8 +2700,9 @@
 - sindarin: nim
   english: white
   tag: A
-  note: ''
+  note: 'predicate: no mutation'
   pages:
+  - brass
   - crui
   - loth
   - roch

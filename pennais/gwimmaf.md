@@ -13,6 +13,8 @@ facts:
 words:
   - [gwimmaf, whale, N, "fan neologism (Eldamo): gwing + maf 'sheep of the waves'; i + soft → i 'wimmaf"]
   - [thuia-, to breathe, A, "th unchanged by soft mutation"]
+  - [beleg, "big, great", A, "predicate after a colon: no mutation"]
+  - [cair, ship, A, "sui + soft → sui gair"]
   - [gwelu, "air (as a substance)", E, "object → 'welu"]
 ---
 
@@ -22,6 +24,10 @@ words:
 
 Gwimmaf guia mi 'aear, ach [thuia](../thuiol/) 'welu.
 
+## Beleg
+
+Gwimmaf: beleg sui [gair](../cair/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +35,7 @@ Gwimmaf guia mi 'aear, ach [thuia](../thuiol/) 'welu.
 
 ### Breath
 A whale lives in the sea, but [breathes](../thuiol/) air.
+
+### Big
+A whale: big like a [ship](../cair/).
 </details>

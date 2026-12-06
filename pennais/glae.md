@@ -12,6 +12,7 @@ facts:
 words:
   - [glae, grass, A, "object / or + soft → 'lae"]
   - [calen, green, A, "after a noun → galen"]
+  - [gala-, to grow, A, "after a noun → 'ala"]
   - [mad-, to eat, A, "pl. medir → vedir after a noun"]
 ---
 
@@ -25,6 +26,10 @@ words:
 
 Mi [vinuial](../minuial/), [mîdh](../midh/) or 'lae.
 
+## Laew Dŷr
+
+Glae 'ala mi laew dŷr.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +40,7 @@ Mi [vinuial](../minuial/), [mîdh](../midh/) or 'lae.
 
 ### Dew
 In the [morning](../minuial/), [dew](../midh/) on the grass.
+
+### Many lands
+Grass grows in many lands.
 </details>
