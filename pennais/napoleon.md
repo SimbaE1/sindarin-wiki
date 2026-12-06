@@ -14,7 +14,6 @@ facts:
 words:
   - [aran, king, A, "pl. erain; predicate: no mutation"]
   - [dagor, battle, A, "[nd-]; starts the clause: no mutation"]
-  - [cuia-, to live, A, "past cuiant → guiant after a noun"]
   - [tol, island, A, "mi + soft → mi dol"]
 ---
 
@@ -30,7 +29,7 @@ Mi 1815, dagor Waterloo.
 
 ## Saint Helena
 
-Ab Waterloo, Napoleon guiant mi [dol](../tol/) *Saint Helena*.
+Ab Waterloo, Napoleon mi [dol](../tol/) *Saint Helena*.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -44,5 +43,5 @@ In 1804, Napoleon: king of France.
 In 1815, the battle of Waterloo.
 
 ### Saint Helena
-After Waterloo, Napoleon lived on the [island](../tol/) of *Saint Helena*.
+After Waterloo, Napoleon on the [island](../tol/) of *Saint Helena*.
 </details>

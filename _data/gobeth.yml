@@ -96,6 +96,7 @@
   - aglad
   - agladvalt
   - gwae
+  - gwaew
 - sindarin: agladvalt
   english: electricity (lit. 'lightning-force')
   tag: C
@@ -396,6 +397,12 @@
   pages:
   - bas
   - bloss
+- sindarin: beleg
+  english: great
+  tag: A
+  note: after a noun → veleg
+  pages:
+  - gwaew
 - sindarin: beria-
   english: to protect
   tag: A
@@ -804,7 +811,6 @@
   - columbus
   - imlad
   - meleth
-  - napoleon
 - sindarin: cuil
   english: life
   tag: A
@@ -1546,6 +1552,7 @@
   pages:
   - gaearon
   - gwae
+  - gwaew
   - orod
 - sindarin: gwael
   english: gull
@@ -1553,6 +1560,12 @@
   note: ''
   pages:
   - gwael
+- sindarin: gwaew
+  english: storm; blow
+  tag: A
+  note: S.; mi + soft → mi 'waew
+  pages:
+  - gwaew
 - sindarin: gwaith
   english: people, group
   tag: A
@@ -3229,8 +3242,9 @@
 - sindarin: ross
   english: rain
   tag: A
-  note: ''
+  note: 'r unchanged: a ross'
   pages:
+  - gwaew
   - nen
   - orod
   - ross
