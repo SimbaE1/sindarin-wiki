@@ -26,7 +26,7 @@ Mi Andes, [Inca](../inca/).
 
 ## Dŷr
 
-Mi Andes, [Peru](../peru/), Bolivia a Chile.
+Mi Andes, [Peru](../peru/), Bolivia, [Chile](../chile/) ah [Argentina](../argentina/).
 
 ## Aconcagua
 
@@ -41,7 +41,7 @@ Mi Andes, [Peru](../peru/), Bolivia a Chile.
 In the Andes, the [Inca](../inca/).
 
 ### Lands
-In the Andes, [Peru](../peru/), Bolivia and Chile.
+In the Andes, [Peru](../peru/), Bolivia, [Chile](../chile/) and [Argentina](../argentina/).
 
 ### Aconcagua
 The high [mountain](../orod/) in the Andes: Aconcagua.

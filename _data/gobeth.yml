@@ -200,6 +200,7 @@
   - andes
   - aur
   - barad
+  - chile
   - china
   - forodwaith
   - gwath
@@ -432,6 +433,7 @@
   tag: A
   note: after a noun → veleg
   pages:
+  - argentina
   - brazil
   - gwaew
   - gwimmaf
@@ -652,6 +654,7 @@
   pages:
   - alexander
   - annon
+  - argentina
   - babylon
   - bar
   - brazil
@@ -998,12 +1001,14 @@
   tag: A
   note: '[nd-]; predicate: no mutation'
   pages:
+  - argentina
   - australia
   - bas
   - brazil
   - cabor
   - calen
   - canada
+  - chile
   - cleopatra
   - dor-parch
   - dyr
@@ -1032,6 +1037,7 @@
   tag: C
   note: dôr [nd] + rinc; ab + soft → ab norrinc
   pages:
+  - chile
   - colosseum
   - dorrinc
   - japan
@@ -2196,8 +2202,10 @@
   tag: A
   note: 'predicate: no mutation'
   pages:
+  - argentina
   - brazil
   - canada
+  - chile
   - england
   - france
   - gobem
@@ -3082,6 +3090,7 @@
   - aglad
   - alps
   - andes
+  - argentina
   - brass
   - france
   - japan
@@ -3121,6 +3130,7 @@
   pages:
   - aeglir
   - andes
+  - argentina
   - carthage
   - fuji
   - galileo
@@ -3995,6 +4005,7 @@
   pages:
   - australia
   - aztec
+  - chile
   - greenland
   - iceland
   - napoleon

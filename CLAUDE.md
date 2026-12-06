@@ -4,7 +4,7 @@ A Jekyll site on GitHub Pages: a small encyclopedia written in Neo-Sindarin abou
 
 ## Writing an article
 
-0. **Check the topic is new**: `python3 scripts/check_duplicates.py` and `grep -h "^english:" pennais/*.md`.
+0. **Check the topic is new**: `python3 scripts/check_duplicates.py` and `grep -h "^english:" pennais/*.md`. Also search the Sindarin word and its plural, `grep -il "^title: \(neleg\|nelig\)" pennais/*.md`: an article may exist under the plural or a near-synonym (Teeth = *nelig*, Ears = *lhaw*). Both were duplicated once by mistake.
 1. **Pick the vocabulary first.** Look each concept up in this order and stop at the first hit:
    1. `_data/gobeth.yml` (words this wiki already uses; stay consistent)
    2. Eldamo Neo-Sindarin vocabulary: https://eldamo.org/content/vocabulary-indexes/vocabulary-words-ns.html
