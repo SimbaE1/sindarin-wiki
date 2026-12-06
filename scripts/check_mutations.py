@@ -123,7 +123,7 @@ for f in files:
                 print(f"{f}\to-soft\t{m.group(0)} (→ {base}?)")
         # Words that begin with h- in their own right soften to ch- (a hîn → a chîn, Rem a Chail).
         # Words that could be softened s- words (hîr < sîr, hing < sing) are skipped.
-        for m in re.finditer(r"(?<![\w'])(a|mi|na|or|trî|ab|pen|sui) \[?(h[\wâêîôûŷ']*)", line, re.I):
+        for m in re.finditer(r"(?<![\w'])(a|mi|na|or|trî|ab|pen|sui|" + VERBS[1:-1] + r") \[?(h[\wâêîôûŷ']*)", line, re.I):
             w = m.group(2).lower()
             if w in H_BASE and ('s' + w[1:] not in GOBETH or 's' + w[1:] in ('sui', 'sîn', 'sen')):
                 print(f"{f}\th-soft\t{m.group(0)} (→ ch{w[1:]})")

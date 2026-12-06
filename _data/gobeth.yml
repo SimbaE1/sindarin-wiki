@@ -121,6 +121,7 @@
   - leonardo
   - michelangelo
   - newton
+  - plato
   - renaissance
 - sindarin: agorer
   english: (they) made
@@ -1506,10 +1507,12 @@
 - sindarin: gelia-
   english: to learn
   tag: N
-  note: pl. geliar → 'eliar
+  note: past geliant → 'eliant after a noun
   pages:
+  - aristotle
   - lam
   - lhyg-iaur
+  - plato
 - sindarin: gell
   english: joy
   tag: A
@@ -2123,6 +2126,7 @@
   tag: A
   note: 'after a noun: vowel unchanged'
   pages:
+  - aristotle
   - buddha
   - confucius
   - craban
@@ -2132,6 +2136,7 @@
   - galileo
   - newton
   - partham-alexandria
+  - plato
   - socrates
 - sindarin: ithil
   english: moon; month
@@ -2773,6 +2778,7 @@
   tag: E
   note: pl. naid
   pages:
+  - aristotle
   - hunc
   - lungthaes
   - nen
@@ -3107,6 +3113,7 @@
   note: no mutation
   pages:
   - anor
+  - aristotle
   - magellan
   - reniad
   - socrates
@@ -3199,6 +3206,7 @@
   - morn
   - nim
   - partham-alexandria
+  - plato
   - shakespeare
   - socrates
   - teithad
@@ -3687,8 +3695,9 @@
 - sindarin: teitha-
   english: to write
   tag: A
-  note: past teithant
+  note: past teithant → deithant after a noun
   pages:
+  - aristotle
   - babylon
   - darwin
   - einstein
@@ -3696,6 +3705,7 @@
   - lam-gonodoed
   - lungthaes
   - newton
+  - plato
   - shakespeare
   - socrates
   - teithgaud
