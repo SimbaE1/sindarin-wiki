@@ -15,7 +15,7 @@ words:
   - [lung, heavy, A, "dae + soft → dae lung"]
 ---
 
-**Annabon** lavan dae veleg a dhae lung. Annabon guia mi Africa ah Asia.
+**Annabon** lavan dae veleg a dhae lung. Annabon guia mi Africa ah Asia. Mi [Kenya](../kenya/), annabon guia.
 
 ## Cuil Annabon
 
@@ -28,7 +28,7 @@ Annabon guia mi noss veleg. I emel dîr i chîn.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**The elephant** is a very great and very heavy animal. The elephant lives in Africa and Asia.
+**The elephant** is a very great and very heavy animal. The elephant lives in Africa and Asia. In [Kenya](../kenya/), the elephant lives.
 
 ### The life of the elephant
 An elephant eats grass, leaves and fruit. An elephant lives about 70 years.

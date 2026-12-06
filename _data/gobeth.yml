@@ -259,6 +259,7 @@
   - annabon-iaur
   - annabon
   - carthage
+  - kenya
 - sindarin: annon
   english: great door, gate
   tag: A
@@ -438,6 +439,8 @@
   - gwaew
   - gwimmaf
   - hal
+  - kenya
+  - nigeria
   - peru
   - torchal
 - sindarin: beria-
@@ -666,7 +669,9 @@
   - france
   - germany
   - italy
+  - kenya
   - naurorod
+  - nigeria
   - persia
   - peru
   - pompeii
@@ -1017,8 +1022,10 @@
   - france
   - germany
   - italy
+  - kenya
   - korea
   - mexico
+  - nigeria
   - peru
   - reniad-aewin
   - ross
@@ -2209,8 +2216,10 @@
   - england
   - france
   - gobem
+  - kenya
   - lam
   - lind
+  - nigeria
   - peru
   - rhond
 - sindarin: lam gonodoed
@@ -2264,6 +2273,7 @@
   tag: A
   note: pl. levain
   pages:
+  - kenya
   - levain
   - roch
   - teleg
@@ -3281,6 +3291,7 @@
   - edain
   - gonodaud
   - lam
+  - nigeria
   - rem-amar
   - thuiol
 - sindarin: pen
@@ -3614,6 +3625,7 @@
   - imlad
   - lunt
   - nen
+  - nigeria
   - nil
   - orod
   - rad
