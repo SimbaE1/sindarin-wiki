@@ -23,7 +23,7 @@ words:
   - [beria-, to protect, A, "a + soft → a veriar"]
 ---
 
-**Noss**: adar, emel a hîn. Ion ah iell: hîn. Tôr a thêl: hîn o adar ah emel.
+**Noss**: adar, emel a chîn. Ion ah iell: hîn. Tôr a thêl: hîn o adar ah emel.
 
 ## Noss ah Edain
 

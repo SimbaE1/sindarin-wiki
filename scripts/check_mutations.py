@@ -37,6 +37,11 @@ try:
 except Exception:
     GOBETH = set(re.findall(r"^- sindarin: (\S+?)-?$", open('_data/gobeth.yml').read(), re.M))
     GOBETH = {g.lower() for g in GOBETH}
+# h-initial base forms and their plurals (hên/hîn, hâl/hail, hû/hui, heleg, hîth ...).
+H_BASE = {g for g in GOBETH if g.startswith('h') and not g.startswith('hw')}
+for entry in open('_data/gobeth.yml', encoding='utf-8').read().split('\n- ')[1:]:
+    if re.match(r"sindarin: h", entry, re.I):
+        H_BASE.update(p.lower() for p in re.findall(r"pl\. (h[\wâêîôûŷ']+)", entry))
 NOT_VERBS = {'tathar', 'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
 BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
@@ -116,6 +121,12 @@ for f in files:
             base = {'g': 'c', 'b': 'p', 'd': 't'}[w[0]] + w[1:]
             if base in GOBETH and w not in GOBETH:
                 print(f"{f}\to-soft\t{m.group(0)} (→ {base}?)")
+        # Words that begin with h- in their own right soften to ch- (a hîn → a chîn, Rem a Chail).
+        # Words that could be softened s- words (hîr < sîr, hing < sing) are skipped.
+        for m in re.finditer(r"(?<![\w'])(a|mi|na|or|trî|ab|pen|sui) \[?(h[\wâêîôûŷ']*)", line, re.I):
+            w = m.group(2).lower()
+            if w in H_BASE and ('s' + w[1:] not in GOBETH or 's' + w[1:] in ('sui', 'sîn', 'sen')):
+                print(f"{f}\th-soft\t{m.group(0)} (→ ch{w[1:]})")
         # cuia- 'live' softens to guia; 'uia is a double mutation.
         for m in re.finditer(r"'uiar?\b", line):
             print(f"{f}\tcuia\t{m.group(0)} (cuia- → guia, not 'uia)")

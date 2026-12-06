@@ -17,7 +17,7 @@ words:
 
 **Rem** (net): nad i fara chail.
 
-## Rem a Hail
+## Rem a Chail
 
 Edain farar chail trî rem.
 

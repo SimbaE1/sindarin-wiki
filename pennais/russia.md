@@ -26,7 +26,7 @@ Mi forod Russia, Siberia. Mi [rhîw](../rhiw/), Siberia: dae ring.
 
 ## Loss
 
-Mi Siberia, [loss](../loss/) a [heleg](../loss/).
+Mi Siberia, [loss](../loss/) a [cheleg](../loss/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

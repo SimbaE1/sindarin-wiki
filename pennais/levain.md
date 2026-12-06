@@ -25,7 +25,7 @@ Galas gâr vath o calad Anor; levain vedir 'alas egor levain egil.
 
 ## Mi Nen, mi Nôr, mi Venel
 
-Hail guiar mi nen. Rych a hui guiar mi nôr. Aewin a nîw 'wilir mi venel.
+Hail guiar mi nen. Rych a chui guiar mi nôr. Aewin a nîw 'wilir mi venel.
 
 ## Levain ah Edain
 

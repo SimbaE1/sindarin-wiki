@@ -19,7 +19,7 @@ words:
 
 ## Hîth ah Aur
 
-Mi aur ring, hîth or ael a hîr. Anor ora i 'welu, a hîth fîr.
+Mi aur ring, hîth or ael a hîr. Anor ora i 'welu, a chîth fîr.
 
 ## Mi Chîth
 
