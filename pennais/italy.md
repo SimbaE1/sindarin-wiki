@@ -1,6 +1,6 @@
 ---
 layout: article
-title: Italy
+title: Italia
 english: Italy
 permalink: /pennais/italy/
 icon: "🇮🇹"
@@ -16,7 +16,7 @@ words:
   - [iaur, "old, ancient", A, ""]
 ---
 
-**Italy**: dôr mi Europe, na ['aear](../gaearon/).
+**Italia**: dôr mi Europe, na ['aear](../gaearon/).
 
 ## Rome
 
@@ -24,7 +24,7 @@ Caras veleg: [Rome](../rome/). Mi Rome, i [Colosseum](../colosseum/) iaur.
 
 ## Renaissance
 
-Mi Italy, i [Renaissance](../renaissance/).
+Mi Italia, i [Renaissance](../renaissance/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

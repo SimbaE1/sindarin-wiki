@@ -19,7 +19,7 @@ words:
   - [cuia-, to live, A, "pl. after a subject → guiar"]
 ---
 
-**Columbus**: adan o Italia.
+**Columbus**: adan o [Italia](../italy/).
 
 ## 1492
 
@@ -36,7 +36,7 @@ Mi America, Edain guiar o lû anann.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Columbus**: a man from Italy.
+**Columbus**: a man from [Italy](../italy/).
 
 ### 1492
 In 1492, Columbus travelled across the [sea](../gaearon/) from Spain to America.

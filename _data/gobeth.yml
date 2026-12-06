@@ -643,8 +643,10 @@
   - italy
   - naurorod
   - persia
+  - peru
   - pompeii
   - sir
+  - spain
   - sparta
   - tan
   - troy
@@ -968,9 +970,12 @@
   - germany
   - italy
   - korea
+  - mexico
+  - peru
   - reniad-aewin
   - ross
   - sahara
+  - spain
 - sindarin: doron
   english: oak
   tag: A
@@ -1313,10 +1318,11 @@
 - sindarin: forod
   english: north
   tag: A
-  note: na + soft → na forod
+  note: f unchanged by soft mutation
   pages:
   - aew
   - gil
+  - mexico
   - nil
   - rhyn
 - sindarin: forodtir
@@ -1917,6 +1923,7 @@
   - annabon-iaur
   - cair
   - italy
+  - mexico
 - sindarin: iavas
   english: autumn
   tag: A
@@ -2977,6 +2984,7 @@
   - inca
   - naeag
   - orod
+  - peru
 - sindarin: orod heleg
   english: iceberg (lit. 'mountain of ice')
   tag: C
@@ -3248,6 +3256,7 @@
   - phoenicia
   - rad-silk
   - reniad
+  - spain
 - sindarin: reniad
   english: voyage, wandering
   tag: C
