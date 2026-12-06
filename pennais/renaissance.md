@@ -21,11 +21,11 @@ words:
 
 ## Leonardo da Vinci
 
-Leonardo da Vinci: adan o maenas ah ist.
+[Leonardo da Vinci](../leonardo/): adan o maenas ah ist.
 
 ## Michelangelo
 
-Michelangelo agor *David* o gond.
+[Michelangelo](../michelangelo/) agor *David* o gond.
 
 ## Gutenberg
 
@@ -37,10 +37,10 @@ Os 1440, Gutenberg agor [deithgaud](../teithgaud/).
 **The Renaissance**: a time in [Italy](../italy/), from 1400. Many people of art.
 
 ### Leonardo da Vinci
-Leonardo da Vinci: a person of art and knowledge.
+[Leonardo da Vinci](../leonardo/): a person of art and knowledge.
 
 ### Michelangelo
-Michelangelo made *David* from stone.
+[Michelangelo](../michelangelo/) made *David* from stone.
 
 ### Gutenberg
 Around 1440, Gutenberg made the [printing press](../teithgaud/).
