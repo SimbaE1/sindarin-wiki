@@ -19,7 +19,7 @@ words:
   - [teitha-, to write, A, "past teithant → deithant after a noun"]
 ---
 
-**Wolfgang Amadeus Mozart** (1756–1791): adan o [linnas](../linnas/) mi Austria.
+**Wolfgang Amadeus Mozart** (1756–1791): adan o [linnas](../linnas/) mi [Austria](../austria/).
 
 ## Hên
 
@@ -32,7 +32,7 @@ Mi Vienna, Mozart deithant *The Magic Flute*.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Wolfgang Amadeus Mozart** (1756–1791): a person of [music](../linnas/) in Austria.
+**Wolfgang Amadeus Mozart** (1756–1791): a person of [music](../linnas/) in [Austria](../austria/).
 
 ### Child
 When Mozart was a child, Mozart wrote a [song](../lind/).
