@@ -26,7 +26,7 @@ words:
 
 ## Crui mi Sindarin
 
-Caran, malen, calen, luin, baran, mith, nim a vorn.
+[Caran](../caran/), [malen](../malen/), [calen](../calen/), [luin](../luin/), [baran](../baran/), [mith](../mith/), [nim](../nim/) a [vorn](../morn/).
 
 ## Crui mi Amar
 
@@ -42,7 +42,7 @@ Mi dhû, pen galad, ú-genif grui.
 **Colour** is a thing that we see in light. The light of the Sun: all colours.
 
 ### Colours in Sindarin
-Red, yellow, green, blue, brown, grey, white and black.
+[Red](../caran/), [yellow](../malen/), [green](../calen/), [blue](../luin/), [brown](../baran/), [grey](../mith/), [white](../nim/) and [black](../morn/).
 
 ### Colours on Earth
 The sky is blue. Plants are green. Blood is red. Snow is white. Gold is yellow.

@@ -408,8 +408,9 @@
 - sindarin: baran
   english: brown
   tag: A
-  note: pl. berain
+  note: 'pl. berain; predicate: no mutation'
   pages:
+  - baran
   - crui
   - draug
   - roch
@@ -507,6 +508,7 @@
   tag: A
   note: pl. bruig
   pages:
+  - baran
   - brog
   - taur
 - sindarin: cab-
@@ -826,6 +828,7 @@
   tag: E
   note: crui bain 'all colours'
   pages:
+  - baran
   - calad
   - calen
   - caran
@@ -833,6 +836,7 @@
   - eiliant
   - luin
   - malen
+  - mith
   - morn
   - nen
   - nim
@@ -1041,6 +1045,7 @@
   note: i + soft → i dhuin
   pages:
   - amazonas
+  - baran
   - nil
   - sir
 - sindarin: dúlin
@@ -1270,6 +1275,7 @@
   pages:
   - fanui
   - jupiter
+  - mith
 - sindarin: fara-
   english: to hunt
   tag: A
@@ -2332,6 +2338,7 @@
   note: pl. lynd
   pages:
   - lond
+  - mith
 - sindarin: lor-
   english: to sleep
   tag: E
@@ -2666,6 +2673,7 @@
   - draug
   - finnel
   - gwael
+  - mith
   - roch
 - sindarin: mîw
   english: tiny
@@ -3143,6 +3151,7 @@
   tag: A
   note: mi + soft → mi barf
   pages:
+  - baran
   - calen
   - caran
   - china
@@ -3153,6 +3162,7 @@
   - leonardo
   - luin
   - lungthaes
+  - mith
   - morn
   - nim
   - partham-alexandria
@@ -3629,6 +3639,7 @@
   tag: A
   note: 'o: no mutation'
   pages:
+  - baran
   - cair
   - dam
   - doron
