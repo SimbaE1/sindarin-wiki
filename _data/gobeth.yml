@@ -263,6 +263,7 @@
   pages:
   - annon
   - fend
+  - morn
 - sindarin: annûn
   english: sunset, west
   tag: A
@@ -577,6 +578,7 @@
   note: pl. celin; i galen 'the green' (chlorophyll)
   pages:
   - anorgared
+  - calen
   - crui
   - glae
   - lass
@@ -825,10 +827,13 @@
   note: crui bain 'all colours'
   pages:
   - calad
+  - calen
   - caran
   - crui
   - eiliant
   - luin
+  - malen
+  - morn
   - nen
   - nim
   - roch
@@ -972,6 +977,7 @@
   - bas
   - brazil
   - cabor
+  - calen
   - canada
   - cleopatra
   - dor-parch
@@ -1027,6 +1033,7 @@
   - calad
   - draug
   - feleg
+  - morn
   - pillor
 - sindarin: duin
   english: (great) river
@@ -2171,6 +2178,7 @@
   tag: A
   note: pl. lais
   pages:
+  - calen
   - galadh
   - lass
 - sindarin: lasta-
@@ -2506,6 +2514,7 @@
   - eirien
   - lass
   - loth
+  - malen
   - malt
 - sindarin: malt
   english: gold
@@ -2513,6 +2522,7 @@
   note: object after ú-dôg + soft → valt
   pages:
   - magnet
+  - malen
   - mali
   - malt
   - olympics
@@ -2683,6 +2693,7 @@
   - draug
   - fanui
   - menel
+  - morn
   - osp
   - paw-vorn
   - roch
@@ -3132,6 +3143,7 @@
   tag: A
   note: mi + soft → mi barf
   pages:
+  - calen
   - caran
   - china
   - confucius
@@ -3141,6 +3153,7 @@
   - leonardo
   - luin
   - lungthaes
+  - morn
   - nim
   - partham-alexandria
   - shakespeare
