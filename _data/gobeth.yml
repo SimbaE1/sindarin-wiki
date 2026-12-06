@@ -426,6 +426,7 @@
   tag: A
   note: after a noun → veleg
   pages:
+  - brazil
   - gwaew
   - gwimmaf
 - sindarin: beria-
@@ -643,6 +644,7 @@
   - annon
   - babylon
   - bar
+  - brazil
   - caras
   - carthage
   - constantinople
@@ -860,6 +862,7 @@
   - columbus
   - imlad
   - meleth
+  - nigol
 - sindarin: cuil
   english: life
   tag: A
@@ -1101,6 +1104,7 @@
   note: ''
   pages:
   - bas
+  - malen
 - sindarin: eiliant
   english: rainbow
   tag: A
@@ -1960,6 +1964,7 @@
   pages:
   - bas
   - eredh
+  - nigol
 - sindarin: iaur
   english: old, ancient
   tag: A
@@ -1979,6 +1984,7 @@
   - galadh
   - iavas
   - lui-in
+  - malen
 - sindarin: îdh
   english: rest, repose
   tag: A
@@ -2187,6 +2193,7 @@
   - calen
   - galadh
   - lass
+  - malen
 - sindarin: lasta-
   english: to listen, hear
   tag: A
@@ -2463,6 +2470,7 @@
   - hunc
   - hwand
   - naeag
+  - nigol
   - och
   - orod
   - roch

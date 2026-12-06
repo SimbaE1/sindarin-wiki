@@ -13,6 +13,9 @@ facts:
 words:
   - [nigol, "mouse, (lit.) small one", E, "ᴺS. [G.], adapted by Eldamo; n unchanged by soft mutation"]
   - [nab-, "to take, grab", E, "3sg nâb"]
+  - [cuia-, to live, A, "after a subject → guia"]
+  - [mad-, to eat, A, "3sg mâd → vâd after a subject"]
+  - [iau, "grain, corn", A, ""]
 ---
 
 **Nigol** (mouse): [lavan](../levain/) vîw.
@@ -25,6 +28,10 @@ words:
 
 [Muig](../muig/) nâb nigol.
 
+## Nigol mi Amar
+
+Nigol guia mi laew dŷr. Nigol vâd iau.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +42,7 @@ words:
 
 ### Cat
 A [cat](../muig/) catches a mouse.
+
+### Mice in the world
+The mouse lives in many lands. A mouse eats grain.
 </details>

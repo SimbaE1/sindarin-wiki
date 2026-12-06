@@ -13,6 +13,8 @@ facts:
 words:
   - [dôr, land, A, "[nd-]; predicate: no mutation"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
+  - [caras, city, A, "predicate: no mutation"]
+  - [beleg, great, A, "after a noun → veleg"]
 ---
 
 **Brazil**: dôr veleg mi America Charad.
@@ -25,6 +27,10 @@ Mi Brazil, [Amazonas](../amazonas/).
 
 Lam Brazil: Portuguese.
 
+## Caras
+
+[Caras](../caras/) veleg mi Brazil: São Paulo.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +41,7 @@ In Brazil, the [Amazon](../amazonas/).
 
 ### Language
 The language of Brazil: Portuguese.
+
+### City
+A great [city](../caras/) in Brazil: São Paulo.
 </details>
