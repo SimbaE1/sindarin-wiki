@@ -650,6 +650,7 @@
   - sparta
   - tan
   - troy
+  - turkey
 - sindarin: cared
   english: making
   tag: A
@@ -962,6 +963,7 @@
   - bas
   - brazil
   - cabor
+  - canada
   - dor-parch
   - dyr
   - edain
@@ -974,8 +976,10 @@
   - peru
   - reniad-aewin
   - ross
+  - russia
   - sahara
   - spain
+  - turkey
 - sindarin: doron
   english: oak
   tag: A
@@ -1325,6 +1329,7 @@
   - mexico
   - nil
   - rhyn
+  - russia
 - sindarin: forodtir
   english: compass (lit. 'north-watcher')
   tag: C
@@ -1787,6 +1792,7 @@
   pages:
   - antarctica
   - brog
+  - canada
   - gil-finnel
   - greenland
   - iceland
@@ -1924,6 +1930,7 @@
   - cair
   - italy
   - mexico
+  - turkey
 - sindarin: iavas
   english: autumn
   tag: A
@@ -2092,6 +2099,7 @@
   note: 'predicate: no mutation'
   pages:
   - brazil
+  - canada
   - england
   - gobem
   - lam
@@ -2291,6 +2299,7 @@
   - loss
   - lui-in
   - orod
+  - russia
 - sindarin: loth
   english: flower
   tag: A
@@ -3279,6 +3288,7 @@
   - lui-in
   - pess
   - rhiw
+  - russia
   - thon
 - sindarin: rhond
   english: body
@@ -3312,13 +3322,14 @@
 - sindarin: ring
   english: cold
   tag: A
-  note: ''
+  note: 'predicate: no mutation'
   pages:
   - antarctica
   - gond
   - lu-heleg
   - mercury
   - nen
+  - russia
 - sindarin: rista-
   english: to cut
   tag: E
