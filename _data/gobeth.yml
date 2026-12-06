@@ -2136,6 +2136,7 @@
   - darwin
   - einstein
   - galileo
+  - hippocrates
   - newton
   - partham-alexandria
   - plato
@@ -2888,8 +2889,9 @@
 - sindarin: nesta-
   english: to heal
   tag: A
-  note: pl. nestar
+  note: past nestant; n unchanged by soft mutation
   pages:
+  - hippocrates
   - nestad
   - penicillin
   - salab
@@ -2898,6 +2900,7 @@
   tag: A
   note: gerund of nesta-
   pages:
+  - hippocrates
   - nestad
 - sindarin: nigol
   english: mouse, (lit.) small one
@@ -3116,6 +3119,7 @@
   pages:
   - anor
   - aristotle
+  - hippocrates
   - magellan
   - reniad
   - socrates
@@ -3703,6 +3707,7 @@
   - babylon
   - darwin
   - einstein
+  - hippocrates
   - inca
   - lam-gonodoed
   - lungthaes

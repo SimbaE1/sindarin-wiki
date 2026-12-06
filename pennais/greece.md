@@ -25,7 +25,7 @@ words:
 
 ## Ist
 
-Edain Greece istar laew: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (ist bân), Pythagoras (gonoded), Hippocrates (nestad).
+Edain Greece istar laew: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (ist bân), Pythagoras (gonoded), [Hippocrates](../hippocrates/) (nestad).
 
 ## Tîw Greek
 
@@ -33,11 +33,11 @@ Edain Greece deithar mi dîw Greek. Tîw Latin delir o dîw Greek.
 
 ## Olympia
 
-Mi Olympia, Edain Greece nerir a vaethar.
+Mi Olympia, Edain Greece nerir a vaethar. Hí, Edain bain ennas mi [Olympics](../olympics/).
 
 ## Alexander
 
-[Alexander](../alexander/) o Macedon: aran Greece a Persia. Hí, Edain bain ennas mi [Olympics](../olympics/).
+[Alexander](../alexander/): aran Macedon a Persia.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -45,14 +45,14 @@ Mi Olympia, Edain Greece nerir a vaethar.
 **Ancient Greece**: a great people, about 2500 years before now. The great city: Athens.
 
 ### Knowledge
-The people of Greece knew much: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (all knowledge), Pythagoras (mathematics), Hippocrates (medicine).
+The people of Greece knew much: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (all knowledge), Pythagoras (mathematics), [Hippocrates](../hippocrates/) (medicine).
 
 ### Greek letters
 The people of Greece wrote in Greek letters. Latin letters come from Greek letters.
 
 ### Olympia
-At Olympia, the people of Greece ran and competed (fought).
+At Olympia, the people of Greece ran and competed (fought). Now all people are there at the [Olympics](../olympics/).
 
 ### Alexander
-[Alexander](../alexander/) of Macedon: king of Greece and Persia. Now all people are there at the [Olympics](../olympics/).
+[Alexander](../alexander/): king of Macedon and Persia.
 </details>
