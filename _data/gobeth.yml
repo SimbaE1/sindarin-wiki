@@ -110,8 +110,9 @@
 - sindarin: agor
   english: made (3sg past of car-)
   tag: A
-  note: object after it soft
+  note: 3sg past of car-; object → soft
   pages:
+  - alexander
   - beriad
   - caesar
   - constantinople
@@ -296,8 +297,9 @@
 - sindarin: aran
   english: king
   tag: A
-  note: pl. erain
+  note: 'predicate: no mutation'
   pages:
+  - alexander
   - aran
   - egypt
   - france
@@ -628,8 +630,9 @@
 - sindarin: caras
   english: city
   tag: A
-  note: pl. ceraid; mi + soft → mi geraid
+  note: object → garas
   pages:
+  - alexander
   - annon
   - babylon
   - bar
@@ -964,6 +967,7 @@
   - brazil
   - cabor
   - canada
+  - cleopatra
   - dor-parch
   - dyr
   - edain
@@ -2544,6 +2548,7 @@
   tag: A
   note: pl. mellyn
   pages:
+  - cleopatra
   - hu
   - levain
   - loth
@@ -3277,8 +3282,9 @@
 - sindarin: renia-
   english: to stray, wander; to sail
   tag: E
-  note: Amar renia 'Earth wanders'
+  note: past reniant
   pages:
+  - alexander
   - anor
   - ardh-mongol
   - caesar
@@ -3340,6 +3346,7 @@
   note: r unchanged by soft mutation
   pages:
   - aran
+  - cleopatra
   - niw
   - ri
 - sindarin: rinc
