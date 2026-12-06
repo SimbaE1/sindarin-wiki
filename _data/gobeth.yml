@@ -637,7 +637,10 @@
   - carthage
   - constantinople
   - edain
+  - england
   - france
+  - germany
+  - italy
   - naurorod
   - persia
   - pompeii
@@ -960,7 +963,10 @@
   - dor-parch
   - dyr
   - edain
+  - england
   - france
+  - germany
+  - italy
   - korea
   - reniad-aewin
   - ross
@@ -1910,6 +1916,7 @@
   - amar
   - annabon-iaur
   - cair
+  - italy
 - sindarin: iavas
   english: autumn
   tag: A
@@ -2078,6 +2085,7 @@
   note: 'predicate: no mutation'
   pages:
   - brazil
+  - england
   - gobem
   - lam
   - lind
@@ -2544,6 +2552,7 @@
   - ardh-mongol
   - bas
   - corf
+  - england
   - ithil
   - lam
   - mercury
@@ -3574,8 +3583,9 @@
 - sindarin: teithgaud
   english: printing press (lit. 'writing-device')
   tag: C
-  note: object → deithgaud
+  note: teitha- + gaud
   pages:
+  - germany
   - renaissance
   - teithgaud
 - sindarin: teleg
