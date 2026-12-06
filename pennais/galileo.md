@@ -19,7 +19,7 @@ words:
   - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
-**Galileo Galilei** (1564–1642): adan istui mi Italia.
+**Galileo Galilei** (1564–1642): adan istui mi [Italia](../italy/).
 
 ## Tîrgaud
 
@@ -40,7 +40,7 @@ Sui Galileo, Amar renia os [Anor](../anor/).
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Galileo Galilei** (1564–1642): a learned person in Italy.
+**Galileo Galilei** (1564–1642): a learned person in [Italy](../italy/).
 
 ### The telescope
 In 1609, Galileo made a [telescope](../tirgaud/).

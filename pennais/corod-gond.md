@@ -17,7 +17,7 @@ words:
   - [aur and, "long day (midsummer)", A, ""]
 ---
 
-**Corod Gond** (Stonehenge): corod o gond mi England.
+**Corod Gond** (Stonehenge): corod o gond mi [England](../england/).
 
 ## Iaur
 
@@ -34,7 +34,7 @@ Hí, ú-istof i nad bân o Corod Gond.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Stonehenge**: a circle of stone in England.
+**Stonehenge**: a circle of stone in [England](../england/).
 
 ### Ancient
 People built the circle about 5000 years before now.

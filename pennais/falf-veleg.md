@@ -25,7 +25,7 @@ Falf veleg dôl ir i nôr nuin i 'aear renia.
 
 ## Falf Veleg mi Amar
 
-Mi 2004, falf veleg dôl na Asia. Mi 2011, falf veleg dôl na Japan.
+Mi 2004, falf veleg dôl na Asia. Mi 2011, falf veleg dôl na [Japan](../japan/).
 
 ## Edain a Falf Veleg
 
@@ -40,7 +40,7 @@ Ir falf veleg dôl, Edain nerir na amon.
 A tsunami comes when the land under the sea moves (wanders).
 
 ### Tsunamis on Earth
-In 2004, a tsunami came to Asia. In 2011, a tsunami came to Japan.
+In 2004, a tsunami came to Asia. In 2011, a tsunami came to [Japan](../japan/).
 
 ### People and tsunamis
 When a tsunami comes, people run to a hill.

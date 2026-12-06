@@ -18,7 +18,7 @@ words:
   - [bâr, house, A, "[mb-]: a + soft → a mair (pl.)"]
 ---
 
-**Pompeii**: caras iaur [Rome](../rome/) mi Italia.
+**Pompeii**: caras iaur [Rome](../rome/) mi [Italia](../italy/).
 
 ## Vesuvius
 
@@ -31,7 +31,7 @@ Hí, Edain genir i garas, a mair a raid.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Pompeii**: an ancient city of [Rome](../rome/) in Italy.
+**Pompeii**: an ancient city of [Rome](../rome/) in [Italy](../italy/).
 
 ### Vesuvius
 In the year 79, the ash of Vesuvius covered the city. (See [volcano](../naurorod/).)

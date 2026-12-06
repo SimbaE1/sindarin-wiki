@@ -18,7 +18,7 @@ words:
   - [calad, light, A, "object → galad"]
 ---
 
-**Marie Curie** (1867–1934): adan istui o Poland, mi France.
+**Marie Curie** (1867–1934): adan istui o Poland, mi [France](../france/).
 
 ## Radium
 
@@ -31,7 +31,7 @@ Mi 1898, Marie Curie genant *radium* a *polonium*.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Marie Curie** (1867–1934): a learned person (a woman) from Poland, in France.
+**Marie Curie** (1867–1934): a learned person (a woman) from Poland, in [France](../france/).
 
 ### Radium
 In 1898, Marie Curie saw (discovered) *radium* and *polonium*.

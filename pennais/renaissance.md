@@ -17,7 +17,7 @@ words:
   - [teithgaud, "printing press", C, "object → deithgaud"]
 ---
 
-**Renaissance**: lû mi Italia, o 1400. Laew Edain o maenas.
+**Renaissance**: lû mi [Italia](../italy/), o 1400. Laew Edain o maenas.
 
 ## Leonardo da Vinci
 
@@ -34,7 +34,7 @@ Os 1440, Gutenberg agor [deithgaud](../teithgaud/).
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**The Renaissance**: a time in Italy, from 1400. Many people of art.
+**The Renaissance**: a time in [Italy](../italy/), from 1400. Many people of art.
 
 ### Leonardo da Vinci
 Leonardo da Vinci: a person of art and knowledge.

@@ -17,7 +17,7 @@ words:
   - [dín, "his, her, its", A, "after its noun"]
 ---
 
-**Marco Polo** (1254–1324): adan mi Italia.
+**Marco Polo** (1254–1324): adan mi [Italia](../italy/).
 
 ## Reniad
 
@@ -34,7 +34,7 @@ Parf Marco Polo: i [reniad](../reniad/) dín.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Marco Polo** (1254–1324): a person in Italy.
+**Marco Polo** (1254–1324): a person in [Italy](../italy/).
 
 ### The voyage
 In 1271, Marco Polo travelled from Italy to [China](../china/).

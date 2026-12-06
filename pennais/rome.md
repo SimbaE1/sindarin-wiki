@@ -21,7 +21,7 @@ words:
 
 ## Caras Rome
 
-Rome caras veleg mi Italy. Mi Rome, os 1 000 000 Edain.
+Rome caras veleg mi [Italy](../italy/). Mi Rome, os 1 000 000 Edain.
 
 ## Râd Rome
 
@@ -41,7 +41,7 @@ Hí, laew lem teithannen mi dîw Latin.
 **Ancient Rome**: a great city and people, about 2000 years before now.
 
 ### The city of Rome
-Rome is a great city in Italy. In Rome there were about 1,000,000 people.
+Rome is a great city in [Italy](../italy/). In Rome there were about 1,000,000 people.
 
 ### The roads of Rome
 The people of Rome made many roads of stone: about 80,000 km.

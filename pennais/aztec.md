@@ -19,7 +19,7 @@ words:
   - [danna-, to fall, A, "→ dhanna after a subject"]
 ---
 
-**Aztec**: gwaith iaur mi Mexico.
+**Aztec**: gwaith iaur mi [Mexico](../mexico/).
 
 ## Tenochtitlan
 
@@ -27,16 +27,16 @@ Tenochtitlan: [caras](../caras/) veleg or [dol](../tol/) mi [ael](../ael/).
 
 ## Spain
 
-Mi 1521, Edain o Spain delir, a Tenochtitlan dhanna.
+Mi 1521, Edain o [Spain](../spain/) delir, a Tenochtitlan dhanna.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**The Aztecs**: an ancient people in Mexico.
+**The Aztecs**: an ancient people in [Mexico](../mexico/).
 
 ### Tenochtitlan
 Tenochtitlan: a great [city](../caras/) on an [island](../tol/) in a [lake](../ael/).
 
 ### Spain
-In 1521, people from Spain come, and Tenochtitlan falls.
+In 1521, people from [Spain](../spain/) come, and Tenochtitlan falls.
 </details>

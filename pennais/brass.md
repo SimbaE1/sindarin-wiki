@@ -29,7 +29,7 @@ Na ['aear](../gaearon/), brass.
 
 ## Dover
 
-Mi England, brass Dover: nim.
+Mi [England](../england/), brass Dover: nim.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -43,5 +43,5 @@ By the [sea](../gaearon/), a cliff.
 [Birds](../aew/) live on a cliff.
 
 ### Dover
-In England, the cliff of Dover: white.
+In [England](../england/), the cliff of Dover: white.
 </details>

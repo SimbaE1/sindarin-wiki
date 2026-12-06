@@ -23,7 +23,7 @@ words:
 
 ## 1492
 
-Mi 1492, Columbus reniant trî ['aear](../gaearon/) o Spain na America.
+Mi 1492, Columbus reniant trî ['aear](../gaearon/) o [Spain](../spain/) na America.
 
 ## Cîr
 
@@ -39,7 +39,7 @@ Mi America, Edain guiar o lû anann.
 **Columbus**: a man from [Italy](../italy/).
 
 ### 1492
-In 1492, Columbus travelled across the [sea](../gaearon/) from Spain to America.
+In 1492, Columbus travelled across the [sea](../gaearon/) from [Spain](../spain/) to America.
 
 ### Ships
 Three [ships](../cair/): Niña, Pinta, Santa María.

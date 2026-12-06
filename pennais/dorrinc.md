@@ -29,7 +29,7 @@ Dorrinc nuin i 'aear anna [falf veleg](../falf-veleg/).
 
 ## Dorrinc mi Amar
 
-Japan: dôr dorrinc. Mi 1960, dorrinc veleg mi Chile.
+[Japan](../japan/): dôr dorrinc. Mi 1960, dorrinc veleg mi Chile.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -43,5 +43,5 @@ The Earth is of many great parts. The parts move very little.
 An earthquake under the sea gives a [tsunami](../falf-veleg/).
 
 ### Earthquakes on Earth
-Japan: a land of earthquakes. In 1960, there was a great earthquake in Chile.
+[Japan](../japan/): a land of earthquakes. In 1960, there was a great earthquake in Chile.
 </details>

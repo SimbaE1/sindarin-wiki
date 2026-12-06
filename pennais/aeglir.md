@@ -22,7 +22,7 @@ words:
 
 ## Aeglir mi Amar
 
-Himalaya, mi Asia: i aeglir orchal. Andes, mi America Charad: i aeglir and. Alps, mi Europe.
+Himalaya, mi Asia: i aeglir orchal. [Andes](../andes/), mi America Charad: i aeglir and. [Alps](../alps/), mi Europe.
 
 ## Everest
 
@@ -38,7 +38,7 @@ Aeglir 'ala lû anann: laew meneg în.
 **A mountain range**: many mountains in a long line (road).
 
 ### Mountain ranges on Earth
-The Himalaya, in Asia: the high range. The Andes, in South America: the long range. The Alps, in Europe.
+The Himalaya, in Asia: the high range. The [Andes](../andes/), in South America: the long range. The [Alps](../alps/), in Europe.
 
 ### Everest
 In the Himalaya, Everest: the high [mountain](../orod/) on Earth (8849 m). In 1953, Edmund Hillary and Tenzing Norgay: the first people on Everest.

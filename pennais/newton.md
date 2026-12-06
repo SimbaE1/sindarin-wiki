@@ -18,7 +18,7 @@ words:
   - [agor, made, A, "3sg past of car-; object → soft"]
 ---
 
-**Isaac Newton** (1643–1727): adan istui mi England.
+**Isaac Newton** (1643–1727): adan istui mi [England](../england/).
 
 ## Lungthaes
 
@@ -39,7 +39,7 @@ Newton agor [dîrgaud](../tirgaud/) vîw.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Isaac Newton** (1643–1727): a learned person in England.
+**Isaac Newton** (1643–1727): a learned person in [England](../england/).
 
 ### Gravity
 In the year 1687, Isaac Newton wrote a book about [gravity](../lungthaes/).

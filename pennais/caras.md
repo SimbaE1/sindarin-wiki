@@ -21,7 +21,7 @@ words:
 
 ## Ceraid Iaur
 
-Ceraid vinui 'alar os 6000 în nui hí, mi Mesopotamia.
+Ceraid vinui 'alar os 6000 în nui hí, mi [Mesopotamia](../mesopotamia/).
 
 ## Ceraid Hí
 
@@ -33,7 +33,7 @@ Caras veleg mi Amar: Tokyo. Hí, perin Edain guiar mi geraid.
 **A city**: many houses and many people.
 
 ### Old cities
-The first cities grew about 6000 years before now, in Mesopotamia.
+The first cities grew about 6000 years before now, in [Mesopotamia](../mesopotamia/).
 
 ### Cities now
 The great city on Earth: Tokyo. Now half of people live in cities.

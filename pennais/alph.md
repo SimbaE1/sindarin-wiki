@@ -25,7 +25,7 @@ Eilph vedir 'alas mi nen. Mi rhîw, laew eilph reniar na charad.
 
 ## Eilph Vyrn
 
-Mi Australia, eilph vyrn.
+Mi [Australia](../australia/), eilph vyrn.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -36,5 +36,5 @@ Mi Australia, eilph vyrn.
 Swans eat plants in the water. In winter, many swans travel to the south.
 
 ### Black swans
-In Australia, swans are black.
+In [Australia](../australia/), swans are black.
 </details>

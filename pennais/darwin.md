@@ -19,7 +19,7 @@ words:
   - [parf, book, A, "object → barf"]
 ---
 
-**Charles Darwin** (1809–1882): adan istui mi England.
+**Charles Darwin** (1809–1882): adan istui mi [England](../england/).
 
 ## Galápagos
 
@@ -32,7 +32,7 @@ Mi 1859, Darwin deithant barf os levain (*On the Origin of Species*).
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Charles Darwin** (1809–1882): a learned man in England.
+**Charles Darwin** (1809–1882): a learned man in [England](../england/).
 
 ### Galápagos
 In 1835, Darwin sailed to the Galápagos. In the Galápagos, Darwin saw many [birds](../aew/) and many [animals](../levain/).

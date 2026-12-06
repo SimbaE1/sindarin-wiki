@@ -22,7 +22,7 @@ words:
 
 ## Os Amar
 
-Mi 1519, Magellan reniant o Spain, os [Amar](../amar/).
+Mi 1519, Magellan reniant o [Spain](../spain/), os [Amar](../amar/).
 
 ## Magellan Fîr
 
@@ -38,7 +38,7 @@ Mi 1522, i [gair](../cair/) Victoria reniant os Amar: i gair vinui.
 **Magellan**: a man from Portugal.
 
 ### Around the Earth
-In 1519, Magellan travelled from Spain, around the [Earth](../amar/).
+In 1519, Magellan travelled from [Spain](../spain/), around the [Earth](../amar/).
 
 ### Magellan dies
 In 1521, Magellan dies in the Philippines.

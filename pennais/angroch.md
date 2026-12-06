@@ -27,7 +27,7 @@ words:
 
 ## Angroch Vinui
 
-Mi 1825, angroch vinui mi England. Angroch vinui: gaud *steam*, o [naur](../naur/) a nen.
+Mi 1825, angroch vinui mi [England](../england/). Angroch vinui: gaud *steam*, o [naur](../naur/) a nen.
 
 ## Lû Goed
 
@@ -42,7 +42,7 @@ Ab angroch, Edain a naid reniar lim. Angroch: gaud o [Lû Goed](../lu-goed/).
 *Angroch*: [iron](../ang/) and [horse](../roch/). In English, *iron horse*.
 
 ### The first train
-In 1825, the first train in England. The first train: a steam engine, of [fire](../naur/) and water.
+In 1825, the first train in [England](../england/). The first train: a steam engine, of [fire](../naur/) and water.
 
 ### The Industrial Revolution
 After the train, people and things travel fast. The train: a device of the [Industrial Revolution](../lu-goed/).

@@ -20,11 +20,11 @@ words:
 
 ## Tyl mi 'Aear
 
-Laew tyl mi 'aear. Tol veleg mi Amar: Greenland.
+Laew tyl mi 'aear. Tol veleg mi Amar: [Greenland](../greenland/).
 
 ## Tyl o Naurorod
 
-Laew tyl 'alar o naurorod: Hawaii ah Iceland.
+Laew tyl 'alar o naurorod: Hawaii ah [Iceland](../iceland/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -32,8 +32,8 @@ Laew tyl 'alar o naurorod: Hawaii ah Iceland.
 **An island** is land, and water around the land.
 
 ### Islands in the sea
-There are many islands in the sea. The great island on Earth: Greenland.
+There are many islands in the sea. The great island on Earth: [Greenland](../greenland/).
 
 ### Islands from volcanoes
-Many islands grow from volcanoes: Hawaii and Iceland.
+Many islands grow from volcanoes: Hawaii and [Iceland](../iceland/).
 </details>

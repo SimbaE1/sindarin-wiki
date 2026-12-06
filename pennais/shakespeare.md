@@ -18,7 +18,7 @@ words:
   - [parf, book, A, "predicate: no mutation"]
 ---
 
-**William Shakespeare** (1564–1616): adan o England. Shakespeare deithant mi Ingles.
+**William Shakespeare** (1564–1616): adan o [England](../england/). Shakespeare deithant mi Ingles.
 
 ## Lind
 
@@ -31,7 +31,7 @@ Shakespeare deithant laew [lind](../lind/).
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**William Shakespeare** (1564–1616): a person (a man) from England. Shakespeare wrote in English.
+**William Shakespeare** (1564–1616): a person (a man) from [England](../england/). Shakespeare wrote in English.
 
 ### Songs
 Shakespeare wrote many [songs](../lind/) (poems).

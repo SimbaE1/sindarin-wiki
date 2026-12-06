@@ -20,7 +20,7 @@ words:
 
 ## Dôr Barch mi Amar
 
-Sahara, mi Africa, i nôr barch veleg. Ennas, ast a 'ond.
+[Sahara](../sahara/), mi Africa, i nôr barch veleg. Ennas, ast a 'ond.
 
 ## Cuil
 
@@ -32,7 +32,7 @@ Mi nôr barch, cuil dae vîw: lhŷg a 'alas tharn.
 **A desert** ("dry land"): land without rain.
 
 ### Deserts on Earth
-The Sahara, in Africa, is the great desert. There: sand and stone.
+The [Sahara](../sahara/), in Africa, is the great desert. There: sand and stone.
 
 ### Life
 In a desert, there is very little life: snakes and hard plants.

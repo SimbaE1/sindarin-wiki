@@ -26,7 +26,7 @@ Carthage: caras na 'aear, sui [Rome](../rome/).
 
 ## Hannibal
 
-Hannibal reniant o Spain na Italia trî [eryd](../orod/) Alps, ah [annabon](../annabon/).
+Hannibal reniant o [Spain](../spain/) na [Italia](../italy/) trî [eryd](../orod/) [Alps](../alps/), ah [annabon](../annabon/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -37,5 +37,5 @@ Hannibal reniant o Spain na Italia trî [eryd](../orod/) Alps, ah [annabon](../a
 Carthage: a city by the sea, like [Rome](../rome/).
 
 ### Hannibal
-Hannibal travelled from Spain to Italy through the [mountains](../orod/) of the Alps, and (with) the [elephant](../annabon/).
+Hannibal travelled from [Spain](../spain/) to [Italy](../italy/) through the [mountains](../orod/) of the [Alps](../alps/), and (with) the [elephant](../annabon/).
 </details>

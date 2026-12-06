@@ -17,7 +17,7 @@ words:
   - [tol, island, A, "mi + soft → mi dol"]
 ---
 
-**Napoleon Bonaparte** (1769–1821): [aran](../aran/) (Emperor) o France.
+**Napoleon Bonaparte** (1769–1821): [aran](../aran/) (Emperor) o [France](../france/).
 
 ## 1804
 
@@ -34,7 +34,7 @@ Ab Waterloo, Napoleon mi [dol](../tol/) *Saint Helena*.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Napoleon Bonaparte** (1769–1821): [king](../aran/) (Emperor) of France.
+**Napoleon Bonaparte** (1769–1821): [king](../aran/) (Emperor) of [France](../france/).
 
 ### 1804
 In 1804, Napoleon: king of France.

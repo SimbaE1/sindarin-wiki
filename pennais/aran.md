@@ -24,7 +24,7 @@ Mi lû iaur, laew erain: mi [Egypt](../egypt/), mi [Persia](../persia/), mi [Mal
 
 ## Rîn
 
-Cleopatra: rîn mi Egypt. Elizabeth I: rîn mi England.
+[Cleopatra](../cleopatra/): rîn mi Egypt. Elizabeth I: rîn mi [England](../england/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -35,5 +35,5 @@ Cleopatra: rîn mi Egypt. Elizabeth I: rîn mi England.
 In the old time, many kings: in [Egypt](../egypt/), in [Persia](../persia/), in [Mali](../mali/).
 
 ### Queen
-Cleopatra: queen in Egypt. Elizabeth I: queen in England.
+[Cleopatra](../cleopatra/): queen in Egypt. Elizabeth I: queen in [England](../england/).
 </details>

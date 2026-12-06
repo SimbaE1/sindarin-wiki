@@ -18,7 +18,7 @@ words:
   - [osp, smoke, A, ""]
 ---
 
-**Lû Goed** (Industrial Revolution): lû mi England, o 1760.
+**Lû Goed** (Industrial Revolution): lû mi [England](../england/), o 1760.
 
 ## Goed
 
@@ -35,7 +35,7 @@ Mi [geraid](../caras/), [osp](../osp/) veleg.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**The Industrial Revolution** ("time of machines"): a time in England, from 1760.
+**The Industrial Revolution** ("time of machines"): a time in [England](../england/), from 1760.
 
 ### Machines
 People make things with machines, not by [hand](../mab/).

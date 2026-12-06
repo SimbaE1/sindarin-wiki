@@ -21,7 +21,7 @@ words:
 
 ## Gutenberg
 
-Os 1440, Gutenberg agor deithgaud mi Germany.
+Os 1440, Gutenberg agor deithgaud mi [Germany](../germany/).
 
 ## Tîw o Tinc
 
@@ -37,7 +37,7 @@ Ab deithgaud, laew meneg perf. Laew Edain istar teithad.
 **The printing press** ("writing-device"): a device that writes many books.
 
 ### Gutenberg
-Around 1440, Gutenberg made a printing press in Germany.
+Around 1440, Gutenberg made a printing press in [Germany](../germany/).
 
 ### Letters of metal
 In a printing press, there are letters of metal.

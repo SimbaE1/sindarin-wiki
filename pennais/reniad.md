@@ -21,11 +21,11 @@ words:
 
 ## Columbus
 
-Mi 1492, Columbus renia or 'aear na America.
+Mi 1492, [Columbus](../columbus/) renia or 'aear na America.
 
 ## Magellan
 
-Mi 1519–1522, cair Magellan renia os Amar bân.
+Mi 1519–1522, cair [Magellan](../magellan/) renia os Amar bân.
 
 ## Ab Reniad
 
@@ -37,10 +37,10 @@ Ab reniad Magellan, Edain istar Amar bân.
 **The Age of Exploration**: a time when the people of Europe sailed over the great sea, about 500 years before now.
 
 ### Columbus
-In 1492, Columbus sailed over the sea to America.
+In 1492, [Columbus](../columbus/) sailed over the sea to America.
 
 ### Magellan
-In 1519–1522, Magellan's ship sailed around the whole Earth.
+In 1519–1522, [Magellan](../magellan/)'s ship sailed around the whole Earth.
 
 ### After the voyage
 After Magellan's voyage, people knew the whole Earth.
