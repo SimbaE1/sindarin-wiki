@@ -1282,6 +1282,12 @@
   note: ''
   pages:
   - lui-in
+- sindarin: flâd
+  english: skin
+  tag: A
+  note: S. (Eldamo); f unchanged by soft mutation
+  pages:
+  - flad
 - sindarin: forod
   english: north
   tag: A
@@ -1502,6 +1508,12 @@
   note: Fiona Jallings
   pages:
   - loss
+- sindarin: gobem
+  english: mouth
+  tag: N
+  note: fan neologism (Eldamo), from ᴺS. pemp 'lip'; mi / trî + soft → 'obem
+  pages:
+  - gobem
 - sindarin: gobeth
   english: dictionary, word list
   tag: N
@@ -2042,6 +2054,7 @@
   tag: A
   note: pl. lem
   pages:
+  - gobem
   - lam
   - lind
   - rhond
@@ -2338,6 +2351,7 @@
   - aras
   - gach
   - glae
+  - gobem
   - hunc
   - hwand
   - naeag
@@ -3338,6 +3352,7 @@
   note: mi + soft → mi hereg
   pages:
   - ang
+  - flad
   - hun
   - sereg
 - sindarin: sigil
@@ -3412,6 +3427,7 @@
   note: before the noun (house choice)
   pages:
   - ranc
+  - teleg
 - sindarin: tadui
   english: second
   tag: A
@@ -3426,6 +3442,7 @@
   - lhug
   - rhond
   - tal
+  - teleg
 - sindarin: talion
   english: strong
   tag: A
@@ -3518,6 +3535,12 @@
   pages:
   - renaissance
   - teithgaud
+- sindarin: teleg
+  english: leg
+  tag: N
+  note: Elaran; pl. telig (regular); na + soft → na deleg
+  pages:
+  - teleg
 - sindarin: têw
   english: letter, sign
   tag: A
