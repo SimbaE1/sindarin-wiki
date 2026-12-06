@@ -1325,6 +1325,7 @@
   note: ᴺS. [G.], kept by Eldamo; object / i → 'ach
   pages:
   - gach
+  - thim
 - sindarin: gaear
   english: sea
   tag: A
@@ -2650,6 +2651,7 @@
   note: Gábor Lőrinczi (VQP), from ✶najak-; n unchanged by soft mutation
   pages:
   - naeag
+  - thim
 - sindarin: naeth
   english: woe, grief
   tag: A
@@ -3193,7 +3195,7 @@
 - sindarin: rem
   english: net, mesh
   tag: A
-  note: Noldorin
+  note: S. (Remmirath, LotR)
   pages:
   - gonodaud
   - rem-amar
@@ -3638,6 +3640,12 @@
   pages:
   - linnas
   - lui-in
+- sindarin: thim
+  english: milk (after separation)
+  tag: E
+  note: ᴺS. [G.], kept by Eldamo; th unchanged by soft mutation
+  pages:
+  - thim
 - sindarin: thôn
   english: pine
   tag: A
@@ -3876,6 +3884,7 @@
   tag: A
   note: pl. ylf
   pages:
+  - thim
   - ylf
 - sindarin: ylin
   english: liquid

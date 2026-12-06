@@ -25,7 +25,7 @@ words:
   - [hest, "command, instruction", C, "from hesta- 'command' (N); pl. hist"]
   - [cenedril, "mirror; screen", C, "attested 'mirror'; 'screen' sense coined here"]
   - [mâb, hand, A, "mi + soft → mi vâb"]
-  - [rem, "net, mesh", A, "Noldorin"]
+  - [rem, "net, mesh", A, "S. (Remmirath, LotR)"]
   - [Rem Amar, "the Internet (lit. 'Earth-net')", C, ""]
   - [ped-, "to say, speak", A, "3sg pêd → bêd"]
 ---

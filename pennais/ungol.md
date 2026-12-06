@@ -13,7 +13,7 @@ facts:
 words:
   - [ungol, spider, A, "vowel: no mutation; Eldamo's recommended word"]
   - [lhing, "spider's web, cobweb", E, "ᴺS. from N. lhing; Eldamo: use only for 'web'"]
-  - [rem, "net, mesh", A, ""]
+  - [rem, "net, mesh", A, "S. (Remmirath, LotR)"]
   - [nab-, "to take, grab", E, "3sg nâb"]
 ---
 

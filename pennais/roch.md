@@ -22,7 +22,7 @@ words:
   - [glae, grass, A, "→ 'lae (soft)"]
   - [col-, "to carry, bear", A, "pl. celir → gelir"]
   - [anann, long (time), A, ""]
-  - [rochben, rider, A, "Noldorin; roch + pen"]
+  - [rochben, rider, A, "S. (WJ/376); roch + pen; pl. rochbin"]
   - [crui, colour, E, ""]
   - [baran, brown, A, ""]
   - [mith, grey, A, ""]
