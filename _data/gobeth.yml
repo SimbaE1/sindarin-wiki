@@ -318,6 +318,7 @@
   - dor-parch
   - loth
   - niw
+  - sahara
   - saturn
 - sindarin: athae
   english: medicine, healing herb
@@ -447,6 +448,7 @@
   - ilu
   - mercury
   - nen
+  - sahara
   - venus
 - sindarin: both
   english: fen, marsh
@@ -937,6 +939,7 @@
   - korea
   - reniad-aewin
   - ross
+  - sahara
 - sindarin: doron
   english: oak
   tag: A
@@ -1305,6 +1308,7 @@
   - brass
   - columbus
   - gaearon
+  - iceland
   - nen
 - sindarin: gaearon
   english: ocean, great sea
@@ -1511,6 +1515,7 @@
   - gond
   - ithil
   - pluto
+  - sahara
   - sir-heleg
 - sindarin: gond hiriol
   english: lava, molten rock (lit. 'flowing stone')
@@ -1734,6 +1739,7 @@
   - antarctica
   - brog
   - gil-finnel
+  - iceland
   - loss
   - lu-heleg
   - nen
@@ -1906,8 +1912,9 @@
 - sindarin: imlad
   english: deep valley
   tag: A
-  note: 'as in Imladris; vowel: no mutation'
+  note: 'vowel: no mutation'
   pages:
+  - grand-canyon
   - imlad
 - sindarin: în
   english: year
@@ -2212,8 +2219,9 @@
 - sindarin: loss
   english: snow
   tag: A
-  note: → dhanna after it
+  note: 'or + soft: l unchanged'
   pages:
+  - fuji
   - loss
   - lui-in
   - orod
@@ -2610,16 +2618,19 @@
 - sindarin: naur
   english: fire
   tag: A
-  note: ''
+  note: 'a + soft: n unchanged'
   pages:
+  - iceland
   - naur
   - tin
 - sindarin: naurorod
   english: volcano (lit. 'fire-mountain')
   tag: C
-  note: naur + orod; pl. naureryd
+  note: naur + orod
   pages:
   - falas
+  - fuji
+  - iceland
   - japan
   - naurorod
   - tol
@@ -2787,9 +2798,10 @@
 - sindarin: nûr
   english: deep
   tag: A
-  note: ''
+  note: n unchanged by soft mutation
   pages:
   - gaearon
+  - grand-canyon
 - sindarin: och
   english: egg
   tag: E
@@ -2881,6 +2893,7 @@
   pages:
   - aeglir
   - carthage
+  - fuji
   - galileo
   - imlad
   - inca
@@ -2969,6 +2982,7 @@
   pages:
   - dor-parch
   - ross
+  - sahara
 - sindarin: parf
   english: book; paper
   tag: A
@@ -3333,6 +3347,7 @@
   - babylon
   - caesar
   - celeth
+  - grand-canyon
   - ianu
   - imlad
   - lunt
@@ -3692,6 +3707,7 @@
   note: or + soft → or dol
   pages:
   - aztec
+  - iceland
   - napoleon
   - naurorod
   - rapa-nui
