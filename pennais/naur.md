@@ -23,7 +23,7 @@ words:
   - [osp, smoke, A, ""]
   - [lith, ash, E, ""]
   - [ista-, to know, A, "pl. istar"]
-  - [aes, "cooked food", A, ""]
+  - [aes, "cooked food", E, "N. (Eldamo: kept for Neo-Sindarin)"]
   - [erynor, forest fire, N, Ambar Eldaron]
   - [dag-, to slay, A, "[nd-]; 3sg → nâg (soft)"]
 ---

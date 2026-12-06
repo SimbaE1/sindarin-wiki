@@ -12,7 +12,7 @@ facts:
   - [Math vinui, "galas o Anor"]
 words:
   - [math, food, E, ""]
-  - [aes, "cooked food", A, ""]
+  - [aes, "cooked food", E, "N. (Eldamo: kept for Neo-Sindarin)"]
   - [fara-, to hunt, A, "pl. farar"]
   - [hir-, to find, A, "a + soft → a chirir"]
   - [cef, "soil, earth", A, "mi + soft → mi gef"]

@@ -76,8 +76,8 @@
   - sir
 - sindarin: aes
   english: cooked food
-  tag: A
-  note: ''
+  tag: E
+  note: 'N. (Eldamo: kept for Neo-Sindarin)'
   pages:
   - math
   - naur
@@ -609,6 +609,7 @@
   - aedh
   - cuil
   - galas
+  - mirybin
   - norn
   - rad-nen
   - teithad
@@ -653,6 +654,7 @@
   note: passive participle of car-; → garnen after a noun
   pages:
   - bas
+  - herw
   - tawar
 - sindarin: cef
   english: soil, earth
@@ -1792,6 +1794,13 @@
   pages:
   - heledh
   - henneth
+- sindarin: herw
+  english: wine
+  tag: A
+  note: S., PE23/139 (published 2024); object → cherw
+  pages:
+  - herw
+  - mirybin
 - sindarin: hest
   english: command, instruction
   tag: C
@@ -1860,11 +1869,12 @@
 - sindarin: iâf
   english: fruit
   tag: N
-  note: ''
+  note: Ryszard Derdzinski
   pages:
   - doron
   - galadh
   - iaf
+  - mirybin
   - niw
 - sindarin: ianu
   english: bridge
@@ -2540,6 +2550,19 @@
   - malt
   - mir
   - olympics
+- sindarin: miru
+  english: wine
+  tag: E
+  note: ᴺS. [G.], loan from Quenya; Eldamo's own choice
+  pages:
+  - herw
+- sindarin: mirybin
+  english: grape, (lit.) wine-berry
+  tag: N
+  note: Paul Strack
+  pages:
+  - herw
+  - mirybin
 - sindarin: mith
   english: grey
   tag: A
