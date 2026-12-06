@@ -25,7 +25,7 @@ words:
 
 ## Ist
 
-Edain Greece istar laew: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (ist bân), Pythagoras (gonoded), [Hippocrates](../hippocrates/) (nestad).
+Edain Greece istar laew: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (ist bân), [Pythagoras](../pythagoras/) (gonoded), [Hippocrates](../hippocrates/) (nestad).
 
 ## Tîw Greek
 
@@ -45,7 +45,7 @@ Mi Olympia, Edain Greece nerir a vaethar. Hí, Edain bain ennas mi [Olympics](..
 **Ancient Greece**: a great people, about 2500 years before now. The great city: Athens.
 
 ### Knowledge
-The people of Greece knew much: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (all knowledge), Pythagoras (mathematics), [Hippocrates](../hippocrates/) (medicine).
+The people of Greece knew much: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (all knowledge), [Pythagoras](../pythagoras/) (mathematics), [Hippocrates](../hippocrates/) (medicine).
 
 ### Greek letters
 The people of Greece wrote in Greek letters. Latin letters come from Greek letters.

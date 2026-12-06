@@ -26,7 +26,7 @@ Mi 'onoded, nediof a gerif o gwenyd: tâd a dâd: canad.
 
 ## Cent
 
-Mi 'onoded, istof gent: corod (circle) a gent egil. *a² + b² = c²*: Pythagoras istant se.
+Mi 'onoded, istof gent: corod (circle) a gent egil. *a² + b² = c²*: [Pythagoras](../pythagoras/) istant se.
 
 ## Gonoded mi Ist Bân
 
@@ -41,7 +41,7 @@ Mi lungthaes, mi 'onodoed, mi linnas: gonoded.
 In mathematics, we count and make (things) from numbers: two and two: four.
 
 ### Shapes
-In mathematics, we know shapes: the circle and other shapes. *a² + b² = c²*: Pythagoras knew it.
+In mathematics, we know shapes: the circle and other shapes. *a² + b² = c²*: [Pythagoras](../pythagoras/) knew it.
 
 ### Mathematics in all knowledge
 In gravity, in computers, in music: mathematics.
