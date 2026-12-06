@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Sahara]
   - [Mi, Africa]
 words:
-  - [dôr, land, A, "[nd-]; predicate: no mutation"]
+  - [dôr, land, A, "[nd-]; predicate: no mutation; pl. dŷr, a + soft → a nŷr"]
   - [parch, dry, A, "after a noun → barch"]
   - [ast, dust, A, ""]
   - [gond, stone, A, "a + soft → a 'ond"]
@@ -28,6 +28,10 @@ Mi Sahara, [ast](../ast/) a ['ond](../gond/).
 
 Mi aur, Sahara: dae vorn.
 
+## Dŷr
+
+Mi Sahara, laew dŷr: [Morocco](../morocco/), [Egypt](../egypt/), [Mali](../mali/) a nŷr egil.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +42,7 @@ In the Sahara, [dust](../ast/) (sand) and [stone](../gond/).
 
 ### Heat
 In the day, the Sahara: very hot.
+
+### Lands
+In the Sahara, many lands: [Morocco](../morocco/), [Egypt](../egypt/), [Mali](../mali/) and other lands.
 </details>

@@ -24,7 +24,7 @@ words:
 
 ## Tâd Sîr
 
-Nil 'ala o tâd sîr: Nil Luin a Nil Nim. I tâd sîr delir mi Khartoum.
+Nil 'ala o tâd sîr: Nil Luin a Nil Nim. I tâd sîr delir mi Khartoum. Nil Luin dôl o [Ethiopia](../ethiopia/).
 
 ## Nil ah Egypt
 
@@ -40,7 +40,7 @@ Mi laer, Nil eria, a doba i nôr na Nil. Ab lû, i nen fîr, a gef vaer dhartha.
 **The Nile** is a long river in Africa: 6650 km. The Nile flows to the north, to the Mediterranean Sea.
 
 ### Two rivers
-The Nile grows from two rivers: the Blue Nile and the White Nile. The two rivers come (together) at Khartoum.
+The Nile grows from two rivers: the Blue Nile and the White Nile. The two rivers come (together) at Khartoum. The Blue Nile comes from [Ethiopia](../ethiopia/).
 
 ### The Nile and Egypt
 In Egypt, rain does not fall. But the Nile gives water and good soil. The people of old Egypt lived by the Nile.
