@@ -78,8 +78,8 @@ for f in files:
                 if m.group(1).lower() in GEN_SKIP_PREV | NUMS or m.group(2).lower() in ('trî', 'tâd', 'tîw'):
                     continue
                 print(f"{f}\tverb3?\t{m.group(0)}")
-        # Plural verbs in -ir change a/o in the stem to e (car- gerir, tol- telir, dag- negir).
-        for m in re.finditer(r"\b[\w']*[aoAO][^aeiouâêîôûy\s,.:;]+ir\b", line):
+        # Verbs in -ir (they) and -if (we) change a/o in the stem to e (car- gerir, gerif; tol- telir).
+        for m in re.finditer(r"\b[\w']*[aoAO][^aeiouâêîôûy\s,.:;]+i[rf]\b", line):
             if m.group(0).lower() not in IR_NOUNS:
                 print(f"{f}\tplural?\t{m.group(0)}")
         # 'o'/'os' take no mutation: a mutated-looking word after them is suspect.

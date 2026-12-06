@@ -22,7 +22,7 @@ words:
 
 ## Gwenyd
 
-Mi 'onoded, nediof a garif o gwenyd: tâd a dâd: canad.
+Mi 'onoded, nediof a gerif o gwenyd: tâd a dâd: canad.
 
 ## Cent
 

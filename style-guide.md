@@ -202,7 +202,7 @@ Every article lists its non-obvious words; the [Gobeth](../gobeth/) lists them a
 | Question | Choice |
 |---|---|
 | "the" (singular) | *i* (not 1969 *e(n)*) |
-| "we" | exclusive *-f* (not older *-m*) |
+| "we" | exclusive *-f* (not older *-m*): A-verbs take *-of* (*istof*, *cuiof*; Tolkien's *athof*, PE22/167); basic verbs take *-if* with i-affection (*cenif*; *car-* → *cerif*, like *cerin*, PE17/132) |
 | Subject–verb mutation | yes (Eldamo 2026) |
 | "and" before vowels | *ah* |
 | "planet" | *randir*, pl. *rendir* (C) |
