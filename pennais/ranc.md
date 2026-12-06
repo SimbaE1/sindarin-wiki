@@ -13,6 +13,7 @@ words:
   - [ranc, arm, E, "ᴺS. from N., via HSD; pl. renc"]
   - [tâd, two, A, "before the noun (house choice)"]
   - [mâb, hand, A, ""]
+  - [asg, bone, E, "ᴺS. [ᴱN.]"]
 ---
 
 **Ranc** (arm): sath rhond.
@@ -25,6 +26,10 @@ Adan: tâd renc.
 
 Na ranc, [mâb](../mab/).
 
+## Asg
+
+Mi ranc, [asg](../asg/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +40,7 @@ A person: two arms.
 
 ### Hand
 At the arm, a [hand](../mab/).
+
+### Bone
+In the arm, [bone](../asg/).
 </details>

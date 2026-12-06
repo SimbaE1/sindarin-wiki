@@ -331,6 +331,8 @@
   note: ᴺS. [ᴱN.], Eldamo's preference (not ach, which is S. 'neck')
   pages:
   - asg
+  - flad
+  - ranc
 - sindarin: ast
   english: dust; pollen
   tag: A
@@ -429,6 +431,7 @@
   - brazil
   - gwaew
   - gwimmaf
+  - peru
 - sindarin: beria-
   english: to protect
   tag: A
@@ -2166,6 +2169,7 @@
   - gobem
   - lam
   - lind
+  - peru
   - rhond
 - sindarin: lam gonodoed
   english: programming language (lit. 'tongue of computers')
@@ -3377,9 +3381,10 @@
 - sindarin: rhond
   english: body
   tag: A
-  note: rhond bân 'the whole body'
+  note: rh unchanged by mutation
   pages:
   - cell
+  - flad
   - hun
   - rhond
   - sereg

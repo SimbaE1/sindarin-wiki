@@ -12,6 +12,8 @@ facts:
 words:
   - [flâd, skin, A, "S. (Eldamo); f unchanged by soft mutation"]
   - [sereg, blood, A, "ab + soft → ab hereg"]
+  - [asg, bone, E, "ᴺS. [ᴱN.]"]
+  - [rhond, body, A, "rh unchanged by mutation"]
 ---
 
 **Flâd** (skin): sath rhond.
@@ -20,6 +22,10 @@ words:
 
 Ab flâd, [hereg](../sereg/).
 
+## Rhond
+
+Mi [rhond](../rhond/): sereg, [asg](../asg/) a flâd.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -27,4 +33,7 @@ Ab flâd, [hereg](../sereg/).
 
 ### Blood
 Behind the skin, [blood](../sereg/).
+
+### Body
+In the [body](../rhond/): blood, [bone](../asg/) and skin.
 </details>
