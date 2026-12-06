@@ -13,6 +13,9 @@ words:
   - [teleg, leg, N, "Elaran; pl. telig (regular); na + soft → na deleg"]
   - [tâd, two, A, "before the noun (house choice)"]
   - [tâl, foot, A, ""]
+  - [canad, four, A, "before the noun (house choice)"]
+  - [lavan, animal, A, "pl. levain"]
+  - [aew, (small) bird, A, "pl. aewin"]
 ---
 
 **Teleg** (leg): sath rhond.
@@ -25,6 +28,10 @@ Adan: tâd telig.
 
 Na deleg, [tâl](../tal/).
 
+## Levain
+
+Laew [levain](../levain/): canad telig. [Aewin](../aew/): tâd telig.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +42,7 @@ A person: two legs.
 
 ### Foot
 At the leg, a [foot](../tal/).
+
+### Animals
+Many [animals](../levain/): four legs. [Birds](../aew/): two legs.
 </details>

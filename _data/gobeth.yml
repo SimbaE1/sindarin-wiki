@@ -90,6 +90,7 @@
   - both
   - minuial
   - och
+  - teleg
 - sindarin: aglad
   english: lightning
   tag: N
@@ -597,6 +598,7 @@
   note: a + soft → a ganad
   pages:
   - aur
+  - teleg
 - sindarin: cant
   english: shape, form
   tag: A
@@ -2224,6 +2226,7 @@
   pages:
   - levain
   - roch
+  - teleg
 - sindarin: leben
   english: five
   tag: A
@@ -2478,6 +2481,7 @@
   - och
   - orod
   - roch
+  - uil
 - sindarin: mae
   english: well
   tag: A
@@ -3028,6 +3032,7 @@
   pages:
   - aglad
   - alps
+  - andes
   - brass
   - japan
   - laer
@@ -3065,6 +3070,7 @@
   note: pl. eryd
   pages:
   - aeglir
+  - andes
   - carthage
   - fuji
   - galileo
