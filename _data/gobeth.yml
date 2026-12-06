@@ -1928,6 +1928,7 @@
   pages:
   - aras
   - hen-child
+  - mozart
   - noss
   - thim
 - sindarin: henneth
@@ -2133,6 +2134,7 @@
   - laer
   - lui-in
   - lungthaes
+  - mozart
   - naurorod
   - nen
   - pant
@@ -2287,8 +2289,9 @@
 - sindarin: lasta-
   english: to listen, hear
   tag: A
-  note: pl. lastar
+  note: 'past lastant; ú- + soft: l unchanged'
   pages:
+  - beethoven
   - hu
   - hun
   - lhaw
@@ -2407,6 +2410,7 @@
   - gobem
   - lind
   - linnas
+  - mozart
   - shakespeare
 - sindarin: linna-
   english: to sing
@@ -2423,7 +2427,9 @@
   tag: N
   note: lind + -as
   pages:
+  - beethoven
   - linnas
+  - mozart
   - pythagoras
 - sindarin: lint
   english: swift
@@ -3793,12 +3799,14 @@
   pages:
   - aristotle
   - babylon
+  - beethoven
   - darwin
   - einstein
   - hippocrates
   - inca
   - lam-gonodoed
   - lungthaes
+  - mozart
   - newton
   - plato
   - shakespeare
