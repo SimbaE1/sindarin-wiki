@@ -19,6 +19,7 @@ words:
   - [dû, "night, darkness", A, ""]
   - [cenedril, "mirror; screen", C, "'screen' sense coined here"]
   - [nella-, to reflect, N, ""]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Calad** i nad i genif trî chîn. Calad dôl o Anor, o naur ah o agladvalt.

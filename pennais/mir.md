@@ -21,7 +21,7 @@ words:
 
 ## Mîr mi Amar
 
-Edain chirir vîr mi 'ond. Mîr garan: ruby. Mîr luin: sapphire. Mîr galen: emerald.
+Edain chirir vîr mi 'ond. Mîr garan: *ruby*. Mîr luin: *sapphire*. Mîr galen: *emerald*.
 
 ## Mîr Tharn
 

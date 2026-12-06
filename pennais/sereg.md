@@ -19,6 +19,7 @@ words:
   - [thuiol, lungs, C, ""]
   - [rhond, body, A, "rhond bân 'the whole body'"]
   - [ang, iron, A, ""]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Sereg** nen garan i hiria trî rhond.

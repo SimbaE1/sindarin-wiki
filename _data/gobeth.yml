@@ -1132,6 +1132,20 @@
   note: ''
   pages:
   - eiliant
+- sindarin: ennas
+  english: there
+  tag: A
+  note: S. adverb
+  pages:
+  - bar
+  - colosseum
+  - greece
+  - hun
+  - ilu
+  - lond
+  - olympics
+  - rad
+  - taur
 - sindarin: eredh
   english: seed
   tag: A
@@ -2004,10 +2018,25 @@
 - sindarin: io
   english: when
   tag: N
-  note: ''
+  note: Röandil (2024); not N. io 'ago'
   pages:
+  - calad
+  - eiliant
+  - galileo
+  - gwath
+  - ilu
+  - jupiter
+  - laer
   - lui-in
+  - lungthaes
+  - naurorod
   - nen
+  - pant
+  - rad
+  - rhiw
+  - rhond
+  - ross
+  - sereg
 - sindarin: ion
   english: son
   tag: A

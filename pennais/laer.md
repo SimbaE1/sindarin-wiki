@@ -14,6 +14,7 @@ words:
   - [laer, summer, A, ""]
   - [orchal, high, A, ""]
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Laer**: i lû vorn mi în. Mi laer, aur and a dhû thent.

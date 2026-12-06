@@ -28,6 +28,7 @@ words:
   - [parf, book, A, "→ barf (object)"]
   - [ach, but, A, ""]
   - [lungas, weight, C, "lung + -as (abstract noun)"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Lungthaes** ("lung-thaes", heavy-pull) i valt i thâg naid na naid egil. Naid bain thegir naid egil.

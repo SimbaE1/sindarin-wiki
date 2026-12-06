@@ -15,6 +15,7 @@ words:
   - [lû, time, E, ""]
   - [lor-, to sleep, E, "pl. lerir"]
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Rhîw**: i lû ring mi în. Mi rhîw, aur thent a dhû and.

@@ -33,6 +33,7 @@ words:
   - [lasta-, to listen, A, ""]
   - [gûr, "heart (inner mind)", A, ""]
   - [ind, "inner thought, mind", A, ""]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Hûn** sath rhond i chortha hereg trî rhond bân. Hûn mi enedh rhond, a veleg sui baur.

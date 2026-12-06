@@ -16,6 +16,8 @@ words:
   - [sîr, river, A, "or + soft → or hîr"]
   - [ianu, bridge, A, ""]
   - [cair roval, "airplane (lit. 'winged ship')", C, "mi gair roval"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Râd**: dôr i reniar Edain ennas.

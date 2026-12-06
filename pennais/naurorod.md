@@ -24,6 +24,7 @@ words:
   - [tol, island, A, "→ tol garnen"]
   - [toba-, to cover, A, "past tobant → dobant"]
   - [caras, city, A, "→ i garas"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Naurorod** orod naur. Mi naurorod, gond hiriol eria o enedh Amar. Gond hiriol: gond vorn ah ylin.

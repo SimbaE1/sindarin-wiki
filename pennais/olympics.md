@@ -15,6 +15,7 @@ words:
   - [mîr, jewel, A, "object → vîr"]
   - [malt, gold, A, ""]
   - [tol-, to come, A, "pl. telir → delir"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Olympics** (the Olympic Games): ennas, Edain nerir.

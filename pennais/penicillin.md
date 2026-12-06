@@ -22,7 +22,7 @@ words:
 
 ## Fleming
 
-Mi 1928, Alexander Fleming genant penicillin o hwand.
+Mi 1928, Alexander Fleming genant *penicillin* o hwand.
 
 ## Nestad
 
@@ -30,7 +30,7 @@ Penicillin nesta Edain o laew poe.
 
 ## Hí
 
-Hí, laew Edain guiar ab benicillin.
+Hí, laew Edain guiar ab *penicillin*.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

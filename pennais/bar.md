@@ -19,6 +19,7 @@ words:
   - [panas, floor, A, "a + soft → a banas"]
   - [caras, city, A, ""]
   - [lor-, to sleep, E, "pl. lerir"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Bâr** rem a dobas: Edain guiar ennas.

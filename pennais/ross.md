@@ -19,6 +19,7 @@ words:
   - [dôr, land, A, "[nd-]: i nôr"]
   - [uil-, to rain, E, "uil 'it rains' (impersonal)"]
   - [fir-, "to fade, die", A, ""]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Ross** nen i dhanna o fain.

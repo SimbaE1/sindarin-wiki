@@ -27,7 +27,7 @@ Nil anna nen a gef vaer, a 'waith Egypt guia na Nil.
 
 ## Teithad
 
-Edain Egypt deithar mi dîw: hieroglyphs.
+Edain Egypt deithar mi dîw: *hieroglyphs*.
 
 ## Pyramids
 

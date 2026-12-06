@@ -15,6 +15,7 @@ words:
   - [brôg, bear, A, "pl. bruig"]
   - [rostaur, rainforest, N, "Elaran"]
   - [tawar, "wood (material)", A, "a + soft → a dawar"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Taur** dôr veleg, a laew gelaidh 'alar ennas.

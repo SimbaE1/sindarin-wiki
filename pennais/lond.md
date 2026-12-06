@@ -13,6 +13,7 @@ facts:
 words:
   - [lond, "harbour, haven", A, "pl. lynd"]
   - [dartha-, "to stay, wait", A, "pl. darthar → dharthar"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Lond**: dôr na 'aear. Gair dharthar ennas.

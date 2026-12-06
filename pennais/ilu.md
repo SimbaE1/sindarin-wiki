@@ -19,6 +19,8 @@ words:
   - [haer, "far, remote", A, "→ chaer"]
   - [lû, time, E, "lû vinui 'the first time'"]
   - [born, hot, A, "dae vorn 'very hot'"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Ilu** naid bain: Amar, Anor, Ithil, i rendir, i ñiliath a bân i ennas.

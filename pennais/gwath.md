@@ -18,6 +18,7 @@ words:
   - [Anordhû, "solar eclipse (lit. 'sun-night')", C, "Anor + dû (soft → dhû)"]
   - [es-, "to name, call", A, "pl. estar"]
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Gwath**: dû adel nad, io calad dhanna or i nad.

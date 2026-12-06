@@ -15,6 +15,7 @@ words:
   - [tinc, metal, E, "pen + soft → pen dinc"]
   - [celeb, silver, A, "a + soft → a geleb"]
   - [an, "for, to", A, "+ nasal"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Pant** i nad i annar Edain an naid egil.

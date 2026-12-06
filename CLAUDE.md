@@ -24,6 +24,7 @@ A Jekyll site on GitHub Pages: a small encyclopedia written in Neo-Sindarin abou
 4c. **Check links**: `python3 scripts/check_links.py` (link to `../<slug>/`, where `<slug>` is the article's file name, e.g. Snow and Ice is `../loss/`).
 4d. **Check the translation lines up**: `python3 scripts/check_parallel.py pennais/<new>.md` (same sections, same sentence count per section).
 4e. **Check tags agree**: `<venv>/bin/python scripts/check_tags.py` (a word must carry the same A/E/N/C/? tag in every article; copy the tag from `_data/gobeth.yml`).
+4f. **Check vocabulary**: `<venv>/bin/python scripts/check_vocab.py pennais/<new>.md` lists words not in the word list (after undoing mutations). Each hit is a typo (*rîw* for *rhîw*), an untagged word, or a loan that should be *italic*.
 5. **Tag new words** in the article's `words:` front matter and add any new ones to `_data/gobeth.yml`.
 6. **The English translation must match the Sindarin**, meaning for meaning. Don't let it smooth over what the Sindarin actually says.
 

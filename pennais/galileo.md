@@ -16,6 +16,7 @@ words:
   - [agor, made, A, "3sg past of car-"]
   - [cen-, to see, A, "past cenant → genant after a noun"]
   - [orod, mountain, A, "pl. eryd"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Galileo Galilei** (1564–1642): adan istui mi Italia.

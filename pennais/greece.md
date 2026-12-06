@@ -17,6 +17,7 @@ words:
   - [gonoded, "counting, mathematics", N, ""]
   - [têw, letter, A, "pl. tîw"]
   - [maetha-, "to fight, compete", A, "a + soft → a vaethar"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Greece Iaur**: gwaith veleg, os 2500 în nui hí. Caras veleg: Athens.

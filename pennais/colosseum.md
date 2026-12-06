@@ -17,6 +17,7 @@ words:
   - [tir-, "to watch, look at", A, "pl. tirir → dirir after a noun"]
   - [danna-, to fall, A, "→ dhanna after a subject"]
   - [dartha-, "to stay, remain", A, "→ dhartha after a subject"]
+  - [ennas, there, A, "S. adverb"]
 ---
 
 **Colosseum**: [corod](../corod/) veleg o [gond](../gond/) mi [Rome](../rome/).

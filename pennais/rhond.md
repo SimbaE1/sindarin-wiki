@@ -18,6 +18,7 @@ words:
   - [lam, tongue, A, ""]
   - [ind, "mind, inner thought", A, ""]
   - [lûr, sleep, E, ""]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Rhond**: doll, mîf, tâl, hûn a thuiol.

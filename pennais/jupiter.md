@@ -15,6 +15,7 @@ words:
   - [levnui, fifth, A, "after a noun: l unchanged"]
   - [fanu, "gas, vapour", N, ""]
   - [fanui, cloud, A, "+ caran → fanui garan"]
+  - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
 **Jupiter**: i randir levnui o Anor, ah i randir veleg.

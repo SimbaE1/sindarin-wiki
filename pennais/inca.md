@@ -30,7 +30,7 @@ Edain Inca agorer râd and: os 40 000 km.
 
 ## Quipu
 
-Edain Inca ú-deithar: nediar mi quipu.
+Edain Inca ú-deithar: nediar mi *quipu*.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
