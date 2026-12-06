@@ -4,7 +4,7 @@ import glob, re, collections
 titles = collections.defaultdict(list)
 for f in glob.glob('pennais/*.md'):
     m = re.search(r'^english:\s*(.+)$', open(f).read(), re.M)
-    if m: titles[m.group(1).strip().lower()].append(f)
+    if m: titles[re.sub(r'^the |s$', '', m.group(1).strip().lower())].append(f)  # Ear ~ Ears
 dups = {t: fs for t, fs in titles.items() if len(fs) > 1}
 for t, fs in dups.items(): print(t, fs)
 print('no duplicates' if not dups else f'{len(dups)} duplicate(s)')

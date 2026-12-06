@@ -1615,7 +1615,7 @@
   note: fan neologism (Eldamo), from ᴺS. pemp 'lip'; mi / trî + soft → 'obem
   pages:
   - gobem
-  - neleg
+  - nelig
 - sindarin: gobeth
   english: dictionary, word list
   tag: N
@@ -2240,7 +2240,6 @@
   - hu
   - hun
   - lhaw
-  - lheweg
   - mellon
   - nestad
   - tavor
@@ -2292,19 +2291,18 @@
   - math
   - nestad
 - sindarin: lhaw
-  english: ears (pair, of one person)
+  english: ears (pair)
   tag: A
-  note: PE23/136
+  note: mi + soft → mi lhaw
   pages:
   - lhaw
-  - lheweg
   - lhon
 - sindarin: lheweg
   english: ear
   tag: A
-  note: pl. lhewig; lh unchanged by mutation
+  note: one ear; pl. lhewig (any ears); lhaw = the pair on one person (PE23/136)
   pages:
-  - lheweg
+  - lhaw
 - sindarin: lhing
   english: spider's web, cobweb
   tag: E
@@ -2890,9 +2888,8 @@
 - sindarin: neleg
   english: tooth
   tag: E
-  note: N. (Eldamo prefers it to nêl); pl. nelig
+  note: pl. nelig; Eldamo NS prefers neleg to nêl
   pages:
-  - neleg
   - nelig
 - sindarin: nella-
   english: to reflect
@@ -3651,7 +3648,7 @@
   tag: A
   note: before the noun (house choice)
   pages:
-  - lheweg
+  - lhaw
   - ranc
   - teleg
 - sindarin: tadui
@@ -4050,7 +4047,7 @@
   note: Gábor Lőrinczi
   pages:
   - hal
-  - neleg
+  - nelig
   - torchal
 - sindarin: toss
   english: bush, low tree

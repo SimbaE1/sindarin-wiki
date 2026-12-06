@@ -13,6 +13,8 @@ facts:
 words:
   - [neleg, tooth, E, "pl. nelig; Eldamo NS prefers neleg to nêl"]
   - [tharn, hard, A, "dae + soft → dae tharn"]
+  - [gobem, mouth, N, "mi + soft → 'obem"]
+  - [torchal, "shark, large predatory fish", N, "Gábor Lőrinczi"]
 ---
 
 **Nelig** mi dholl. Nelig dae tharn.
@@ -25,6 +27,10 @@ Trî nelig, Edain vedir vath.
 
 Ab laew în, nelig hîn dhannar, a nelig gîw 'alar.
 
+## Nelig Levain
+
+Mi ['obem](../gobem/) [torchal](../torchal/), laew nelig.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +41,7 @@ With (through) teeth, people eat food.
 
 ### Children's teeth
 After some years, children's teeth fall, and new teeth grow.
+
+### Animals' teeth
+In the [mouth](../gobem/) of a [shark](../torchal/), many teeth.
 </details>

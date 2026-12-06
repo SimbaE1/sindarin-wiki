@@ -14,6 +14,8 @@ words:
   - [lhaw, "ears (pair)", A, ""]
   - [lasta-, "to listen, hear", A, "pl. lastar"]
   - [mae, well, A, "dae + soft → dae vae"]
+  - [lheweg, ear, A, "one ear; pl. lhewig (any ears); lhaw = the pair on one person (PE23/136)"]
+  - [tâd, two, A, "before the noun (house choice)"]
 ---
 
 **Lhaw**: tâd saith rhond i lastar lhôn. Lhaw mi dholl.
@@ -26,6 +28,10 @@ Hû lasta dae vae. Muig lasta dae vae.
 
 Lhôn dôl mi lhaw, ah i lhaw annar ist na ind.
 
+## Lheweg a Lhewig
+
+Lheweg: sath rhond. Adan: lhaw, tâd lhewig.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +42,7 @@ A dog hears very well. A cat hears very well.
 
 ### Ears and mind
 Sound comes into the ears, and the ears give knowledge to the mind.
+
+### One ear and many ears
+*Lheweg*: one ear, a part of the body. A person: a pair of ears (*lhaw*), two ears (*lhewig*).
 </details>
