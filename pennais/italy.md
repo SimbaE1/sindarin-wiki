@@ -14,6 +14,8 @@ words:
   - [dôr, land, A, "[nd-]; predicate: no mutation"]
   - [caras, city, A, "pl. ceraid"]
   - [iaur, "old, ancient", A, ""]
+  - [naurorod, "volcano (lit. 'fire-mountain')", C, "a + soft: n unchanged"]
+  - [lam, "tongue; language", A, "predicate: no mutation"]
 ---
 
 **Italia**: dôr mi Europe, na ['aear](../gaearon/).
@@ -26,6 +28,14 @@ Caras veleg: [Rome](../rome/). Mi Rome, i [Colosseum](../colosseum/) iaur.
 
 Mi Italia, i [Renaissance](../renaissance/).
 
+## Pompeii
+
+Mi Italia, [Pompeii](../pompeii/) a [naurorod](../naurorod/) Vesuvius.
+
+## Lam
+
+Lam Italia: Italian.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +46,10 @@ The great city: [Rome](../rome/). In Rome, the ancient [Colosseum](../colosseum/
 
 ### Renaissance
 In Italy, the [Renaissance](../renaissance/).
+
+### Pompeii
+In Italy, [Pompeii](../pompeii/) and the [volcano](../naurorod/) Vesuvius.
+
+### Language
+The language of Italy: Italian.
 </details>

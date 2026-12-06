@@ -438,6 +438,7 @@
   pages:
   - argentina
   - brazil
+  - canada
   - ethiopia
   - gwaew
   - gwimmaf
@@ -531,6 +532,7 @@
   pages:
   - baran
   - brog
+  - canada
   - taur
 - sindarin: cab-
   english: to leap
@@ -667,6 +669,7 @@
   - babylon
   - bar
   - brazil
+  - canada
   - caras
   - carthage
   - constantinople
@@ -803,8 +806,9 @@
 - sindarin: cîw
   english: new
   tag: A
-  note: Ithil Gîw 'new moon' (soft after noun)
+  note: after a noun → gîw
   pages:
+  - darwin
   - ithil
   - lui-in
 - sindarin: col-
@@ -1065,8 +1069,9 @@
 - sindarin: draug
   english: wolf
   tag: A
-  note: pl. droeg
+  note: a + soft → a dhraug
   pages:
+  - canada
   - draug
 - sindarin: drogol
   english: cart
@@ -1481,6 +1486,7 @@
   - aeglir
   - celeth
   - cuil
+  - darwin
   - finnel
   - galas
   - glae
@@ -1661,8 +1667,9 @@
 - sindarin: gond
   english: stone
   tag: A
-  note: 'predicate: no mutation'
+  note: a + soft → a 'ond
   pages:
+  - ast
   - australia
   - babylon
   - corod-gond
@@ -2032,6 +2039,7 @@
   - amar
   - annabon-iaur
   - cair
+  - darwin
   - grand-canyon
   - italy
   - mexico
@@ -2235,6 +2243,7 @@
   - ethiopia
   - france
   - gobem
+  - italy
   - kenya
   - lam
   - lind
@@ -2891,6 +2900,7 @@
   - falas
   - fuji
   - iceland
+  - italy
   - japan
   - naurorod
   - tol
