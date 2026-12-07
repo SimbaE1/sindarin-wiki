@@ -340,6 +340,7 @@
   pages:
   - alexander
   - aran
+  - beijing
   - egypt
   - france
   - greece
@@ -432,6 +433,7 @@
   note: '[mb-] pl. bair; mi mâr, object mair'
   pages:
   - bar
+  - beijing
   - cair-menel
   - caras
   - doron
@@ -479,6 +481,7 @@
   - asia
   - athens
   - austria
+  - beijing
   - brazil
   - cairo
   - canada
@@ -500,6 +503,7 @@
   - kenya
   - mississippi
   - morocco
+  - moscow
   - naur-anor
   - nepal
   - netherlands
@@ -518,6 +522,7 @@
   - south-america
   - sweden
   - thailand
+  - tokyo
   - torchal
   - ukraine
   - united-states
@@ -762,6 +767,7 @@
   - austria
   - babylon
   - bar
+  - beijing
   - brazil
   - cairo
   - canada
@@ -788,6 +794,7 @@
   - kenya
   - mississippi
   - morocco
+  - moscow
   - naurorod
   - nepal
   - netherlands
@@ -808,6 +815,7 @@
   - sweden
   - tan
   - thailand
+  - tokyo
   - troy
   - turkey
   - ukraine
@@ -1059,6 +1067,7 @@
   - pacific
   - south-america
   - southern-ocean
+  - tokyo
   - yangtze
 - sindarin: dag-
   english: to slay
@@ -1232,6 +1241,7 @@
   - colosseum
   - dorrinc
   - japan
+  - tokyo
 - sindarin: draug
   english: wolf
   tag: A
@@ -1598,6 +1608,7 @@
   pages:
   - aew
   - arctic-ocean
+  - beijing
   - denmark
   - finland
   - gil
@@ -2773,6 +2784,7 @@
   - fuji
   - loss
   - lui-in
+  - moscow
   - orod
   - russia
 - sindarin: loth
@@ -3897,6 +3909,7 @@
   - finland
   - in
   - lui-in
+  - moscow
   - pess
   - rhiw
   - russia
@@ -4484,6 +4497,7 @@
   - gaearon
   - hammad
   - loss
+  - moscow
   - naurorod
   - pompeii
   - sir-heleg
@@ -4554,6 +4568,7 @@
   - gobem
   - india
   - lhyg-iaur
+  - moscow
   - norway
   - olympics
   - orod-heleg

@@ -40,6 +40,10 @@ Edain China agorer ram dae and: os 21 000 km.
 
 [Yangtze](../yangtze/): duin dae veleg mi China.
 
+## Beijing
+
+[Beijing](../beijing/): caras veleg mi China.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -59,4 +63,7 @@ The people of China made a very long wall: about 21,000 km.
 
 ### Yangtze
 The [Yangtze](../yangtze/): a very great river in China.
+
+### Beijing
+[Beijing](../beijing/): a great city in China.
 </details>

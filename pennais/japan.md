@@ -32,6 +32,10 @@ Mi lam Japan, ess i nôr: *Nihon*, "i nôr i Anor eria".
 
 Japan: dôr [dorrinc](../dorrinc/).
 
+## Tokyo
+
+[Tokyo](../tokyo/): caras dae veleg mi Japan.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +49,7 @@ In the Japanese language, the name of the land: *Nihon*, "the land where the Sun
 
 ### Earthquakes
 Japan: a land of [earthquakes](../dorrinc/).
+
+### Tokyo
+[Tokyo](../tokyo/): a very great city in Japan.
 </details>

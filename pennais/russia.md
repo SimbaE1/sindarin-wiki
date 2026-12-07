@@ -18,7 +18,7 @@ words:
   - [rhîw, winter, A, "mi + soft → mi rhîw"]
 ---
 
-**Russia**: dôr dae veleg mi Europe ah Asia. Caras veleg: Moscow.
+**Russia**: dôr dae veleg mi Europe ah Asia. Caras veleg: [Moscow](../moscow/).
 
 ## Siberia
 
@@ -35,7 +35,7 @@ Mi Siberia, [loss](../loss/) a [cheleg](../loss/).
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Russia**: a very great land in Europe and Asia. The great city: Moscow.
+**Russia**: a very great land in Europe and Asia. The great city: [Moscow](../moscow/).
 
 ### Siberia
 In the north of Russia, Siberia. In [winter](../rhiw/), Siberia: very cold.
