@@ -17,7 +17,7 @@ words:
   - [renia-, "to wander", E, "pl. reniar"]
 ---
 
-Mi Amar, odog dôr veleg: [Africa](../africa/), [Asia](../asia/), [Europe](../europe/), America Forod, America Charad, [Australia](../australia/) ah [Antarctica](../antarctica/).
+Mi Amar, odog dôr veleg: [Africa](../africa/), [Asia](../asia/), [Europe](../europe/), [America Forod](../north-america/), [America Charad](../south-america/), [Australia](../australia/) ah [Antarctica](../antarctica/).
 
 ## Dŷr Reniar
 
@@ -46,7 +46,7 @@ Heleg doba Antarctica. Ennas, Edain ú-guiar.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-On Earth, there are seven great lands (continents): [Africa](../africa/), [Asia](../asia/), [Europe](../europe/), North America, South America, [Australia](../australia/) and [Antarctica](../antarctica/).
+On Earth, there are seven great lands (continents): [Africa](../africa/), [Asia](../asia/), [Europe](../europe/), [North America](../north-america/), [South America](../south-america/), [Australia](../australia/) and [Antarctica](../antarctica/).
 
 ### The lands wander
 The lands wander, but very little: about 2–5 cm in a year.

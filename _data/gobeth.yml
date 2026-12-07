@@ -68,6 +68,7 @@
   - europe
   - ganges
   - morocco
+  - south-america
 - sindarin: ael
   english: lake, pool
   tag: A
@@ -238,6 +239,7 @@
   - ram
   - rhiw
   - sir
+  - south-america
   - vietnam
 - sindarin: ang
   english: iron
@@ -498,6 +500,7 @@
   - netherlands
   - new-zealand
   - nigeria
+  - north-america
   - parf
   - peru
   - philippines
@@ -506,6 +509,7 @@
   - raw
   - romania
   - saudi-arabia
+  - south-america
   - sweden
   - thailand
   - torchal
@@ -1038,6 +1042,7 @@
   pages:
   - amar
   - asia
+  - south-america
   - yangtze
 - sindarin: dag-
   english: to slay
@@ -1173,6 +1178,7 @@
   - netherlands
   - new-zealand
   - nigeria
+  - north-america
   - norway
   - pakistan
   - peru
@@ -1186,6 +1192,7 @@
   - sahara
   - saudi-arabia
   - south-africa
+  - south-america
   - spain
   - sweden
   - switzerland
@@ -1248,8 +1255,10 @@
   - ganges
   - mississippi
   - nil
+  - north-america
   - rhine
   - sir
+  - south-america
   - volga
   - yangtze
 - sindarin: dúlin
@@ -1576,6 +1585,7 @@
   - mexico
   - morocco
   - nil
+  - north-america
   - norway
   - rhine
   - rhyn
@@ -1636,6 +1646,7 @@
   - gaearon
   - ganges
   - new-zealand
+  - north-america
   - portugal
   - rapa-nui
 - sindarin: gaes
@@ -2069,6 +2080,7 @@
   - reniad-aewin
   - rhyn
   - south-africa
+  - south-america
   - vietnam
   - volga
 - sindarin: harna-
@@ -2294,6 +2306,7 @@
   - mediterranean
   - mesopotamia
   - mongolia
+  - north-america
   - tinnu
 - sindarin: imlad
   english: deep valley
@@ -4466,6 +4479,7 @@
   - napoleon
   - naurorod
   - new-zealand
+  - north-america
   - philippines
   - rapa-nui
   - tol
