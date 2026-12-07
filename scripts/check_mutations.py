@@ -9,6 +9,10 @@ historically nasal words like bâr/dôr/gil): read each one, don't auto-fix.
 Usage: python3 scripts/check_mutations.py [pennais/foo.md ...]
 """
 import glob, re, sys
+import os
+# m- headwords from the word list (plain regex: this script runs without pyyaml).
+_GOB = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '_data', 'gobeth.yml')
+M_HEAD = sorted(set(re.findall(r"^- sindarin: (m[^\s'\"]+)$", open(_GOB).read(), re.M))) or ['menel']
 
 MUTABLE = "bcdghmptsBCDGHMPTS"
 SKIP = {'guia', 'guiar', 'moth', 'mâr', 'mair', 'mas', 'sindarin', 'mars', 'dae', 'mi', 'trî', 'sui', 'pen', 'mîn', 'tâd', 'neledh', 'canad', 'leben',
@@ -136,6 +140,10 @@ for f in files:
         # mi/na/trî/or/pen soften p/t/c: an unmutated lowercase p/t/c word after them is an error (mi parf → mi barf).
         for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en) \[?([ptc](?!h)[a-zâêîôûŷ']+)", line):
             print(f"{f}\tprep-ptc\t{m.group(0)} (soft: p→b, t→d, c→g)")
+        # Word-list headwords in m- soften to v- after soft triggers (mi menel → mi venel, a mîr → a vîr).
+        # [mb-] words are headed b- (bâr → mi mâr), so they are not in M_HEAD and stay allowed.
+        for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en|[Aa]|[Ss]ui) \[?(" + "|".join(map(re.escape, M_HEAD)) + r")\b", line):
+            print(f"{f}\tm-soft\t{m.group(0)} (m → v after a soft trigger)")
         # felf is the NS coinage 'feeling'; 'wave(s)' is singular falf (plural unattested).
         for m in re.finditer(r"\b[Ff]elf\b", line):
             print(f"{f}\tfelf\t{m.group(0)} (use falf: felf means 'feeling')")

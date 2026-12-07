@@ -508,6 +508,7 @@
   - morocco
   - moscow
   - naur-anor
+  - neldor
   - nepal
   - netherlands
   - new-york
@@ -705,6 +706,7 @@
   - anorgared
   - calen
   - crui
+  - ereg
   - glae
   - ireland
   - lass
@@ -767,6 +769,7 @@
   - loth
   - menel
   - menelvagor
+  - neldor
 - sindarin: caras
   english: city
   tag: A
@@ -1444,6 +1447,12 @@
   - iaf
   - mornechui
   - pechof
+- sindarin: ereg
+  english: holly, thorn
+  tag: A
+  note: S.; plural unattested (Eregion 'Holly-region')
+  pages:
+  - ereg
 - sindarin: eria-
   english: to rise
   tag: A
@@ -1746,9 +1755,11 @@
   - brethil
   - buddha
   - cordof
+  - ereg
   - galadh
   - gelaidh-iaur
   - imlad
+  - neldor
   - nim
   - parf
   - pechof
@@ -2344,6 +2355,7 @@
   - in
   - lui-in
   - malen
+  - neldor
 - sindarin: îdh
   english: rest, repose
   tag: A
@@ -2624,9 +2636,11 @@
   pages:
   - brethil
   - calen
+  - ereg
   - galadh
   - lass
   - malen
+  - neldor
 - sindarin: lasta-
   english: to listen, hear
   tag: A
@@ -3340,6 +3354,12 @@
   note: regular passive participle (-nnen) of attested nedia-; form not attested
   pages:
   - gwath
+- sindarin: neldor
+  english: beech
+  tag: A
+  note: S.; plural unattested (Neldoreth)
+  pages:
+  - neldor
 - sindarin: neledh
   english: three
   tag: A
@@ -3727,12 +3747,14 @@
   - dante
   - darwin
   - einstein
+  - ereg
   - imlad
   - leonardo
   - luin
   - lungthaes
   - mith
   - morn
+  - neldor
   - new-zealand
   - nim
   - parf
@@ -3971,6 +3993,7 @@
   note: mi + soft → mi rhîw
   pages:
   - arctic-ocean
+  - ereg
   - finland
   - in
   - lui-in
@@ -4288,6 +4311,7 @@
   - finland
   - galadh
   - levain
+  - neldor
   - taur
 - sindarin: tavor
   english: woodpecker
@@ -4417,6 +4441,7 @@
   - amar
   - ang
   - doron
+  - ereg
   - gond
   - mir
   - nelig
