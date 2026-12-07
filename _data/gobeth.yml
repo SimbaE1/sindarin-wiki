@@ -332,6 +332,7 @@
   - france
   - greece
   - korea
+  - mongolia
   - napoleon
   - orod
   - raw
@@ -469,12 +470,14 @@
   - gwaew
   - gwimmaf
   - hal
+  - indonesia
   - ireland
   - kenya
   - morocco
   - naur-anor
   - nepal
   - netherlands
+  - new-zealand
   - nigeria
   - parf
   - peru
@@ -687,6 +690,7 @@
   - galas
   - glist
   - mirybin
+  - new-zealand
   - norn
   - rad-nen
   - teithad
@@ -725,6 +729,7 @@
   - ethiopia
   - france
   - germany
+  - indonesia
   - ireland
   - italy
   - kenya
@@ -1095,14 +1100,17 @@
   - finland
   - france
   - germany
+  - indonesia
   - ireland
   - italy
   - kenya
   - korea
   - mexico
+  - mongolia
   - morocco
   - nepal
   - netherlands
+  - new-zealand
   - nigeria
   - norway
   - peru
@@ -1540,6 +1548,7 @@
   - australia
   - cirion
   - gaearon
+  - new-zealand
   - portugal
   - rapa-nui
 - sindarin: gaes
@@ -2361,13 +2370,16 @@
   - gandhi
   - glim
   - gobem
+  - indonesia
   - ireland
   - italy
   - kenya
   - lam
   - lind
+  - mongolia
   - morocco
   - netherlands
+  - new-zealand
   - nigeria
   - norway
   - peru
@@ -3062,6 +3074,7 @@
   - falas
   - fuji
   - iceland
+  - indonesia
   - italy
   - japan
   - naurorod
@@ -3372,6 +3385,7 @@
   - hippocrates
   - in
   - magellan
+  - mongolia
   - reniad
   - socrates
   - tol
@@ -3473,6 +3487,7 @@
   - lungthaes
   - mith
   - morn
+  - new-zealand
   - nim
   - parf
   - partham-alexandria
@@ -3758,6 +3773,7 @@
   pages:
   - ardh-mongol
   - cervantes
+  - mongolia
   - persia
   - roch
   - troy
@@ -3935,6 +3951,7 @@
   note: before the noun (house choice)
   pages:
   - lhaw
+  - new-zealand
   - ranc
   - teleg
 - sindarin: tadui
@@ -4303,9 +4320,11 @@
   - denmark
   - greenland
   - iceland
+  - indonesia
   - ireland
   - napoleon
   - naurorod
+  - new-zealand
   - rapa-nui
   - tol
 - sindarin: tol-
