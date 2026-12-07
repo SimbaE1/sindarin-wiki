@@ -76,6 +76,7 @@
   - finland
   - hal
   - sir
+  - sommor
   - switzerland
 - sindarin: aes
   english: cooked food
@@ -93,6 +94,7 @@
   - both
   - minuial
   - och
+  - sommor
   - teleg
 - sindarin: aglad
   english: lightning
@@ -330,6 +332,7 @@
   - korea
   - napoleon
   - orod
+  - raw
   - ri
 - sindarin: aras
   english: deer
@@ -473,6 +476,7 @@
   - peru
   - poland
   - portugal
+  - raw
   - sweden
   - torchal
   - vietnam
@@ -945,7 +949,9 @@
   - imlad
   - meleth
   - nigol
+  - pechof
   - rusc
+  - sommor
 - sindarin: cuil
   english: life
   tag: A
@@ -1286,6 +1292,7 @@
   - galadh
   - iaf
   - mornechui
+  - pechof
 - sindarin: eria-
   english: to rise
   tag: A
@@ -1573,6 +1580,7 @@
   - imlad
   - nim
   - parf
+  - pechof
 - sindarin: galas
   english: plant, growth
   tag: A
@@ -1679,6 +1687,7 @@
   - glae
   - imlad
   - ireland
+  - laboth
   - maf
   - midh
   - minuial
@@ -2287,6 +2296,12 @@
   pages:
   - genediad
   - ithil
+- sindarin: laboth
+  english: hare, rabbit
+  tag: E
+  note: ᴺS. [G.], kept by Eldamo; l unchanged by soft mutation
+  pages:
+  - laboth
 - sindarin: lad
   english: zero, nothing
   tag: N
@@ -2409,7 +2424,10 @@
   note: pl. levain
   pages:
   - kenya
+  - laboth
   - levain
+  - pechof
+  - raw
   - roch
   - teleg
 - sindarin: leben
@@ -2489,6 +2507,7 @@
   note: 'predicate: no mutation'
   pages:
   - angroch
+  - laboth
   - lhug
   - roch
   - tuilinn
@@ -2682,11 +2701,14 @@
   - gobem
   - hunc
   - hwand
+  - laboth
   - maf
   - naeag
   - nigol
   - och
   - orod
+  - pechof
+  - raw
   - roch
   - torchal
   - uil
@@ -2906,12 +2928,14 @@
   - mith
   - roch
 - sindarin: mîw
-  english: tiny
+  english: small
   tag: A
   note: dae + soft → dae vîw
   pages:
   - fanui
   - half
+  - laboth
+  - pechof
   - tin
 - sindarin: moe
   english: soft
@@ -3092,6 +3116,7 @@
   - mornechui
   - nen
   - netherlands
+  - sommor
   - suithlas
 - sindarin: nesta-
   english: to heal
@@ -3469,6 +3494,12 @@
   - nestad
   - paw-vorn
   - penicillin
+- sindarin: pechof
+  english: squirrel
+  tag: N
+  note: 'Lokyt; subject: no mutation'
+  pages:
+  - pechof
 - sindarin: ped-
   english: to say, speak
   tag: A
@@ -3584,6 +3615,12 @@
   - amar
   - mars
   - rendir
+- sindarin: raw
+  english: lion
+  tag: E
+  note: ᴺS. [N.], vetted by HSD; r unchanged by soft mutation; plural unattested
+  pages:
+  - raw
 - sindarin: rem
   english: net, mesh
   tag: A
@@ -3856,6 +3893,12 @@
   - suithlas
   - thim
   - ylf
+- sindarin: sommor
+  english: duck, waterfowl
+  tag: N
+  note: Hialmr (2018), from somma- 'to dive'; soft → hommor
+  pages:
+  - sommor
 - sindarin: sui
   english: like, as
   tag: A

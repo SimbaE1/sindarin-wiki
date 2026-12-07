@@ -35,6 +35,10 @@ Edain agorer vellyn o levain: hui, muig, rych.
 
 Edain negir daur, a laew levain firir.
 
+## Levain Vîw a Velig
+
+[Raw](../raw/) (lion), [pechof](../pechof/) (squirrel), [laboth](../laboth/) (hare) a [sommor](../sommor/) (duck): levain.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -51,4 +55,7 @@ People made friends of animals: dogs, cats, horses.
 
 ### Dying animals
 People slay (cut down) forests, and many animals die.
+
+### Small and great animals
+[Lion](../raw/), [squirrel](../pechof/), [hare](../laboth/) and [duck](../sommor/): animals.
 </details>
