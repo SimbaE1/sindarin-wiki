@@ -17,6 +17,7 @@
   tag: A
   note: pl. edain
   pages:
+  - athens
   - edain
 - sindarin: adar
   english: father
@@ -181,6 +182,7 @@
   note: pl. emyn
   pages:
   - amon
+  - athens
   - orod
 - sindarin: amrûn
   english: sunrise, east
@@ -449,6 +451,7 @@
   pages:
   - barad
   - france
+  - paris
 - sindarin: baran
   english: brown
   tag: A
@@ -474,8 +477,10 @@
   - africa
   - argentina
   - asia
+  - athens
   - austria
   - brazil
+  - cairo
   - canada
   - cervantes
   - cuba
@@ -502,6 +507,7 @@
   - nigeria
   - north-america
   - parf
+  - paris
   - peru
   - philippines
   - poland
@@ -515,6 +521,7 @@
   - torchal
   - ukraine
   - united-states
+  - venice
   - vietnam
   - volga
   - yangtze
@@ -719,6 +726,7 @@
   note: 3sg câr → gâr after a noun
   pages:
   - aedh
+  - athens
   - bothol
   - colombia
   - cuil
@@ -750,10 +758,12 @@
   - alexander
   - annon
   - argentina
+  - athens
   - austria
   - babylon
   - bar
   - brazil
+  - cairo
   - canada
   - caras
   - carthage
@@ -783,6 +793,7 @@
   - netherlands
   - nigeria
   - pakistan
+  - paris
   - persia
   - peru
   - philippines
@@ -801,6 +812,7 @@
   - turkey
   - ukraine
   - united-states
+  - venice
   - vietnam
   - volga
   - yangtze
@@ -1255,6 +1267,7 @@
   - amazonas
   - asia
   - baran
+  - cairo
   - danube
   - europe
   - ganges
@@ -1879,6 +1892,7 @@
   note: a + soft → a 'ond
   pages:
   - ast
+  - athens
   - australia
   - babylon
   - bothol
@@ -2260,6 +2274,7 @@
   pages:
   - amar
   - annabon-iaur
+  - athens
   - cair
   - copernicus
   - czechia
@@ -2417,6 +2432,7 @@
   note: 'after a noun: vowel unchanged'
   pages:
   - aristotle
+  - athens
   - buddha
   - confucius
   - copernicus
@@ -2836,6 +2852,7 @@
   - cair
   - danube
   - lunt
+  - venice
 - sindarin: lûr
   english: sleep
   tag: E
@@ -3294,6 +3311,7 @@
   - netherlands
   - sommor
   - suithlas
+  - venice
 - sindarin: nesta-
   english: to heal
   tag: A
@@ -3379,6 +3397,7 @@
   - noriod
   - norn
   - rad
+  - venice
 - sindarin: norn
   english: wheel
   tag: E
@@ -3480,6 +3499,7 @@
   - linnas
   - nepal
   - orod
+  - paris
 - sindarin: oreth
   english: hour
   tag: N
@@ -3853,6 +3873,7 @@
   - rad-silk
   - reniad
   - spain
+  - venice
 - sindarin: reniad
   english: voyage, wandering
   tag: C
@@ -3995,8 +4016,9 @@
 - sindarin: sath
   english: part
   tag: N
-  note: pl. saith
+  note: 'predicate: no mutation'
   pages:
+  - cairo
   - dorrinc
   - ethiopia
   - gaearon
@@ -4057,6 +4079,7 @@
   - nil
   - orod
   - pakistan
+  - paris
   - rad
   - sir
   - thames
@@ -4073,11 +4096,13 @@
   note: → hiria (after subject)
   pages:
   - agladvalt
+  - cairo
   - danube
   - ganges
   - hungary
   - mississippi
   - nen
+  - paris
   - rhine
   - romania
   - sir

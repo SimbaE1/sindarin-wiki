@@ -23,7 +23,7 @@ words:
 
 ## Paris
 
-Caras veleg: Paris. Mi Paris, *Eiffel Tower*: [barad](../barad/) orchal.
+Caras veleg: [Paris](../paris/). Mi Paris, *Eiffel Tower*: [barad](../barad/) orchal.
 
 ## Napoleon
 
@@ -39,7 +39,7 @@ Lam France: French.
 **France**: a land in Europe.
 
 ### Paris
-The great city: Paris. In Paris, the *Eiffel Tower*: a tall [tower](../barad/).
+The great city: [Paris](../paris/). In Paris, the *Eiffel Tower*: a tall [tower](../barad/).
 
 ### Napoleon
 [Napoleon](../napoleon/): king of France. [Marie Curie](../curie/): a learned person in France.

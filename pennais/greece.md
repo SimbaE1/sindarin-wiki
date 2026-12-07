@@ -22,7 +22,7 @@ words:
   - [aran, king, A, "predicate: no mutation"]
 ---
 
-**Greece Iaur**: gwaith veleg, os 2500 în nui hí. Caras veleg: Athens.
+**Greece Iaur**: gwaith veleg, os 2500 în nui hí. Caras veleg: [Athens](../athens/).
 
 ## Ist
 
@@ -43,7 +43,7 @@ Mi Olympia, Edain Greece nerir a vaethar. Hí, Edain bain ennas mi [Olympics](..
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Ancient Greece**: a great people, about 2500 years before now. The great city: Athens.
+**Ancient Greece**: a great people, about 2500 years before now. The great city: [Athens](../athens/).
 
 ### Knowledge
 The people of Greece knew many things: [Socrates](../socrates/), [Plato](../plato/), [Aristotle](../aristotle/) (all knowledge), [Pythagoras](../pythagoras/) (mathematics), [Hippocrates](../hippocrates/) (medicine).

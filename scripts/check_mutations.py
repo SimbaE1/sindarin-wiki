@@ -130,6 +130,9 @@ for f in files:
         # a(h) 'and' takes soft mutation here (house rule): a ph- form is sibilant mutation (a phae → a bae).
         for m in re.finditer(r"\b[Aa]h? ph[\wâêîôûŷ']*", line):
             print(f"{f}\ta-ph\t{m.group(0)} (house rule: soft after a, p → b)")
+        # ab means 'after' (time), never 'by/near': ab + a place name is suspect (ab Cairo, ab Gaear).
+        for m in re.finditer(r"\b[Aa]b \[?[A-Z'][\wâêîôûŷ']*", line):
+            print(f"{f}\tab-place\t{m.group(0)} (ab = 'after', not 'by')")
         # felf is the NS coinage 'feeling'; 'wave(s)' is singular falf (plural unattested).
         for m in re.finditer(r"\b[Ff]elf\b", line):
             print(f"{f}\tfelf\t{m.group(0)} (use falf: felf means 'feeling')")
