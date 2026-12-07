@@ -21,7 +21,7 @@ words:
 
 ## Ceraid
 
-Ceraid velig: New York, Washington, Los Angeles.
+Ceraid velig: [New York](../new-york/), Washington, Los Angeles.
 
 ## Grand Canyon
 
@@ -37,7 +37,7 @@ Lam United States: English.
 **The United States**: a great land in [North America](../north-america/), between [Canada](../canada/) and [Mexico](../mexico/).
 
 ### Cities
-Great cities: New York, Washington, Los Angeles.
+Great cities: [New York](../new-york/), Washington, Los Angeles.
 
 ### Grand Canyon
 In the United States, the [Grand Canyon](../grand-canyon/) and the [Mississippi](../mississippi/).

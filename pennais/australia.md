@@ -28,6 +28,10 @@ Mi Australia, Uluru: gond veleg garan.
 
 Australia: [tol](../tol/) veleg mi ['aearon](../gaearon/).
 
+## Sydney
+
+[Sydney](../sydney/): caras veleg mi Australia.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +42,7 @@ In Australia, Uluru: a great red stone.
 
 ### Sea
 Australia: a great [island](../tol/) in the [ocean](../gaearon/).
+
+### Sydney
+[Sydney](../sydney/): a great city in Australia.
 </details>

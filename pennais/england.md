@@ -22,7 +22,7 @@ words:
 
 ## London
 
-Caras veleg: London. [Thames](../thames/) hiria trî London. Lam England: Ingles.
+Caras veleg: [London](../london/). [Thames](../thames/) hiria trî London. Lam England: Ingles.
 
 ## Edain
 
@@ -38,7 +38,7 @@ Mi England, [Shakespeare](../shakespeare/), [Newton](../newton/) a [Darwin](../d
 **England**: a land in Europe, on a great [island](../tol/).
 
 ### London
-The great city: London. The [Thames](../thames/) flows through London. The language of England: English.
+The great city: [London](../london/). The [Thames](../thames/) flows through London. The language of England: English.
 
 ### People
 In England, [Shakespeare](../shakespeare/), [Newton](../newton/) and [Darwin](../darwin/).

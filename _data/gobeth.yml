@@ -444,6 +444,7 @@
   - panas
   - pompeii
   - sir
+  - sydney
   - tavor
   - tobas
 - sindarin: barad
@@ -501,12 +502,14 @@
   - iraq
   - ireland
   - kenya
+  - london
   - mississippi
   - morocco
   - moscow
   - naur-anor
   - nepal
   - netherlands
+  - new-york
   - new-zealand
   - nigeria
   - north-america
@@ -521,6 +524,7 @@
   - saudi-arabia
   - south-america
   - sweden
+  - sydney
   - thailand
   - tokyo
   - torchal
@@ -792,12 +796,14 @@
   - israel
   - italy
   - kenya
+  - london
   - mississippi
   - morocco
   - moscow
   - naurorod
   - nepal
   - netherlands
+  - new-york
   - nigeria
   - pakistan
   - paris
@@ -813,6 +819,7 @@
   - spain
   - sparta
   - sweden
+  - sydney
   - tan
   - thailand
   - tokyo
@@ -1064,6 +1071,7 @@
   pages:
   - amar
   - asia
+  - new-york
   - pacific
   - south-america
   - southern-ocean
@@ -1201,6 +1209,7 @@
   - morocco
   - nepal
   - netherlands
+  - new-york
   - new-zealand
   - nigeria
   - north-america
@@ -2721,6 +2730,7 @@
   - linnas
   - mozart
   - shakespeare
+  - sydney
 - sindarin: linna-
   english: to sing
   tag: A
@@ -2767,6 +2777,8 @@
   pages:
   - lond
   - mith
+  - new-york
+  - sydney
 - sindarin: lor-
   english: to sleep
   tag: E
@@ -3248,6 +3260,7 @@
   pages:
   - bothol
   - iceland
+  - london
   - naur
   - tin
 - sindarin: naurorod
@@ -4260,6 +4273,7 @@
   - homer
   - inca
   - lam-gonodoed
+  - london
   - lungthaes
   - mozart
   - newton
