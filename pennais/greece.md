@@ -30,7 +30,7 @@ Edain Greece istar laew naid: [Socrates](../socrates/), [Plato](../plato/), [Ari
 
 ## Tîw Greek
 
-Edain Greece deithar mi dîw Greek. Tîw Latin delir o dîw Greek.
+Edain Greece deithar mi dîw Greek. Tîw Latin delir o tîw Greek.
 
 ## Olympia
 

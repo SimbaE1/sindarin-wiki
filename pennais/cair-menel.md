@@ -14,7 +14,7 @@ facts:
 words:
   - [cair menel, "spaceship (lit. 'sky-ship')", C, "pl. cair menel"]
   - [gaud, device, A, "i 'aud"]
-  - [padra-, to walk, A, "past 3sg padrant (-nt); plural past unattested: avoid"]
+  - [padra-, to walk, A, "past 3sg padrant → badrant after a subject; plural past unattested: avoid"]
   - [bâr, house, A, "[mb-]; mi mâr"]
 ---
 
@@ -26,7 +26,7 @@ Mi în 1957, Sputnik i 'aud vinui mi Ilu. Mi în 1961, Yuri Gagarin i adan vinui
 
 ## Ithil
 
-Mi în 1969, Neil Armstrong padrant mi Ithil.
+Mi în 1969, Neil Armstrong badrant mi Ithil.
 
 ## Bâr mi Ilu
 

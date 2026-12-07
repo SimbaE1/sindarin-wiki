@@ -121,6 +121,9 @@ for f in files:
         # iaur has no attested plural: not after a plural noun (Lhŷg Iaur is a fixed coined name).
         for m in re.finditer(r"\b(Edain|edain|levain|eryd|emyn|aelin|lyth|cîr|gîr|tyl|elin|nelig|lebir|duil|yrch|eilph|aewin|hîn|chîn|rîn|nîr|nŷr|egil|perin|naid|nîn)\s+iaur\b", line):
             print(f"{f}\tiaur-pl\t{m.group(0)} (iaur has no attested plural: 'o lû iaur')")
+        # o / os / egor cause no mutation: a softened initial after them is wrong (o dîw → o tîw).
+        for m in re.finditer(r"\b([Oo]s?|egor) (dîw|gair|gîr|garas|barf|bain|dol|'aear|'aearon|nôr|nŷr|vaf|vâb|venel|'alas|'ond|'lae|'wae|'waew|chammad|chîn|chui|galad|gerth)\b", line):
+            print(f"{f}\to-none\t{m.group(0)} (o/os/egor: no mutation)")
         # nef means 'on this side of', not 'near'; no word for 'near'.
         if re.search(r"\bnef\b", line):
             print(f"{f}\tnef\tnef is 'on this side of', not 'near': rephrase")
@@ -145,6 +148,11 @@ for f in files:
         # Unattested pasts: cen- 'see' → egin (like men- → evin), ista- 'know' → istas.
         for m in re.finditer(r"\b([cg]enant|istant)\b", line):
             print(f"{f}\tpast\t{m.group(0)} (→ {'istas' if m.group(1) == 'istant' else 'egin'})")
+        # Past -ant with unsoftened c/p/t right after a word (Homer teithant → deithant).
+        for m in re.finditer(r"(\b[\wâêîôûŷ']+)\s+([cptCPT](?!h)[\wâêîôûŷ']*ant)\b", line):
+            if m.group(1).lower() in GEN_SKIP_PREV | NUMS or m.group(2).lower() in ('cenant', 'istant', 'pant'):
+                continue
+            print(f"{f}\tpast-subj\t{m.group(0)} (soften after the subject)")
         # cuia- 'live' softens to guia; 'uia is a double mutation.
         for m in re.finditer(r"'uiar?\b", line):
             print(f"{f}\tcuia\t{m.group(0)} (cuia- → guia, not 'uia)")

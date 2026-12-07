@@ -15,7 +15,7 @@ words:
   - [agorer, "(they) made", A, "plural past of car- (VT50/18)"]
   - [roch, horse, A, "r unchanged by soft mutation"]
   - [tawar, "wood (material)", A, "o: no mutation"]
-  - [teitha-, to write, A, "past 3sg teithant"]
+  - [teitha-, to write, A, "past teithant → deithant after a subject"]
 ---
 
 **Troy**: [caras](../caras/) iaur mi Anatolia.
@@ -26,7 +26,7 @@ Edain o [Greece](../greece/) agorer [roch](../roch/) o [tawar](../tawar/). Mi ro
 
 ## Homer
 
-Homer teithant *Iliad*.
+Homer deithant *Iliad*.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

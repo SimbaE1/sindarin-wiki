@@ -25,7 +25,7 @@ words:
   - [thag-, "to draw, pull", N, Hialmr]
   - [thaes, "attraction, pull", N, Hialmr]
   - [laud, tide, E, ""]
-  - [padra-, to walk, A, "past 3sg padrant (-nt); plural past unattested: avoid"]
+  - [padra-, to walk, A, "past 3sg padrant → badrant after a subject; plural past unattested: avoid"]
   - [minui, first, A, "→ vinui (soft, after noun)"]
   - [perin, half, A, "a + soft → a berin"]
 ---
@@ -44,7 +44,7 @@ Ithil thâg i 'aear. I thaes gâr i laud: ilaurui i 'aear eria a dhanna.
 
 ## Edain mi Ithil
 
-Mi în 1969, Neil Armstrong padrant mi Ithil: i adan vinui mi Ithil.
+Mi în 1969, Neil Armstrong badrant mi Ithil: i adan vinui mi Ithil.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

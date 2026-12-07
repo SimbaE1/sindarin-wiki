@@ -14,7 +14,7 @@ facts:
 words:
   - [caras, city, A, ""]
   - [sîr, river, A, "na + soft → na hîr"]
-  - [teitha-, to write, A, "past teithant"]
+  - [teitha-, to write, A, "past teithant → deithant after a subject"]
   - [theinas, "law, rule", N, "th unchanged by soft mutation"]
   - [gond, stone, A, "mi + soft → mi 'ond"]
   - [cant, "shape, form", A, "pl. cent; a + soft → a gent"]
@@ -24,7 +24,7 @@ words:
 
 ## Hammurabi
 
-Aran Hammurabi teithant theinas mi 'ond.
+Aran Hammurabi deithant theinas mi 'ond.
 
 ## Annon Ishtar
 
