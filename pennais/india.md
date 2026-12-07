@@ -28,6 +28,10 @@ Mi nôr Sîr Indus, ceraid velig 'alar: Harappa, Mohenjo-daro.
 
 Edain India agorer lad (0). Gwenyd hí (1, 2, 3...) delir o India.
 
+## Gandhi
+
+[Gandhi](../gandhi/) o India.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +42,7 @@ In the land of the Indus River, great cities grew: Harappa, Mohenjo-daro.
 
 ### Numbers
 The people of India made zero (0). The numbers of now (1, 2, 3…) come from India.
+
+### Gandhi
+[Gandhi](../gandhi/) was from India.
 </details>

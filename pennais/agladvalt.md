@@ -47,6 +47,10 @@ Agladvalt vîw hiria mi ind a vi chûn.
 
 Agladvalt veleg dâg. Avo nabo urun i hiria agladvalt.
 
+## Edain o Agladvalt
+
+[Edison](../edison/) a [Tesla](../tesla/): Edain istui o agladvalt.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -66,4 +70,7 @@ Small electricity flows in the mind (brain) and in the heart.
 
 ### Don't!
 Great electricity kills. Don't grab copper that electricity flows through.
+
+### People of electricity
+[Edison](../edison/) and [Tesla](../tesla/): learned people of electricity.
 </details>
