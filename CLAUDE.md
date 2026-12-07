@@ -25,6 +25,7 @@ A Jekyll site on GitHub Pages: a small encyclopedia written in Neo-Sindarin abou
 4d. **Check the translation lines up**: `python3 scripts/check_parallel.py pennais/<new>.md` (same sections, same sentence count per section).
 4e. **Check tags agree**: `<venv>/bin/python scripts/check_tags.py` (a word must carry the same A/E/N/C/? tag in every article; copy the tag from `_data/gobeth.yml`).
 4f. **Check vocabulary**: `<venv>/bin/python scripts/check_vocab.py pennais/<new>.md` lists words not in the word list (after undoing mutations). Each hit is a typo (*rîw* for *rhîw*), an untagged word, or a loan that should be *italic*.
+4g. **Before every commit, run `scripts/check_all.sh`** (no arguments: it checks every article changed since the last commit, including small link sections added to existing articles). It exits 1 on any definite error (*a suithlas* → *a huithlas*, *o vaf*, *laew* misuse...). Edits to existing articles slipped past once when only the new files were checked.
 5. **Tag new words** in the article's `words:` front matter and add any new ones to `_data/gobeth.yml`.
 6. **The English translation must match the Sindarin**, meaning for meaning. Don't let it smooth over what the Sindarin actually says.
 

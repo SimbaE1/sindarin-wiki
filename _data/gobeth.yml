@@ -163,6 +163,7 @@
   - amar
   - anor
   - copernicus
+  - in
 - sindarin: ammen
   english: to us, for us
   tag: A
@@ -300,6 +301,7 @@
   - anor
   - copernicus
   - gwaew
+  - in
 - sindarin: Anordhû
   english: solar eclipse (lit. 'sun-night')
   tag: C
@@ -390,10 +392,11 @@
 - sindarin: aur
   english: day, morning
   tag: A
-  note: ''
+  note: after a number (house choice)
   pages:
   - aur
   - genediad
+  - in
   - lu
 - sindarin: aur and
   english: long day (midsummer)
@@ -449,6 +452,7 @@
   pages:
   - bas
   - bloss
+  - bothol
 - sindarin: beleg
   english: big, great
   tag: A
@@ -513,6 +517,7 @@
   note: → vôr (soft)
   pages:
   - anor
+  - bothol
   - naur
 - sindarin: born
   english: hot
@@ -538,6 +543,7 @@
   note: Gnomish; mi + soft → mi vothol
   pages:
   - bas
+  - bothol
 - sindarin: brant
   english: cooked, baked
   tag: E
@@ -676,6 +682,7 @@
   note: 3sg câr → gâr after a noun
   pages:
   - aedh
+  - bothol
   - cuil
   - galas
   - glist
@@ -1349,6 +1356,7 @@
   pages:
   - aew
   - ethuil
+  - in
   - lui-in
 - sindarin: falas
   english: beach, shore
@@ -1758,6 +1766,7 @@
   - ast
   - australia
   - babylon
+  - bothol
   - corod-gond
   - gond
   - grand-canyon
@@ -2143,6 +2152,7 @@
   pages:
   - galadh
   - iavas
+  - in
   - lui-in
   - malen
 - sindarin: îdh
@@ -2194,9 +2204,10 @@
 - sindarin: în
   english: year
   tag: A
-  note: ''
+  note: 'mi + soft: vowel unchanged'
   pages:
   - genediad
+  - in
   - lu
 - sindarin: ind
   english: mind, inner thought
@@ -2317,6 +2328,7 @@
   note: ''
   pages:
   - hammad
+  - in
   - laer
   - lui-in
 - sindarin: laew
@@ -3041,8 +3053,9 @@
 - sindarin: naur
   english: fire
   tag: A
-  note: 'a + soft: n unchanged'
+  note: 'subject: no mutation'
   pages:
+  - bothol
   - iceland
   - naur
   - tin
@@ -3362,6 +3375,7 @@
   - aristotle
   - copernicus
   - hippocrates
+  - in
   - magellan
   - reniad
   - socrates
@@ -3659,6 +3673,7 @@
   - fuji
   - hal
   - homer
+  - in
   - magellan
   - marco-polo
   - naeag
@@ -3687,6 +3702,7 @@
   note: mi + soft → mi rhîw
   pages:
   - finland
+  - in
   - lui-in
   - pess
   - rhiw

@@ -30,7 +30,7 @@ words:
 
 ## Cared Bas
 
-Edain gerir mas o lû anann. Bas brant mi vothol.
+Edain gerir mas o lû anann. Bas brant mi [vothol](../bothol/).
 
 ## Bas mi Amar
 
@@ -46,7 +46,7 @@ Os 14 000 în nui hí, Edain agorer mas vinui.
 **Bread** is food made from flour, water and salt. Flour is made from wheat or grain.
 
 ### Making bread
-People have made bread for a long time. Bread is baked in an oven.
+People have made bread for a long time. Bread is baked in an [oven](../bothol/).
 
 ### Bread in the world
 In many lands, bread is the first food.
