@@ -24,7 +24,7 @@ words:
 
 ## Danube
 
-Danube hiria trî Romania na 'Aear Vorn.
+[Danube](../danube/) hiria trî Romania na 'Aear Vorn.
 
 ## Bucharest
 
@@ -40,7 +40,7 @@ Lam Romania: Romanian, lam o Latin.
 **Romania**: a land in Europe.
 
 ### Danube
-The Danube flows through Romania to the Black Sea.
+The [Danube](../danube/) flows through Romania to the Black Sea.
 
 ### Bucharest
 A great [city](../caras/) in Romania: Bucharest.

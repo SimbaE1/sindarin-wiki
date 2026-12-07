@@ -93,6 +93,7 @@
   pages:
   - aew
   - both
+  - danube
   - minuial
   - och
   - sommor
@@ -470,6 +471,7 @@
   - cervantes
   - cuba
   - dante
+  - danube
   - denmark
   - ethiopia
   - gwaew
@@ -616,6 +618,7 @@
   - cair
   - cirion
   - columbus
+  - danube
   - forodwaith
   - gaearon
   - gwimmaf
@@ -740,6 +743,7 @@
   - cuba
   - czechia
   - dante
+  - danube
   - denmark
   - edain
   - england
@@ -1120,6 +1124,7 @@
   - cleopatra
   - colombia
   - czechia
+  - danube
   - denmark
   - dor-parch
   - dyr
@@ -1213,6 +1218,7 @@
   pages:
   - amazonas
   - baran
+  - danube
   - nil
   - sir
 - sindarin: dúlin
@@ -1573,6 +1579,7 @@
   - amazonas
   - brass
   - columbus
+  - danube
   - denmark
   - gaearon
   - gandhi
@@ -2753,6 +2760,7 @@
   note: pl. lynt
   pages:
   - cair
+  - danube
   - lunt
 - sindarin: lûr
   english: sleep
@@ -2941,8 +2949,9 @@
 - sindarin: methed
   english: end
   tag: A
-  note: pen + soft → pen vethed
+  note: mi + soft → mi vethed
   pages:
+  - danube
   - gwanod
   - lu-heleg
 - sindarin: mîdh
@@ -3742,6 +3751,7 @@
   - cirion
   - columbus
   - copernicus
+  - danube
   - darwin
   - dyr
   - einstein
@@ -3977,6 +3987,7 @@
   note: → hiria (after subject)
   pages:
   - agladvalt
+  - danube
   - hungary
   - nen
   - romania
@@ -4410,6 +4421,7 @@
   - aras
   - aztec
   - constantinople
+  - danube
   - ethiopia
   - ethuil
   - falas
