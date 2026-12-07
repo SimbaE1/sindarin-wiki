@@ -27,6 +27,10 @@ Mi Switzerland, [eryd](../orod/) a laew [aelin](../ael/).
 
 Lem Switzerland: German, French, Italian a Romansh.
 
+## Rhine
+
+O Switzerland, [Rhine](../rhine/) hiria na forod.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +41,7 @@ In Switzerland, [mountains](../orod/) and many [lakes](../ael/).
 
 ### Languages
 The languages of Switzerland: German, French, Italian and Romansh.
+
+### Rhine
+From Switzerland, the [Rhine](../rhine/) flows to the north.
 </details>

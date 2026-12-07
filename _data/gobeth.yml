@@ -65,6 +65,7 @@
   - alps
   - andes
   - colombia
+  - ganges
   - morocco
 - sindarin: ael
   english: lake, pool
@@ -182,11 +183,12 @@
 - sindarin: amrûn
   english: sunrise, east
   tag: A
-  note: ''
+  note: 'na: vowel unchanged'
   pages:
   - anor
   - japan
   - rhyn
+  - thames
 - sindarin: an
   english: for, to
   tag: A
@@ -988,6 +990,7 @@
   - both
   - columbus
   - feleg
+  - ganges
   - greenland
   - imlad
   - meleth
@@ -1219,7 +1222,9 @@
   - amazonas
   - baran
   - danube
+  - ganges
   - nil
+  - rhine
   - sir
 - sindarin: dúlin
   english: nightingale
@@ -1546,6 +1551,7 @@
   - morocco
   - nil
   - norway
+  - rhine
   - rhyn
   - russia
   - sweden
@@ -1586,7 +1592,9 @@
   - iceland
   - nen
   - norway
+  - rhine
   - romania
+  - thames
   - vietnam
 - sindarin: gaearon
   english: ocean, great sea
@@ -1596,6 +1604,7 @@
   - australia
   - cirion
   - gaearon
+  - ganges
   - new-zealand
   - portugal
   - rapa-nui
@@ -3974,6 +3983,7 @@
   - pakistan
   - rad
   - sir
+  - thames
   - vietnam
 - sindarin: sîr heleg
   english: glacier (lit. 'river of ice')
@@ -3988,10 +3998,13 @@
   pages:
   - agladvalt
   - danube
+  - ganges
   - hungary
   - nen
+  - rhine
   - romania
   - sir
+  - thames
 - sindarin: sog-
   english: to drink
   tag: E
@@ -4428,6 +4441,7 @@
   - falf-veleg
   - fend
   - forodwaith
+  - ganges
   - gobem
   - india
   - lhyg-iaur
@@ -4437,6 +4451,7 @@
   - paw-vorn
   - rapa-nui
   - reniad-aewin
+  - rhine
   - tesla
   - tuilinn
 - sindarin: tollui

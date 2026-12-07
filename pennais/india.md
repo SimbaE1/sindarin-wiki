@@ -32,6 +32,10 @@ Edain India agorer lad (0). Gwenyd hí (1, 2, 3...) delir o India.
 
 [Gandhi](../gandhi/) o India.
 
+## Ganges
+
+[Ganges](../ganges/): duin veleg mi India.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +49,7 @@ The people of India made zero (0). The numbers of now (1, 2, 3…) come from Ind
 
 ### Gandhi
 [Gandhi](../gandhi/) was from India.
+
+### Ganges
+The [Ganges](../ganges/): a great river in India.
 </details>
