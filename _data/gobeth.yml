@@ -73,6 +73,7 @@
   - ael
   - alph
   - aztec
+  - finland
   - hal
   - sir
   - switzerland
@@ -204,6 +205,7 @@
   - barad
   - chile
   - china
+  - finland
   - forodwaith
   - gwath
   - gwilwileth
@@ -444,6 +446,7 @@
   - austria
   - brazil
   - canada
+  - denmark
   - ethiopia
   - gwaew
   - gwimmaf
@@ -681,6 +684,7 @@
   - caras
   - carthage
   - constantinople
+  - denmark
   - edain
   - england
   - ethiopia
@@ -1039,11 +1043,13 @@
   - canada
   - chile
   - cleopatra
+  - denmark
   - dor-parch
   - dyr
   - edain
   - england
   - ethiopia
+  - finland
   - france
   - germany
   - italy
@@ -1431,6 +1437,8 @@
   note: f unchanged by soft mutation
   pages:
   - aew
+  - denmark
+  - finland
   - gil
   - mexico
   - morocco
@@ -1450,6 +1458,7 @@
   tag: A
   note: forod + gwaith
   pages:
+  - denmark
   - forodwaith
   - norway
   - sweden
@@ -1468,6 +1477,7 @@
   - amazonas
   - brass
   - columbus
+  - denmark
   - gaearon
   - iceland
   - nen
@@ -2263,8 +2273,10 @@
   - brazil
   - canada
   - chile
+  - denmark
   - england
   - ethiopia
+  - finland
   - france
   - gobem
   - italy
@@ -3522,6 +3534,7 @@
   tag: A
   note: mi + soft → mi rhîw
   pages:
+  - finland
   - lui-in
   - pess
   - rhiw
@@ -3788,9 +3801,10 @@
 - sindarin: taur
   english: forest
   tag: A
-  note: object → daur
+  note: a + soft → a daur
   pages:
   - draug
+  - finland
   - galadh
   - levain
   - taur
@@ -4090,6 +4104,7 @@
   - australia
   - aztec
   - chile
+  - denmark
   - greenland
   - iceland
   - napoleon

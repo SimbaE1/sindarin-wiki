@@ -20,7 +20,7 @@ words:
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---
 
-**Forodwaith** (Vikings): gwaith forod, os 1200 în nui hí, o [Norway](../norway/), [Sweden](../sweden/) a Denmark.
+**Forodwaith** (Vikings): gwaith forod, os 1200 în nui hí, o [Norway](../norway/), [Sweden](../sweden/) a [Denmark](../denmark/).
 
 ## Cair
 
@@ -37,7 +37,7 @@ Forodwaith deithar mi dîw (runes).
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**The Vikings** ("north-people"): a people of the north, about 1200 years before now, from [Norway](../norway/), [Sweden](../sweden/) and Denmark.
+**The Vikings** ("north-people"): a people of the north, about 1200 years before now, from [Norway](../norway/), [Sweden](../sweden/) and [Denmark](../denmark/).
 
 ### Ships
 The Viking ship: long and swift. With (through) the ship, the Vikings sailed over the great sea.
