@@ -65,6 +65,7 @@
   - alps
   - andes
   - colombia
+  - europe
   - ganges
   - morocco
 - sindarin: ael
@@ -212,6 +213,7 @@
   note: adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb
   pages:
   - aeglir
+  - africa
   - andes
   - aur
   - barad
@@ -467,7 +469,9 @@
   tag: A
   note: after a noun → veleg
   pages:
+  - africa
   - argentina
+  - asia
   - austria
   - brazil
   - canada
@@ -477,6 +481,7 @@
   - danube
   - denmark
   - ethiopia
+  - europe
   - gwaew
   - gwimmaf
   - hal
@@ -1029,9 +1034,10 @@
 - sindarin: dae
   english: very
   tag: E
-  note: before an adjective; no mutation here
+  note: before an adjective
   pages:
   - amar
+  - asia
   - yangtze
 - sindarin: dag-
   english: to slay
@@ -1123,9 +1129,11 @@
 - sindarin: dôr
   english: land
   tag: A
-  note: '[nd-]; predicate: no mutation'
+  note: '[nd-]; pl. dŷr; predicate: no mutation'
   pages:
+  - africa
   - argentina
+  - asia
   - australia
   - austria
   - bas
@@ -1144,6 +1152,7 @@
   - edain
   - england
   - ethiopia
+  - europe
   - finland
   - france
   - germany
@@ -1228,11 +1237,14 @@
 - sindarin: duin
   english: (great) river
   tag: A
-  note: i + soft → i dhuin
+  note: 'predicate: no mutation'
   pages:
+  - africa
   - amazonas
+  - asia
   - baran
   - danube
+  - europe
   - ganges
   - mississippi
   - nil
@@ -2542,6 +2554,7 @@
   tag: A
   note: pl. levain
   pages:
+  - africa
   - kenya
   - laboth
   - levain
@@ -3467,6 +3480,7 @@
   - aeglir
   - andes
   - argentina
+  - asia
   - carthage
   - fuji
   - galileo

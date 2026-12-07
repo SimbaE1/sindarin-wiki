@@ -17,7 +17,7 @@ words:
   - [renia-, "to wander", E, "pl. reniar"]
 ---
 
-Mi Amar, odog dôr veleg: Africa, Asia, Europe, America Forod, America Charad, [Australia](../australia/) ah Antarctica.
+Mi Amar, odog dôr veleg: [Africa](../africa/), [Asia](../asia/), [Europe](../europe/), America Forod, America Charad, [Australia](../australia/) ah [Antarctica](../antarctica/).
 
 ## Dŷr Reniar
 
@@ -37,7 +37,7 @@ Gaearon doba hath veleg Amar; dŷr i sath egel.
 
 ## I Nôr Veleg
 
-Asia i nôr veleg mi Amar. Australia i nôr vîw.
+[Asia](../asia/) i nôr veleg mi Amar. Australia i nôr vîw.
 
 ## Antarctica
 
@@ -46,7 +46,7 @@ Heleg doba Antarctica. Ennas, Edain ú-guiar.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-On Earth, there are seven great lands (continents): Africa, Asia, Europe, North America, South America, [Australia](../australia/) and Antarctica.
+On Earth, there are seven great lands (continents): [Africa](../africa/), [Asia](../asia/), [Europe](../europe/), North America, South America, [Australia](../australia/) and [Antarctica](../antarctica/).
 
 ### The lands wander
 The lands wander, but very little: about 2–5 cm in a year.
@@ -61,7 +61,7 @@ India wanders to Asia, and the Himalaya grows.
 The ocean covers a great part of Earth; the lands are the other part.
 
 ### The great land
-Asia is the great land on Earth. Australia is the small land.
+[Asia](../asia/) is the great land on Earth. Australia is the small land.
 
 ### Antarctica
 Ice covers Antarctica. There, people do not live.
