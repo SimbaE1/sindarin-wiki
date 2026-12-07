@@ -15,6 +15,7 @@ words:
   - [dû, "night, darkness", A, ""]
   - [annon, "great door, gate", A, "pl. ennyn"]
   - [parf, book, A, "mi + soft → mi barf"]
+  - [nen, water, A, "+ morn → nen vorn"]
 ---
 
 **Morn** (black): [crui](../crui/).
@@ -27,6 +28,10 @@ words:
 
 Mi barf Tolkien, *Morannon*: annon vorn.
 
+## Mornechui
+
+[Mornechui](../mornechui/) (coffee): nen vorn.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +42,7 @@ Mi barf Tolkien, *Morannon*: annon vorn.
 
 ### Morannon
 In Tolkien's book, *Morannon*: a black gate.
+
+### Coffee
+[Coffee](../mornechui/): a black water.
 </details>

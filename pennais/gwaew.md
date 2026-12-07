@@ -15,6 +15,7 @@ words:
   - [beleg, great, A, "after a noun → veleg"]
   - [ross, rain, A, "r unchanged: a ross"]
   - [aglad, lightning, N, "Elaran"]
+  - [Anor, the Sun, A, ""]
 ---
 
 **Gwaew** (storm): [gwae](../gwae/) veleg a [ross](../ross/).
@@ -27,6 +28,10 @@ Mi 'waew, [aglad](../aglad/).
 
 Mi 'waew, [fanui](../fanui/) vorn.
 
+## Ab 'Waew
+
+Ab 'waew, [Anor](../anor/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +42,7 @@ In a storm, [lightning](../aglad/).
 
 ### Cloud
 In a storm, a dark [cloud](../fanui/).
+
+### After the storm
+After a storm, the [Sun](../anor/).
 </details>

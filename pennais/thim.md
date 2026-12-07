@@ -16,6 +16,7 @@ words:
   - [hên, child, A, "pl. hîn"]
   - [sog-, to drink, E, "N. (Eldamo keeps it); 3sg sôg → hôg after a noun; plural unattested"]
   - [ylf, "drinking vessel, cup", A, ""]
+  - [nim, white, A, "predicate: no mutation"]
 ---
 
 **Thim** (milk): nad o [gach](../gach/) a [naeag](../naeag/).
@@ -28,6 +29,10 @@ Mi [ylf](../ylf/), thim.
 
 Hên hôg thim.
 
+## Nim
+
+Thim: [nim](../nim/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +43,7 @@ In a [cup](../ylf/), milk.
 
 ### Child
 A child drinks milk.
+
+### White
+Milk: [white](../nim/).
 </details>

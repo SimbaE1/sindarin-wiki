@@ -15,6 +15,7 @@ words:
   - [gala-, to grow, A, "after a noun → 'ala"]
   - [ilaurui, daily, A, ""]
   - [mith, grey, A, "predicate: no mutation"]
+  - [egor, or, A, ""]
 ---
 
 **Finnel** (hair): or [dholl](../doll/).
@@ -27,6 +28,10 @@ Finnel adan iaur: mith.
 
 Finnel 'ala ilaurui.
 
+## Crui
+
+Finnel: [morn](../morn/), [baran](../baran/), [malen](../malen/) egor [caran](../caran/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +42,7 @@ The hair of an old person: grey.
 
 ### Hair grows
 Hair grows daily.
+
+### Colour
+Hair: [black](../morn/), [brown](../baran/), [yellow](../malen/) or [red](../caran/).
 </details>

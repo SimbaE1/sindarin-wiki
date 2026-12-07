@@ -297,6 +297,7 @@
   pages:
   - anor
   - copernicus
+  - gwaew
 - sindarin: Anordhû
   english: solar eclipse (lit. 'sun-night')
   tag: C
@@ -1202,6 +1203,7 @@
   note: ''
   pages:
   - bas
+  - finnel
   - malen
 - sindarin: eiliant
   english: rainbow
@@ -3070,8 +3072,9 @@
 - sindarin: nen
   english: water
   tag: A
-  note: 'predicate: no mutation'
+  note: + morn → nen vorn
   pages:
+  - morn
   - mornechui
   - nen
   - netherlands
@@ -3107,6 +3110,7 @@
   - loth
   - nim
   - roch
+  - thim
 - sindarin: ninniach
   english: rainbow
   tag: A
