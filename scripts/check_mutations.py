@@ -118,6 +118,9 @@ for f in files:
         # Plural noun + singular 'beleg/veleg' (should be belig/velig).
         for m in re.finditer(r"\b(" + "|".join(PLURAL_NOUNS) + r")\s+(veleg|beleg)\b", line, re.I):
             print(f"{f}\tpl-adj\t{m.group(0)}")
+        # 'laew' is an adjective placed before its noun: 'ael laew' or 'istar laew:' lack one.
+        for m in re.finditer(r"[\wâêîôûŷ']+ laew(?=[.,;:!?)]|$)", line):
+            print(f"{f}\tlaew-end\t{m.group(0)} (laew goes before a plural noun)")
         # 'laew' + singular noun (should be plural: laew aelin, laew cîr).
         for m in re.finditer(r"\b[Ll]aew (" + "|".join(LAEW_SG) + r")\b", line):
             print(f"{f}\tlaew-sg\t{m.group(0)}")

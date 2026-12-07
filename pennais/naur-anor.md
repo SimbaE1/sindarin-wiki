@@ -16,6 +16,7 @@ words:
   - [enedh, centre, A, ""]
   - [orna-, to burn, E, ""]
   - [lung, heavy, A, "dae + soft → dae lung"]
+  - [beleg, great, A, "after a noun → veleg"]
   - [firatha, will fade, A, "future of fir-"]
 ---
 
@@ -31,7 +32,7 @@ I galad nôr o enedh Anor trî Anor bân, ab laew meneg în. Ab lû anann, calad
 
 ## Anor Firatha
 
-Mi Anor, H laew. Ach ab 5 000 000 000 în, i H fîr, ah Anor firatha.
+Mi Anor, H veleg. Ach ab 5 000 000 000 în, i H firatha, ah Anor firatha.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -45,5 +46,5 @@ In the centre of the Sun, the gas (H, hydrogen) is very hot and very heavy (dens
 The light runs from the centre of the Sun through the whole Sun, after many thousand years. After a long time, the Sun's light comes to Earth.
 
 ### The Sun will fade
-In the Sun there is much H. But after 5,000,000,000 years, the H will fade, and the Sun will fade.
+In the Sun there is a great amount of H. But after 5,000,000,000 years, the H will fade, and the Sun will fade.
 </details>
