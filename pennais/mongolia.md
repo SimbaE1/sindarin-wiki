@@ -11,14 +11,14 @@ facts:
   - [Mi Ingles, Mongolia]
   - [Mi, Asia]
 words:
-  - [os, "around, about", A, "no mutation"]
+  - [imbe, between, A, "no mutation"]
   - [dôr, land, A, "[nd-]; predicate: no mutation"]
   - [roch, horse, A, "pl. rych"]
   - [aran, king, A, "predicate: no mutation"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
 ---
 
-**Mongolia**: dôr mi Asia. Os Mongolia: [China](../china/) a Russia.
+**Mongolia**: dôr mi Asia, imbe [China](../china/) a Russia.
 
 ## Rych
 
@@ -35,7 +35,7 @@ Lam Mongolia: Mongolian.
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
-**Mongolia**: a land in Asia. Around Mongolia: [China](../china/) and Russia.
+**Mongolia**: a land in Asia, between [China](../china/) and Russia.
 
 ### Horses
 In Mongolia, many [horses](../roch/).
