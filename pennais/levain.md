@@ -37,7 +37,7 @@ Edain negir daur, a laew levain firir.
 
 ## Levain Vîw a Velig
 
-[Raw](../raw/) (lion), [pechof](../pechof/) (squirrel), [laboth](../laboth/) (hare) a [sommor](../sommor/) (duck): levain.
+[Raw](../raw/) (lion), [pechof](../pechof/) (squirrel), [laboth](../laboth/) (hare) a [hommor](../sommor/) (duck): levain.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
