@@ -9,7 +9,7 @@ level: tithen
 order: 22
 facts:
   - [Mi Ingles, Star]
-  - [I ñil nef, "Anor"]
+  - [Gil Amar, "Anor"]
   - [I ñil forod, "Polaris"]
 words:
   - [gil, star, A, "[ñ-]; i ñil; pl. gil"]

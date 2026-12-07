@@ -14,6 +14,7 @@ words:
   - [mâb, hand, A, "predicate: no mutation"]
   - [leben, five, A, "before the noun (house choice)"]
   - [nedia-, to count, A, "pl. nediar"]
+  - [pae, ten, A, "before the noun (house choice)"]
 ---
 
 **Leber** (finger): sath [mâb](../mab/).
@@ -24,7 +25,7 @@ Mâb: leben lebir.
 
 ## Gonoded
 
-Edain nediar trî lebir.
+Edain nediar trî lebir. Edain: pae lebir.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -35,5 +36,5 @@ Edain nediar trî lebir.
 A hand: five fingers.
 
 ### Counting
-People count with (through) fingers.
+People count with (through) fingers. People: ten fingers.
 </details>

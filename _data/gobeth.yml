@@ -622,6 +622,7 @@
   - glae
   - ireland
   - lass
+  - mirybin
   - thon
   - uil
   - uranus
@@ -1716,6 +1717,7 @@
   - grand-canyon
   - ithil
   - michelangelo
+  - naeag
   - pluto
   - sahara
   - sir-heleg
@@ -2867,6 +2869,7 @@
   - draug
   - fanui
   - menel
+  - mirybin
   - morn
   - osp
   - paw-vorn
@@ -3291,6 +3294,12 @@
   note: gerund of padra-
   pages:
   - hun
+- sindarin: pae
+  english: ten
+  tag: A
+  note: before the noun (house choice)
+  pages:
+  - leber
 - sindarin: paethas
   english: grammar
   tag: N
@@ -3524,6 +3533,7 @@
   - hal
   - magellan
   - marco-polo
+  - naeag
   - phoenicia
   - portugal
   - rad-silk

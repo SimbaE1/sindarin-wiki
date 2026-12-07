@@ -15,6 +15,8 @@ words:
   - [iâf, fruit, N, "Ryszard Derdzinski"]
   - [herw, wine, A, "PE23/139; object → cherw"]
   - [car-, "to make, do", A, "pl. cerir → gerir after a noun"]
+  - [calen, green, A, "predicate: no mutation"]
+  - [morn, black, A, "predicate: no mutation"]
 ---
 
 **Mirybin** (grape, "wine-berry"): [iâf](../iaf/) vîw.
@@ -23,6 +25,10 @@ words:
 
 Edain gerir [cherw](../herw/) o mirybin.
 
+## Crui
+
+Mirybin: [calen](../calen/) egor [morn](../morn/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -30,4 +36,7 @@ Edain gerir [cherw](../herw/) o mirybin.
 
 ### Wine
 People make [wine](../herw/) from grapes.
+
+### Colour
+A grape: [green](../calen/) or [black](../morn/).
 </details>
