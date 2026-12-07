@@ -2354,8 +2354,9 @@
 - sindarin: lasta-
   english: to listen, hear
   tag: A
-  note: 'past lastant; ú- + soft: l unchanged'
+  note: pl. lastar
   pages:
+  - bach
   - beethoven
   - hu
   - hun
@@ -2470,9 +2471,10 @@
 - sindarin: lind
   english: song
   tag: A
-  note: l unchanged by soft mutation
+  note: 'predicate: no mutation'
   pages:
   - gobem
+  - homer
   - lind
   - linnas
   - mozart
@@ -2493,6 +2495,7 @@
   note: lind + -as
   pages:
   - austria
+  - bach
   - beethoven
   - linnas
   - mozart
@@ -3155,6 +3158,7 @@
   tag: E
   note: ''
   pages:
+  - bach
   - norn
 - sindarin: nuin
   english: under
@@ -3335,6 +3339,7 @@
   tag: A
   note: before the noun (house choice)
   pages:
+  - homer
   - leber
 - sindarin: paethas
   english: grammar
@@ -3571,6 +3576,7 @@
   - forodwaith
   - fuji
   - hal
+  - homer
   - magellan
   - marco-polo
   - naeag
@@ -3903,11 +3909,13 @@
   pages:
   - aristotle
   - babylon
+  - bach
   - beethoven
   - copernicus
   - darwin
   - einstein
   - hippocrates
+  - homer
   - inca
   - lam-gonodoed
   - lungthaes

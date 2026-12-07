@@ -57,7 +57,7 @@ Linnas anna 'lass a nîr.
 
 ## Edain o Linnas
 
-[Mozart](../mozart/) a [Beethoven](../beethoven/): Edain o linnas mi Europe.
+[Bach](../bach/), [Mozart](../mozart/) a [Beethoven](../beethoven/): Edain o linnas mi Europe.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -80,5 +80,5 @@ For a long time, people have sung. The first flute is very old: about 40,000 yea
 Music gives joy and tears.
 
 ### People of music
-[Mozart](../mozart/) and [Beethoven](../beethoven/): people of music in Europe.
+[Bach](../bach/), [Mozart](../mozart/) and [Beethoven](../beethoven/): people of music in Europe.
 </details>

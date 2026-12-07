@@ -26,7 +26,7 @@ Edain o [Greece](../greece/) agorer [roch](../roch/) o [tawar](../tawar/). Mi ro
 
 ## Homer
 
-Homer deithant *Iliad*.
+[Homer](../homer/) deithant *Iliad*.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -37,5 +37,5 @@ Homer deithant *Iliad*.
 People from [Greece](../greece/) made a [horse](../roch/) of [wood](../tawar/). In the horse, people.
 
 ### Homer
-Homer wrote the *Iliad*.
+[Homer](../homer/) wrote the *Iliad*.
 </details>
