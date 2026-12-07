@@ -25,6 +25,10 @@ O lû anann, Edain vedir 'lî. Bruig vedir 'lî.
 
 Glî ú-fîr. Mi Egypt, glî iaur, os 3000 în.
 
+## Glist
+
+Glî: [glist](../glist/) o nîw.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +39,7 @@ For a long time, people have eaten honey. Bears eat honey.
 
 ### Honey does not fade
 Honey does not go bad. In Egypt, there is old honey, about 3000 years old.
+
+### Sugar
+Honey: [sugar](../glist/) of bees.
 </details>

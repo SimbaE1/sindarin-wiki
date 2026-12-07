@@ -34,6 +34,10 @@ Galas mornechui o [Ethiopia](../ethiopia/).
 
 Adan hôg vornechui mi [ylf](../ylf/).
 
+## Suithlas
+
+Mornechui a [suithlas](../suithlas/) (tea): nen born.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -47,4 +51,7 @@ The coffee plant is from [Ethiopia](../ethiopia/).
 
 ### Drinking
 A person drinks coffee in a [cup](../ylf/).
+
+### Tea
+Coffee and [tea](../suithlas/): hot water.
 </details>

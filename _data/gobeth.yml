@@ -520,6 +520,7 @@
   - mercury
   - nen
   - sahara
+  - suithlas
   - venus
 - sindarin: both
   english: fen, marsh
@@ -672,6 +673,7 @@
   - aedh
   - cuil
   - galas
+  - glist
   - mirybin
   - norn
   - rad-nen
@@ -1577,6 +1579,7 @@
   - cef
   - galadh
   - galas
+  - glist
   - mornechui
 - sindarin: ganna-
   english: to play a harp
@@ -1692,6 +1695,7 @@
   pages:
   - brog
   - gli
+  - glist
   - loth
   - niw
 - sindarin: glim
@@ -1703,9 +1707,10 @@
 - sindarin: glist
   english: sugar
   tag: N
-  note: ''
+  note: 'subject: no mutation'
   pages:
   - anorgared
+  - glist
 - sindarin: glosta-
   english: to snow
   tag: N
@@ -2308,6 +2313,7 @@
   pages:
   - aedh
   - golf
+  - suithlas
 - sindarin: lam
   english: tongue; language
   tag: A
@@ -3078,6 +3084,7 @@
   - mornechui
   - nen
   - netherlands
+  - suithlas
 - sindarin: nesta-
   english: to heal
   tag: A
@@ -3107,6 +3114,7 @@
   pages:
   - brass
   - crui
+  - glist
   - loth
   - nim
   - roch
@@ -3127,8 +3135,9 @@
 - sindarin: nîw
   english: bee
   tag: E
-  note: pl. nîw
+  note: 'pl. nîw; o: no mutation'
   pages:
+  - glist
   - loth
   - niw
 - sindarin: niwrim
@@ -3834,6 +3843,7 @@
   - herw
   - maf
   - mornechui
+  - suithlas
   - thim
   - ylf
 - sindarin: sui
@@ -3843,6 +3853,12 @@
   pages:
   - hun
   - loss
+- sindarin: suithlas
+  english: tea (lit. 'drink of leaf')
+  tag: N
+  note: Eldamo NS; object → huithlas
+  pages:
+  - suithlas
 - sindarin: sûl
   english: (strong) wind, gust
   tag: A
@@ -4331,6 +4347,7 @@
   note: mi + soft → mi ylf
   pages:
   - mornechui
+  - suithlas
   - thim
   - ylf
 - sindarin: ylin

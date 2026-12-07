@@ -32,6 +32,10 @@ Edain China agorer barf vinui, os 2000 în nui hí.
 
 Edain China agorer ram dae and: os 21 000 km.
 
+## Suithlas
+
+[Suithlas](../suithlas/) (tea) o China.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +49,7 @@ The people of China made the first paper, about 2000 years before now.
 
 ### The Wall of China
 The people of China made a very long wall: about 21,000 km.
+
+### Tea
+[Tea](../suithlas/) is from China.
 </details>
