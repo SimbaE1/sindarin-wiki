@@ -36,7 +36,7 @@ Adan hôg vornechui mi [ylf](../ylf/).
 
 ## Suithlas
 
-Mornechui a [suithlas](../suithlas/) (tea): nen born.
+Mornechui a [huithlas](../suithlas/) (tea): nen born.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
