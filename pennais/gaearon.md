@@ -43,6 +43,10 @@ Edain reniar or i 'aearon mi gair.
 
 Mi Amar, leben gaearon. Gaearon veleg: Pacific. Pacific doba hath veleg Amar.
 
+## Cirion
+
+[Cirion](../cirion/) renia or 'aearon.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -59,4 +63,7 @@ People travel over the ocean in ships.
 
 ### All the oceans
 On Earth there are five oceans. The great ocean: the Pacific. The Pacific covers a large part of Earth (about a third).
+
+### Sailors
+A [sailor](../cirion/) sails over the ocean.
 </details>

@@ -587,6 +587,7 @@
   note: → i gair, mi gair
   pages:
   - cair
+  - cirion
   - columbus
   - forodwaith
   - gaearon
@@ -843,6 +844,7 @@
   note: David Salo
   pages:
   - cair
+  - cirion
 - sindarin: cîw
   english: new
   tag: A
@@ -1526,6 +1528,7 @@
   note: mi + soft → mi 'aearon
   pages:
   - australia
+  - cirion
   - gaearon
   - portugal
   - rapa-nui
@@ -1701,8 +1704,9 @@
 - sindarin: glim
   english: voice
   tag: A
-  note: ''
+  note: trî + soft → trî 'lim
   pages:
+  - glim
   - linnas
 - sindarin: glist
   english: sugar
@@ -1857,6 +1861,7 @@
   note: → 'welu (soft)
   pages:
   - galadh
+  - glim
   - gwelu
   - gwimmaf
   - menel
@@ -2332,6 +2337,7 @@
   - finland
   - france
   - gandhi
+  - glim
   - gobem
   - ireland
   - italy
@@ -2496,8 +2502,9 @@
 - sindarin: lind
   english: song
   tag: A
-  note: 'predicate: no mutation'
+  note: 'object: l unchanged'
   pages:
+  - glim
   - gobem
   - homer
   - lind
@@ -2511,6 +2518,7 @@
   pages:
   - aew
   - dulin
+  - glim
   - gobem
   - lind
   - linnas
@@ -3467,6 +3475,7 @@
   note: pl. pedir → bedir
   pages:
   - edain
+  - glim
   - gonodaud
   - lam
   - nigeria
@@ -3602,6 +3611,7 @@
   - caesar
   - carthage
   - cervantes
+  - cirion
   - columbus
   - copernicus
   - darwin
@@ -4127,8 +4137,9 @@
 - sindarin: thuiol
   english: lungs (lit. 'breathing [thing]')
   tag: C
-  note: thuia- + -ol
+  note: 'o: no mutation'
   pages:
+  - glim
   - gwelu
   - hun
   - sereg

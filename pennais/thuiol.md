@@ -44,6 +44,10 @@ Hail ú-thuiar mi 'welu: hail thuiar mi nen.
 
 Osp lhaew an thuiol.
 
+## Glim
+
+Gwelu o thuiol: [glim](../glim/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -66,4 +70,7 @@ Fish do not breathe in air: fish breathe in water.
 
 ### Smoke
 Smoke is sick (harmful) for the lungs.
+
+### Voice
+Air from the lungs: the [voice](../glim/).
 </details>
