@@ -13,7 +13,7 @@ facts:
 words:
   - [gwael, gull, A, ""]
   - [mith, grey, A, "a + soft → a vith"]
-  - [falf, wave, A, "pl. felf"]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')"]
   - [math, food, E, "object → vath"]
 ---
 
@@ -21,7 +21,7 @@ words:
 
 ## Cuil Gwael
 
-Gwael fara chail. Gwael 'wîl or felf.
+Gwael fara chail. Gwael 'wîl or falf.
 
 ## Gwael mi Geraid
 
@@ -33,7 +33,7 @@ Hí, gwael guia mi geraid. Gwael vâd vath Edain.
 **The gull** is a white and grey bird that lives by the sea.
 
 ### The life of the gull
-A gull hunts fish. A gull flies over the waves.
+A gull hunts fish. A gull flies over the wave (waves).
 
 ### The gull in cities
 Now the gull lives in cities. The gull eats people's food.

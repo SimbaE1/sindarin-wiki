@@ -14,7 +14,7 @@ facts:
 words:
   - [alagos, "storm (of wind)", A, ""]
   - [hen, eye, A, "i + soft → i chen"]
-  - [falf, "foam, breaker", A, "pl. felf; object → felf"]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')"]
   - [pen, without, A, "+ soft: pen 'wae"]
 ---
 
@@ -30,7 +30,7 @@ Mi enedh, i chen: pen 'wae a ben ross.
 
 ## Felf
 
-Alagos veleg gâr felf velig a ross veleg.
+Alagos veleg gâr falf veleg a ross veleg.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -44,5 +44,5 @@ In a hurricane, the wind is very swift: about 250 km/h.
 In the centre, the eye: without wind and without rain.
 
 ### Waves
-A hurricane makes great waves and great rain.
+A hurricane makes a great wave and great rain.
 </details>

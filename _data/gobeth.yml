@@ -1366,15 +1366,16 @@
   - ast
   - falas
 - sindarin: falf
-  english: foam, breaker
-  tag: A
-  note: pl. felf; object → felf
+  english: foam, breaker, wave
+  tag: E
+  note: N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')
   pages:
   - alagos-veleg
   - falas
   - falf-veleg
   - gaearon
   - gwael
+  - lhon
 - sindarin: fân
   english: cloud
   tag: A
@@ -1422,12 +1423,6 @@
   pages:
   - feleg
   - pillor
-- sindarin: felf
-  english: wave
-  tag: N
-  note: ''
-  pages:
-  - lhon
 - sindarin: fend
   english: door
   tag: A

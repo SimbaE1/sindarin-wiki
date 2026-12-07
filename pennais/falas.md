@@ -11,16 +11,16 @@ facts:
   - [Mi Ingles, Beach, shore]
 words:
   - [falas, "beach, shore", A, ""]
-  - [falf, "wave, foam", A, "pl. felf"]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')"]
   - [naurorod, volcano, C, ""]
   - [tol-, to come, A, "pl. telir → delir"]
 ---
 
 **Falas**: dôr na 'aear.
 
-## Falas a Felf
+## Falas a Falf
 
-Felf delir na falas.
+Falf dôl na falas.
 
 ## Falas ah Edain
 
@@ -35,8 +35,8 @@ Ast falas nim, malen egor morn. Ast vorn dôl o naurorod.
 
 **A beach**: land by the sea.
 
-### Beach and waves
-Waves come to the beach.
+### Beach and wave
+A wave comes to the beach.
 
 ### Beaches and people
 People come to the beach in summer.

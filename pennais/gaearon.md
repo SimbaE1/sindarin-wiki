@@ -19,7 +19,7 @@ words:
   - [sing, salt, E, ""]
   - [nûr, deep, A, ""]
   - [gwae, wind, A, ""]
-  - [falf, "wave, foam", A, "pl. felf"]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')"]
   - [laud, tide, E, ""]
   - [hâl, fish, A, "pl. hail"]
   - [cair, ship, A, "mi + soft → mi gair"]
@@ -29,7 +29,7 @@ words:
 
 ## Felf a Laud
 
-Gwae gâr felf. Ithil thâg i 'aearon; i thaes gâr i laud.
+Gwae gâr falf. Ithil thâg i 'aearon; i thaes gâr i laud.
 
 ## Cuil mi 'Aearon
 
@@ -53,7 +53,7 @@ Mi Amar, leben gaearon. Gaearon veleg: Pacific. Pacific doba hath veleg Amar.
 **The ocean** is a great sea. The ocean covers a large part of Earth. Salt is in the water of the ocean.
 
 ### Waves and tide
-Wind makes waves. The Moon pulls the ocean; the pull makes the tide.
+Wind makes a wave (waves). The Moon pulls the ocean; the pull makes the tide.
 
 ### Life in the ocean
 Many animals live in the ocean: fish and great animals. The ocean is deep, and the water is cold and dark.

@@ -13,7 +13,7 @@ facts:
 words:
   - [lhôn, sound, A, "pl. lhuin"]
   - [lhaw, "ears (pair)", A, "mi + soft → mi lhaw"]
-  - [felf, wave, N, ""]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')"]
   - [orchal, high, A, ""]
   - [tofn, "deep, low", A, ""]
 ---
@@ -22,7 +22,7 @@ words:
 
 ## Lhôn mi 'Welu
 
-Lhôn nôr trî 'welu sui felf mi nen. Lhôn nôr trî nen a drî gond.
+Lhôn nôr trî 'welu sui falf mi nen. Lhôn nôr trî nen a drî gond.
 
 ## Lhôn a Galad
 
@@ -46,7 +46,7 @@ Mi Ilu, pen 'welu, lhôn ú-nôr.
 **Sound** is the thing that we hear.
 
 ### Sound in the air
-Sound runs through air like waves in water. Sound runs through water and through stone.
+Sound runs through air like a wave in water. Sound runs through water and through stone.
 
 ### Sound and light
 Sound runs fast, but light runs very fast. We see lightning, and we hear the sound after a time.
