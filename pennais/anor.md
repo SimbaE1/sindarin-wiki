@@ -17,7 +17,7 @@ words:
   - [gil, star, A, "[ñ-]: i ñil 'the star'"]
   - [Amar, Earth, A, "see the article Amar"]
   - [renia-, to wander, E, "Amar renia 'Earth wanders'"]
-  - [os, around, A, "no mutation"]
+  - [os, "around, about", A, "no mutation"]
   - [calad, light, A, "→ galad (soft)"]
   - [bôr, heat, E, "→ vôr (soft)"]
   - [cuia-, to live, A, "relative: i guia 'that lives'"]

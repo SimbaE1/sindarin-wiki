@@ -12,7 +12,7 @@ facts:
 words:
   - [gaearon, "ocean, great sea", A, "i + soft → i 'aearon"]
   - [forod, north, A, "after a noun: f unchanged"]
-  - [mîw, small, A, "after a noun → vîw"]
+  - [mîw, "small, tiny", A, "after a noun → vîw"]
   - [heleg, ice, A, "subject: no mutation"]
   - [toba-, "to cover, roof over", A, "→ doba (after subject)"]
   - [rhîw, winter, A, "mi + soft → mi rhîw"]

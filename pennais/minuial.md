@@ -15,7 +15,7 @@ words:
   - [aew, bird, A, "pl. aewin"]
   - [mîdh, dew, A, ""]
   - [glae, grass, A, "or + soft → or 'lae"]
-  - [echuia-, "to awake", N, "pl. echuiar"]
+  - [echuia-, "to wake, awake", N, "pl. echuiar"]
 ---
 
 **Minuial** (morning): lû i Anor eria.

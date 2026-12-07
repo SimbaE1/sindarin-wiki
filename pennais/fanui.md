@@ -12,7 +12,7 @@ facts:
   - [O, "nen (water)"]
 words:
   - [fanui, cloud, A, ""]
-  - [mîw, tiny, A, "dae + soft → dae vîw"]
+  - [mîw, "small, tiny", A, "dae + soft → dae vîw"]
   - [morn, "black, dark", A, "after a noun → vorn"]
 ---
 

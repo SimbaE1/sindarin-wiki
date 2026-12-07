@@ -12,7 +12,7 @@ facts:
   - [Tol veleg, "Greenland"]
 words:
   - [tol, island, A, "pl. tyl; i dol"]
-  - [os, "about, around", A, "no mutation"]
+  - [os, "around, about", A, "no mutation"]
   - [naurorod, volcano, C, ""]
 ---
 

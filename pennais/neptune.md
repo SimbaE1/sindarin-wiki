@@ -16,7 +16,7 @@ words:
   - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
   - [tollui, eighth, A, "Eldamo (VT42); after a noun → dollui"]
   - [haer, "far, remote", A, "after a noun → chaer"]
-  - [gonoded, mathematics, N, "trî + soft → trî 'onoded"]
+  - [gonoded, "counting; mathematics", N, "trî + soft → trî 'onoded"]
 ---
 
 **Neptune**: i randir dollui o Anor, ah i randir chaer.

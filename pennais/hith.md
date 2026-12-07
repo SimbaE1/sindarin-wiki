@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Fog and mist]
 words:
   - [hîth, "mist, fog", A, ""]
-  - [dartha-, "to stay, remain", A, "relative → i dhartha"]
+  - [dartha-, "to wait, stay, remain", A, "relative → i dhartha"]
   - [hae, far, A, ""]
 ---
 

@@ -15,7 +15,7 @@ words:
   - [nad, thing, E, "pl. naid"]
   - [gwaith, "a people", A, ""]
   - [ist, knowledge, A, ""]
-  - [gonoded, "counting, mathematics", N, ""]
+  - [gonoded, "counting; mathematics", N, ""]
   - [têw, letter, A, "pl. tîw"]
   - [maetha-, "to fight, compete", A, "a + soft → a vaethar"]
   - [ennas, there, A, "S. adverb"]

@@ -15,7 +15,7 @@ words:
   - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
   - [teitha-, to write, A, "past teithant; ú- + soft → ú-deithant"]
   - [parf, book, A, "object → barf; pl. perf"]
-  - [os, about, A, "no mutation"]
+  - [os, "around, about", A, "no mutation"]
 ---
 
 **Socrates** (470–399 BC): adan istui o Athens, mi [Greece](../greece/).

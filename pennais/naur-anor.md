@@ -13,7 +13,7 @@ facts:
   - [Fanu, "H, He"]
 words:
   - [fanu, "gas, vapour", N, ""]
-  - [enedh, centre, A, ""]
+  - [enedh, "middle, centre, core", A, ""]
   - [orna-, to burn, E, ""]
   - [lung, heavy, A, "dae + soft → dae lung"]
   - [beleg, great, A, "after a noun → veleg"]

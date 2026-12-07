@@ -13,7 +13,7 @@ facts:
   - [Os Amar, "1519–1522"]
 words:
   - [renia-, "to wander, travel", E, "past 3sg reniant"]
-  - [os, around, A, "no mutation"]
+  - [os, "around, about", A, "no mutation"]
   - [cair, ship, A, "i + soft → i gair"]
   - [fir-, "to fade, die", A, "3sg fîr"]
 ---

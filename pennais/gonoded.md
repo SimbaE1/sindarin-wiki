@@ -12,7 +12,7 @@ facts:
   - [Pythagoras, "a² + b² = c²"]
 words:
   - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
-  - [gonoded, "counting, reckoning; mathematics", N, ""]
+  - [gonoded, "counting; mathematics", N, ""]
   - [gwanod, number, A, "pl. gwenyd"]
   - [cant, shape, A, "pl. caint (VT42/9 chaint) → gaint"]
   - [neledh, three, A, ""]

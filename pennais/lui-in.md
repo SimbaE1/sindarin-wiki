@@ -29,7 +29,7 @@ words:
   - [cîw, new, A, ""]
   - [io, when, N, ""]
   - [lûath, "times, seasons", C, "class plural of lû 'time'"]
-  - [echuia-, "to wake", N, ""]
+  - [echuia-, "to wake, awake", N, ""]
   - [fir-, "to fade", A, ""]
   - [and, long, A, "adjective (cf. Anduin); lû anann 'for a long time' keeps the adverb"]
 ---

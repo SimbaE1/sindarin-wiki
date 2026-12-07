@@ -12,7 +12,7 @@ facts:
   - [Lond veleg, "Shanghai"]
 words:
   - [lond, "harbour, haven", A, "pl. lynd"]
-  - [dartha-, "to stay, wait", A, "pl. darthar → dharthar"]
+  - [dartha-, "to wait, stay, remain", A, "pl. darthar → dharthar"]
   - [ennas, there, A, "S. adverb"]
 ---
 

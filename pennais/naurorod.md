@@ -15,7 +15,7 @@ words:
   - [naurorod, "volcano (lit. 'fire-mountain')", C, "naur + orod; pl. naureryd"]
   - [gond hiriol, "lava, molten rock (lit. 'flowing stone')", C, "see Amar"]
   - [ylin, liquid, N, "Paul Strack"]
-  - [echuia-, to wake, N, ""]
+  - [echuia-, "to wake, awake", N, ""]
   - [cevembast, earthquake, N, "Paul Strack; ceven + past"]
   - [osp, smoke, A, ""]
   - [lith, ash, E, ""]

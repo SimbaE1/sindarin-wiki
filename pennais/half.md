@@ -12,7 +12,7 @@ facts:
   - [Mi, "falas (beach)"]
 words:
   - [half, seashell, A, "object / mi → chalf"]
-  - [mîw, tiny, A, "after a noun → vîw"]
+  - [mîw, "small, tiny", A, "after a noun → vîw"]
 ---
 
 **Half** (seashell): bâr lavan vîw mi 'aear.

@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Spark]
 words:
   - [tîn, spark, A, "o: no mutation"]
-  - [mîw, tiny, A, "after a noun → vîw"]
+  - [mîw, "small, tiny", A, "after a noun → vîw"]
   - [naur, fire, A, ""]
   - [tinc, metal, E, "a + soft → a dinc"]
   - [gail, bright, A, "predicate: no mutation"]

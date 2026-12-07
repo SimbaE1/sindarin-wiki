@@ -13,7 +13,7 @@ words:
   - [cuia-, to live, A, "→ guia after a subject"]
   - [pechof, squirrel, N, "Lokyt; subject: no mutation"]
   - [lavan, animal, A, "predicate: no mutation"]
-  - [mîw, small, A, "after a noun → vîw"]
+  - [mîw, "small, tiny", A, "after a noun → vîw"]
   - [galadh, tree, A, "mi + soft → mi 'aladh"]
   - [mad-, to eat, A, "3sg mâd → vâd after a noun"]
   - [eredh, seed, A, "object: vowel unchanged"]

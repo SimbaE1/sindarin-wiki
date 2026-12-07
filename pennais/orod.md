@@ -19,7 +19,7 @@ words:
   - [mad-, to eat, A, "pl. medir → vedir"]
   - [aegas, mountain peak, E, ""]
   - [loss, snow, A, ""]
-  - [dartha-, "to remain, wait", A, "→ dhartha"]
+  - [dartha-, "to wait, stay, remain", A, "→ dhartha"]
   - [gwelu, air, E, ""]
   - [aran, king, A, "pl. erain"]
   - [hallas, height, N, Fiona Jallings]

@@ -14,7 +14,7 @@ words:
   - [aglad, lightning, N, Elaran]
   - [alagos, storm, A, ""]
   - [lhôn, sound, A, ""]
-  - [dartha-, "to stay, wait", A, "avo + soft → avo dhartho"]
+  - [dartha-, "to wait, stay, remain", A, "avo + soft → avo dhartho"]
   - [orchal, high, A, ""]
 ---
 

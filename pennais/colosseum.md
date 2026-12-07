@@ -16,7 +16,7 @@ words:
   - [dorrinc, earthquake, C, "dôr [nd] + rinc; ab + soft → ab norrinc"]
   - [tir-, "to watch, look at", A, "pl. tirir → dirir after a noun"]
   - [danna-, to fall, A, "→ dhanna after a subject"]
-  - [dartha-, "to stay, remain", A, "→ dhartha after a subject"]
+  - [dartha-, "to wait, stay, remain", A, "→ dhartha after a subject"]
   - [ennas, there, A, "S. adverb"]
 ---
 

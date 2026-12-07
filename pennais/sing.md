@@ -12,7 +12,7 @@ facts:
   - [O, "nen gaear"]
 words:
   - [sing, salt, E, "object / a → hing"]
-  - [dartha-, "to remain, stay", A, "→ dhartha after a noun"]
+  - [dartha-, "to wait, stay, remain", A, "→ dhartha after a noun"]
   - [eria-, to rise, A, ""]
 ---
 

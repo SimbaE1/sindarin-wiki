@@ -13,7 +13,7 @@ words:
   - [golf, branch, A, "mi, or + soft → mi 'olf, or 'olf"]
   - [lais, leaves, A, "plural"]
   - [danna-, to fall, A, "→ dhanna after a subject"]
-  - [dartha-, "to stay, remain", A, "pl. darthar → dharthar after a noun"]
+  - [dartha-, "to wait, stay, remain", A, "pl. darthar → dharthar after a noun"]
 ---
 
 **Golf** (branch): sath [galadh](../galadh/).

@@ -15,7 +15,7 @@ words:
   - [istui, "learned, knowing", A, "after a noun: vowel unchanged"]
   - [gelia-, to learn, N, "past geliant → 'eliant after a noun"]
   - [teitha-, to write, A, "past teithant → deithant after a noun"]
-  - [os, about, A, "no mutation"]
+  - [os, "around, about", A, "no mutation"]
   - [nad, thing, E, "pl. naid"]
 ---
 

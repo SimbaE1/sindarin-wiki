@@ -16,7 +16,7 @@ words:
   - [nestad, healing, A, "gerund of nesta-"]
   - [nesta-, to heal, A, "past nestant; n unchanged by soft mutation"]
   - [teitha-, to write, A, "past teithant → deithant after a noun"]
-  - [os, about, A, "no mutation"]
+  - [os, "around, about", A, "no mutation"]
 ---
 
 **Hippocrates** (c. 460–370 BC): adan istui mi [Greece](../greece/), adan o [nestad](../nestad/).

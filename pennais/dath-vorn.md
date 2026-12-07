@@ -14,7 +14,7 @@ facts:
 words:
   - [dath, "hole, pit", A, "+ morn → dath vorn"]
   - [lung, heavy, A, "dae lung"]
-  - [enedh, "middle, core", A, ""]
+  - [enedh, "middle, centre, core", A, ""]
   - [elchith, galaxy, N, "Ellanto"]
 ---
 

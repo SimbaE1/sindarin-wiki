@@ -12,7 +12,7 @@ facts:
 words:
   - [laboth, "hare, rabbit", E, "ᴺS. [G.], kept by Eldamo; l unchanged by soft mutation"]
   - [lavan, animal, A, "predicate: no mutation"]
-  - [mîw, small, A, "after a noun → vîw"]
+  - [mîw, "small, tiny", A, "after a noun → vîw"]
   - [mad-, to eat, A, "3sg mâd → vâd after a noun"]
   - [glae, grass, A, "object → 'lae"]
   - [lim, "quick, quickly", A, "predicate: no mutation"]

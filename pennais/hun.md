@@ -19,7 +19,7 @@ words:
   - [sereg, blood, A, "→ hereg (object), i hereg"]
   - [paur, fist, A, "sui + soft → sui baur"]
   - [sui, "like, as", A, "+ soft"]
-  - [dartha-, "to rest, wait", A, "ú-dhartha"]
+  - [dartha-, "to wait, stay, remain", A, "ú-dhartha"]
   - [luig, "minute, moment", N, Elaran]
   - [odophaen, seventy, N, "Elaran, Fiona Jallings"]
   - [lû, "time, occasion", E, ""]
@@ -63,8 +63,8 @@ Mi Sindarin, *hûn* i chûn rhond; *gûr* i chûn ind.
 
 **The heart** is the part of the body that drives blood through the whole body. The heart is in the middle of the body, and as big as a fist.
 
-### The heart does not rest
-The heart does not rest. In a minute, the heart drives blood about seventy times.
+### The heart does not wait (rest)
+The heart does not wait (rest). In a minute, the heart drives blood about seventy times.
 
 ### Blood
 Blood flows in pipes (vessels) to the whole body. Blood carries air and food to the whole body.

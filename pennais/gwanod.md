@@ -22,7 +22,7 @@ words:
   - [ammen, "to us, for us", A, ""]
   - [host, "gross (144)", A, ""]
   - [lad, "zero, nothing", N, Elaran]
-  - [gonoded, "counting, arithmetic", N, "David Salo"]
+  - [gonoded, "counting; mathematics", N, "David Salo"]
   - [taphaen, twenty, N, "Elaran, Fiona Jallings"]
   - [methed, end, A, "pen + soft → pen vethed"]
 ---
@@ -39,7 +39,7 @@ words:
 
 ## Pae ah Imp
 
-Nediof mi bae, a phae lebir ammen. Gwaith egel nediar mi imp. Imp imp: host.
+Nediof mi bae, a bae lebir ammen. Gwaith egel nediar mi imp. Imp imp: host.
 
 ## Lad
 

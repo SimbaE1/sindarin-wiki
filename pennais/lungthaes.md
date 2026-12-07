@@ -21,7 +21,7 @@ words:
   - [nad, thing, E, "pl. naid"]
   - [egel, other, N, "pl. egil"]
   - [pân, all, A, "after a noun: soft → bân, pl. bain"]
-  - [enedh, centre, A, ""]
+  - [enedh, "middle, centre, core", A, ""]
   - [caeth, "cause, reason", E, "→ i gaeth"]
   - [orf, apple, E, "Gnomish"]
   - [teitha-, to write, A, "past teithant → deithant"]

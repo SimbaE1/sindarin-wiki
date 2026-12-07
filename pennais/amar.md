@@ -20,7 +20,7 @@ words:
   - [nail, third, A, ""]
   - [egel, other, N, "pl. egil"]
   - [toloth, eight, A, ""]
-  - [enedh, "middle, centre", A, ""]
+  - [enedh, "middle, centre, core", A, ""]
   - [ang, iron, A, ""]
   - [gond hiriol, "molten rock (lit. 'flowing stone')", C, "siriol 'flowing' (siria-), soft-mutated after its noun"]
   - [tharn, "hard, rigid", A, ""]
