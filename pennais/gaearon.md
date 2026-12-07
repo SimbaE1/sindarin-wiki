@@ -27,7 +27,7 @@ words:
 
 **Gaearon** gaear veleg. Gaearon doba hath veleg Amar. Sing mi nen gaearon.
 
-## Felf a Laud
+## Falf a Laud
 
 Gwae gâr falf. Ithil thâg i 'aearon; i thaes gâr i laud.
 
@@ -52,7 +52,7 @@ Mi Amar, leben gaearon. Gaearon veleg: Pacific. Pacific doba hath veleg Amar.
 
 **The ocean** is a great sea. The ocean covers a large part of Earth. Salt is in the water of the ocean.
 
-### Waves and tide
+### Wave and tide
 Wind makes a wave (waves). The Moon pulls the ocean; the pull makes the tide.
 
 ### Life in the ocean

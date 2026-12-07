@@ -28,7 +28,7 @@ Mi alagos veleg, gwae dae lim: os 250 km/h.
 
 Mi enedh, i chen: pen 'wae a ben ross.
 
-## Felf
+## Falf
 
 Alagos veleg gâr falf veleg a ross veleg.
 
@@ -43,6 +43,6 @@ In a hurricane, the wind is very swift: about 250 km/h.
 ### The eye
 In the centre, the eye: without wind and without rain.
 
-### Waves
+### The wave
 A hurricane makes a great wave and great rain.
 </details>

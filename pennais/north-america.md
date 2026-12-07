@@ -24,7 +24,7 @@ words:
 
 ## Dŷr
 
-Mi America Forod: [Canada](../canada/), United States, [Mexico](../mexico/), [Cuba](../cuba/)...
+Mi America Forod: [Canada](../canada/), [United States](../united-states/), [Mexico](../mexico/), [Cuba](../cuba/)...
 
 ## Mississippi
 
@@ -40,7 +40,7 @@ Mi America Forod, [Greenland](../greenland/): tol veleg.
 **North America**: a great land (continent) on [Earth](../amar/), between the Atlantic [Ocean](../gaearon/) and the Pacific Ocean.
 
 ### Lands
-In North America: [Canada](../canada/), the United States, [Mexico](../mexico/), [Cuba](../cuba/)...
+In North America: [Canada](../canada/), the [United States](../united-states/), [Mexico](../mexico/), [Cuba](../cuba/)...
 
 ### Mississippi
 In North America, the [Mississippi](../mississippi/): a great river.

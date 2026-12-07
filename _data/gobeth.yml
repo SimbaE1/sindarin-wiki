@@ -514,6 +514,7 @@
   - thailand
   - torchal
   - ukraine
+  - united-states
   - vietnam
   - volga
   - yangtze
@@ -799,6 +800,7 @@
   - troy
   - turkey
   - ukraine
+  - united-states
   - vietnam
   - volga
   - yangtze
@@ -1042,6 +1044,7 @@
   pages:
   - amar
   - asia
+  - pacific
   - south-america
   - yangtze
 - sindarin: dag-
@@ -1199,6 +1202,7 @@
   - thailand
   - turkey
   - ukraine
+  - united-states
   - vietnam
 - sindarin: doron
   english: oak
@@ -1639,14 +1643,16 @@
 - sindarin: gaearon
   english: ocean, great sea
   tag: A
-  note: mi + soft → mi 'aearon
+  note: 'predicate: no mutation'
   pages:
+  - atlantic
   - australia
   - cirion
   - gaearon
   - ganges
   - new-zealand
   - north-america
+  - pacific
   - portugal
   - rapa-nui
 - sindarin: gaes
@@ -2300,6 +2306,7 @@
   note: no mutation
   pages:
   - aduial
+  - atlantic
   - gwath
   - iraq
   - korea
@@ -2307,6 +2314,7 @@
   - mesopotamia
   - mongolia
   - north-america
+  - pacific
   - tinnu
 - sindarin: imlad
   english: deep valley
@@ -2513,6 +2521,7 @@
   - switzerland
   - thailand
   - ukraine
+  - united-states
   - vietnam
 - sindarin: lam gonodoed
   english: programming language (lit. 'tongue of computers')
@@ -3806,6 +3815,7 @@
   - alexander
   - anor
   - ardh-mongol
+  - atlantic
   - caesar
   - carthage
   - cervantes
@@ -3825,6 +3835,7 @@
   - magellan
   - marco-polo
   - naeag
+  - pacific
   - phoenicia
   - portugal
   - rad-silk
@@ -4480,6 +4491,7 @@
   - naurorod
   - new-zealand
   - north-america
+  - pacific
   - philippines
   - rapa-nui
   - tol
