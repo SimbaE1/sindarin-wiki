@@ -28,7 +28,7 @@ I ess *mornechui*: [morn](../morn/) + *echui* ("awakening").
 
 ## Ethiopia
 
-Galas mornechui o [Ethiopia](../ethiopia/).
+Galas mornechui o [Ethiopia](../ethiopia/). Hí, Edain [Colombia](../colombia/) a [Brazil](../brazil/) gerir vornechui.
 
 ## Sog
 
@@ -47,7 +47,7 @@ Mornechui a [huithlas](../suithlas/) (tea): nen born.
 The name *mornechui*: [black](../morn/) + *echui* ("awakening").
 
 ### Ethiopia
-The coffee plant is from [Ethiopia](../ethiopia/).
+The coffee plant is from [Ethiopia](../ethiopia/). Now, the people of [Colombia](../colombia/) and [Brazil](../brazil/) make (grow) coffee.
 
 ### Drinking
 A person drinks coffee in a [cup](../ylf/).

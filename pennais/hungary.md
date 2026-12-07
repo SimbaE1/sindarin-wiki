@@ -23,7 +23,7 @@ words:
 
 ## Danube
 
-Mi Hungary, Danube: [sîr](../sir/) veleg.
+Mi Hungary, Danube: [sîr](../sir/) veleg. Danube hiria trî Hungary a [Romania](../romania/).
 
 ## Budapest
 
@@ -39,7 +39,7 @@ Lam Hungary: Hungarian.
 **Hungary**: a land in Europe.
 
 ### Danube
-In Hungary, the Danube: a great [river](../sir/).
+In Hungary, the Danube: a great [river](../sir/). The Danube flows through Hungary and [Romania](../romania/).
 
 ### Budapest
 A great [city](../caras/) in Hungary: Budapest. The Danube flows through Budapest.

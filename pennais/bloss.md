@@ -24,7 +24,7 @@ O bloss, Edain gerir vaul a [mas](../bas/).
 
 ## Bloss mi Amar
 
-Bloss 'ala mi laew dŷr.
+Bloss 'ala mi laew dŷr. [Ukraine](../ukraine/): dôr o bloss.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -35,5 +35,5 @@ Bloss 'ala mi laew dŷr.
 From wheat, people make flour and [bread](../bas/).
 
 ### Wheat on Earth
-Wheat grows in many lands.
+Wheat grows in many lands. [Ukraine](../ukraine/): a land of wheat.
 </details>

@@ -31,6 +31,10 @@ Edain Persia agorer râd and: os 2500 km. Trî rych, Edain reniar lim or i râd.
 
 Persepolis: i garas aran, mi Persia.
 
+## Iran
+
+Hí, Persia: [Iran](../iran/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -44,4 +48,7 @@ The people of Persia made a long road: about 2500 km. With (through) horses, peo
 
 ### Persepolis
 Persepolis: the city of the king, in Persia.
+
+### Iran
+Now, Persia: [Iran](../iran/).
 </details>

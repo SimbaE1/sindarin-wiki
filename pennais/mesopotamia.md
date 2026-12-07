@@ -35,6 +35,10 @@ Norn vinui, os 5500 în nui hí, mi Mesopotamia.
 
 Edain Mesopotamia nediar mi 60. Hí, mi oreth, 60 luig.
 
+## Iraq
+
+Hí, Mesopotamia mi [Iraq](../iraq/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -51,4 +55,7 @@ The first wheel, about 5500 years before now, was in Mesopotamia.
 
 ### Numbers
 The people of Mesopotamia counted in 60. Now, in an hour, there are 60 minutes.
+
+### Iraq
+Now, Mesopotamia: in [Iraq](../iraq/).
 </details>
