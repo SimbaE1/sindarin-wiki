@@ -283,6 +283,7 @@
   pages:
   - aduial
   - anor
+  - portugal
   - rhyn
 - sindarin: Anor
   english: the Sun
@@ -451,12 +452,14 @@
   - gwaew
   - gwimmaf
   - hal
+  - ireland
   - kenya
   - morocco
   - naur-anor
   - nepal
   - nigeria
   - peru
+  - portugal
   - sweden
   - torchal
   - vietnam
@@ -577,6 +580,7 @@
   - magellan
   - odog-naid
   - phoenicia
+  - portugal
 - sindarin: cair menel
   english: spaceship (lit. 'sky-ship')
   tag: C
@@ -616,6 +620,7 @@
   - calen
   - crui
   - glae
+  - ireland
   - lass
   - thon
   - uil
@@ -690,6 +695,7 @@
   - ethiopia
   - france
   - germany
+  - ireland
   - italy
   - kenya
   - morocco
@@ -699,6 +705,7 @@
   - persia
   - peru
   - pompeii
+  - portugal
   - sir
   - spain
   - sparta
@@ -1052,6 +1059,7 @@
   - finland
   - france
   - germany
+  - ireland
   - italy
   - kenya
   - korea
@@ -1061,6 +1069,7 @@
   - nigeria
   - norway
   - peru
+  - portugal
   - reniad-aewin
   - ross
   - russia
@@ -1490,6 +1499,7 @@
   pages:
   - australia
   - gaearon
+  - portugal
   - rapa-nui
 - sindarin: gaes
   english: steel
@@ -1634,6 +1644,7 @@
   - gach
   - glae
   - imlad
+  - ireland
   - midh
   - minuial
   - naeag
@@ -2279,6 +2290,7 @@
   - finland
   - france
   - gobem
+  - ireland
   - italy
   - kenya
   - lam
@@ -2287,6 +2299,7 @@
   - nigeria
   - norway
   - peru
+  - portugal
   - rhond
   - sweden
   - switzerland
@@ -3512,6 +3525,7 @@
   - magellan
   - marco-polo
   - phoenicia
+  - portugal
   - rad-silk
   - reniad
   - spain
@@ -3616,6 +3630,7 @@
   note: 'r unchanged: a ross'
   pages:
   - gwaew
+  - ireland
   - nen
   - orod
   - ross
@@ -4107,6 +4122,7 @@
   - denmark
   - greenland
   - iceland
+  - ireland
   - napoleon
   - naurorod
   - rapa-nui

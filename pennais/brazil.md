@@ -25,7 +25,7 @@ Mi Brazil, [Amazonas](../amazonas/).
 
 ## Lam
 
-Lam Brazil: Portuguese.
+Lam Brazil: Portuguese, o [Portugal](../portugal/).
 
 ## Caras
 
@@ -40,7 +40,7 @@ Lam Brazil: Portuguese.
 In Brazil, the [Amazon](../amazonas/).
 
 ### Language
-The language of Brazil: Portuguese.
+The language of Brazil: Portuguese, from [Portugal](../portugal/).
 
 ### City
 A great [city](../caras/) in Brazil: São Paulo.
