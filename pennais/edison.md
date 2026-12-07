@@ -10,7 +10,7 @@ order: 355
 facts:
   - [Mi Ingles, Thomas Edison]
   - [Guia, "1847–1931"]
-  - [Mi, America Charad]
+  - [Mi, America Forod]
 words:
   - [agor, "made (3sg past of car-)", A, "object → soft: calar → galar"]
   - [calar, lamp, A, "object → galar"]
@@ -18,7 +18,7 @@ words:
   - [bâr, "house, home", A, "[mb-] pl. bair; mi + soft → mi mair"]
 ---
 
-**Thomas Edison** (1847–1931): adan istui o America Charad.
+**Thomas Edison** (1847–1931): adan istui o America Forod.
 
 ## Calar
 

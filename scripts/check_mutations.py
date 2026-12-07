@@ -124,6 +124,9 @@ for f in files:
         # o / os / egor cause no mutation: a softened initial after them is wrong (o dîw → o tîw).
         for m in re.finditer(r"\b([Oo]s?|egor) (dîw|gair|gîr|garas|barf|bain|dol|'aear|'aearon|nôr|nŷr|vaf|vâb|venel|'alas|'ond|'lae|'wae|'waew|chammad|chîn|chui|galad|gerth)\b", line):
             print(f"{f}\to-none\t{m.group(0)} (o/os/egor: no mutation)")
+        # Adjective after article/preposition + noun must soften (i adan minui → vinui).
+        for m in re.finditer(r"\b(i|in|mi|na|or|trî|ab|pen|sui|a) ([a-zâêîôûŷ'][\wâêîôûŷ']*) (minui|beleg|belig|calen|celin|morn|born|baran|caran|tithen|mîw|pant|gwaen|brûn|tirn|parch|dínen|tond|toll|cûr|cuin|gail|glân|duir|dûr|brand|calan|celeb|maer|mêl)\b", line):
+            print(f"{f}\tadj-soft\t{m.group(0)} (adjective after a noun softens)")
         # nef means 'on this side of', not 'near'; no word for 'near'.
         if re.search(r"\bnef\b", line):
             print(f"{f}\tnef\tnef is 'on this side of', not 'near': rephrase")

@@ -10,7 +10,7 @@ order: 356
 facts:
   - [Mi Ingles, Nikola Tesla]
   - [Guia, "1856–1943"]
-  - [Mi, "Europe, America Charad"]
+  - [Mi, "Europe, America Forod"]
 words:
   - [agladvalt, "electricity (lit. 'lightning-force')", C, "o: no mutation"]
   - [tol-, to come, A, "past odul (Eldamo NS); vowel: no mutation"]
@@ -21,7 +21,7 @@ words:
 
 ## America
 
-Tesla o Europe. Mi 1884, Tesla odul na America Charad.
+Tesla o Europe. Mi 1884, Tesla odul na America Forod.
 
 ## Tesla ah Edison
 

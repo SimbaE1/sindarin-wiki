@@ -64,6 +64,7 @@
   - aeglir
   - alps
   - andes
+  - colombia
   - morocco
 - sindarin: ael
   english: lake, pool
@@ -484,6 +485,7 @@
   - nigeria
   - parf
   - peru
+  - philippines
   - poland
   - portugal
   - raw
@@ -690,6 +692,7 @@
   pages:
   - aedh
   - bothol
+  - colombia
   - cuil
   - galas
   - glist
@@ -743,8 +746,10 @@
   - nepal
   - netherlands
   - nigeria
+  - pakistan
   - persia
   - peru
+  - philippines
   - poland
   - pompeii
   - portugal
@@ -1097,6 +1102,7 @@
   - canada
   - chile
   - cleopatra
+  - colombia
   - denmark
   - dor-parch
   - dyr
@@ -1119,7 +1125,9 @@
   - new-zealand
   - nigeria
   - norway
+  - pakistan
   - peru
+  - philippines
   - poland
   - portugal
   - reniad-aewin
@@ -2159,6 +2167,7 @@
   - grand-canyon
   - italy
   - mexico
+  - pakistan
   - turkey
 - sindarin: iavas
   english: autumn
@@ -2372,6 +2381,7 @@
   - canada
   - cervantes
   - chile
+  - colombia
   - cuba
   - dante
   - denmark
@@ -2394,7 +2404,9 @@
   - new-zealand
   - nigeria
   - norway
+  - pakistan
   - peru
+  - philippines
   - poland
   - portugal
   - rhond
@@ -2999,8 +3011,9 @@
 - sindarin: mornechui
   english: coffee
   tag: N
-  note: 'Roman Rausch (VQP): morn ''black'' + echui ''awakening'''
+  note: object → vornechui
   pages:
+  - colombia
   - mornechui
 - sindarin: muig
   english: cat
@@ -3909,6 +3922,7 @@
   - nigeria
   - nil
   - orod
+  - pakistan
   - rad
   - sir
   - vietnam
@@ -4343,6 +4357,7 @@
   - napoleon
   - naurorod
   - new-zealand
+  - philippines
   - rapa-nui
   - tol
 - sindarin: tol-

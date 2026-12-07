@@ -19,7 +19,7 @@ words:
   - [lam, "tongue; language", A, "predicate: no mutation"]
 ---
 
-**Cuba**: [tol](../tol/) mi Caribbean, harad o America Charad.
+**Cuba**: [tol](../tol/) mi Caribbean, harad o America Forod.
 
 ## Havana
 
