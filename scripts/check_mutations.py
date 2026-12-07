@@ -118,6 +118,9 @@ for f in files:
         # Plural noun + singular 'beleg/veleg' (should be belig/velig).
         for m in re.finditer(r"\b(" + "|".join(PLURAL_NOUNS) + r")\s+(veleg|beleg)\b", line, re.I):
             print(f"{f}\tpl-adj\t{m.group(0)}")
+        # iaur has no attested plural: not after a plural noun (Lhŷg Iaur is a fixed coined name).
+        for m in re.finditer(r"\b(Edain|edain|levain|eryd|emyn|aelin|lyth|cîr|gîr|tyl|elin|nelig|lebir|duil|yrch|eilph|aewin|hîn|chîn|rîn|nîr|nŷr|egil|perin|naid|nîn)\s+iaur\b", line):
+            print(f"{f}\tiaur-pl\t{m.group(0)} (iaur has no attested plural: 'o lû iaur')")
         # nef means 'on this side of', not 'near'; no word for 'near'.
         if re.search(r"\bnef\b", line):
             print(f"{f}\tnef\tnef is 'on this side of', not 'near': rephrase")

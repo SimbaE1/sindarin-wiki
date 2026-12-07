@@ -925,6 +925,7 @@
   - beriad
   - both
   - columbus
+  - feleg
   - greenland
   - imlad
   - meleth
@@ -3462,8 +3463,9 @@
 - sindarin: pillor
   english: bat (animal)
   tag: N
-  note: Eldamo (ᴺ√KWILID); soft → billor
+  note: 'subject: no mutation'
   pages:
+  - feleg
   - pillor
 - sindarin: pith
   english: words
@@ -3546,6 +3548,7 @@
   - darwin
   - dyr
   - einstein
+  - feleg
   - forodwaith
   - fuji
   - hal
