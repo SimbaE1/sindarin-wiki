@@ -21,6 +21,7 @@
   - athens
   - edain
   - euclid
+  - kepler
 - sindarin: adar
   english: father
   tag: A
@@ -150,6 +151,12 @@
   - phoenicia
   - rapa-nui
   - troy
+- sindarin: alaf
+  english: elm
+  tag: A
+  note: S.; plural unattested
+  pages:
+  - alaf
 - sindarin: alagos
   english: storm (of wind)
   tag: A
@@ -486,6 +493,7 @@
   note: after a noun → veleg
   pages:
   - africa
+  - alaf
   - argentina
   - asia
   - athens
@@ -709,8 +717,9 @@
 - sindarin: calen
   english: green
   tag: A
-  note: pl. celin; i galen 'the green' (chlorophyll)
+  note: 'predicate: no mutation'
   pages:
+  - alaf
   - anorgared
   - calen
   - crui
@@ -1006,6 +1015,7 @@
   pages:
   - anor
   - corod
+  - kepler
 - sindarin: corod
   english: circle, ring
   tag: A
@@ -1053,8 +1063,9 @@
 - sindarin: cuia-
   english: to live
   tag: A
-  note: ú- + soft → ú-guia
+  note: after a subject → guia
   pages:
+  - alaf
   - annabon-iaur
   - anor
   - antarctica
@@ -1766,6 +1777,7 @@
   tag: A
   note: 'predicate: no mutation'
   pages:
+  - alaf
   - brethil
   - buddha
   - cordof
@@ -2506,6 +2518,7 @@
   - euclid
   - gelaidh-iaur
   - gonoded
+  - kepler
   - naur
   - neptune
   - pythagoras
@@ -2527,6 +2540,7 @@
   - euclid
   - galileo
   - hippocrates
+  - kepler
   - newton
   - partham-alexandria
   - plato
@@ -2560,6 +2574,7 @@
   tag: A
   note: 'mi + soft: l unchanged'
   pages:
+  - alaf
   - calen
   - hammad
   - in
@@ -2658,6 +2673,7 @@
   tag: A
   note: pl. lais
   pages:
+  - alaf
   - brethil
   - calen
   - ereg
@@ -3680,6 +3696,7 @@
   - copernicus
   - hippocrates
   - in
+  - kepler
   - magellan
   - reniad
   - socrates
@@ -3780,6 +3797,7 @@
   - ereg
   - euclid
   - imlad
+  - kepler
   - leonardo
   - luin
   - lungthaes
@@ -3906,6 +3924,7 @@
   note: r unchanged by soft mutation
   pages:
   - angroch
+  - kepler
   - rad-nen
   - rad-silk
   - rad
@@ -3936,6 +3955,7 @@
   note: attested 'wanderer'; planet sense coined here, like Greek planētēs. pl. rendir
   pages:
   - amar
+  - kepler
   - mars
   - rendir
 - sindarin: raw
@@ -3994,6 +4014,7 @@
   - homer
   - in
   - indian-ocean
+  - kepler
   - magellan
   - marco-polo
   - naeag
@@ -4388,6 +4409,7 @@
   - hippocrates
   - homer
   - inca
+  - kepler
   - lam-gonodoed
   - london
   - lungthaes
