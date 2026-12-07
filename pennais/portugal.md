@@ -29,7 +29,7 @@ words:
 
 ## Cîr
 
-Mi 1498, Vasco da Gama reniant trî [gair](../cair/) or 'aearon na India. Mi 1500, Pedro Cabral reniant na [Brazil](../brazil/).
+Mi 1498, Vasco da Gama reniant trî [gair](../cair/) or ['aearon](../indian-ocean/) na India. Mi 1500, Pedro Cabral reniant na [Brazil](../brazil/).
 
 ## Lam
 
@@ -44,7 +44,7 @@ Lam Portugal: Portuguese. Mi Brazil, Portuguese.
 A great [city](../caras/) in Portugal: Lisbon.
 
 ### Ships
-In 1498, Vasco da Gama sailed by (through) [ship](../cair/) over the ocean to India. In 1500, Pedro Cabral sailed to [Brazil](../brazil/).
+In 1498, Vasco da Gama sailed by (through) [ship](../cair/) over the [ocean](../indian-ocean/) to India. In 1500, Pedro Cabral sailed to [Brazil](../brazil/).
 
 ### Language
 The language of Portugal: Portuguese. In Brazil, Portuguese.

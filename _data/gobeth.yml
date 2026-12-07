@@ -1046,6 +1046,7 @@
   - asia
   - pacific
   - south-america
+  - southern-ocean
   - yangtze
 - sindarin: dag-
   english: to slay
@@ -1580,9 +1581,10 @@
 - sindarin: forod
   english: north
   tag: A
-  note: f unchanged by soft mutation
+  note: 'after a noun: f unchanged'
   pages:
   - aew
+  - arctic-ocean
   - denmark
   - finland
   - gil
@@ -1643,8 +1645,9 @@
 - sindarin: gaearon
   english: ocean, great sea
   tag: A
-  note: 'predicate: no mutation'
+  note: i + soft → i 'aearon
   pages:
+  - arctic-ocean
   - atlantic
   - australia
   - cirion
@@ -1656,6 +1659,7 @@
   - pacific
   - portugal
   - rapa-nui
+  - southern-ocean
 - sindarin: gaes
   english: steel
   tag: E
@@ -1934,6 +1938,7 @@
   - gwae
   - gwaew
   - orod
+  - southern-ocean
 - sindarin: gwael
   english: gull
   tag: A
@@ -2088,6 +2093,7 @@
   - rhyn
   - south-africa
   - south-america
+  - southern-ocean
   - vietnam
   - volga
 - sindarin: harna-
@@ -2112,9 +2118,10 @@
 - sindarin: heleg
   english: ice
   tag: A
-  note: or + soft → or cheleg
+  note: 'subject: no mutation'
   pages:
   - antarctica
+  - arctic-ocean
   - brog
   - canada
   - gil-finnel
@@ -3094,8 +3101,9 @@
 - sindarin: mîw
   english: small
   tag: A
-  note: dae + soft → dae vîw
+  note: after a noun → vîw
   pages:
+  - arctic-ocean
   - fanui
   - half
   - laboth
@@ -3522,6 +3530,7 @@
   pages:
   - greenland
   - orod-heleg
+  - southern-ocean
 - sindarin: os
   english: around, about
   tag: A
@@ -3863,6 +3872,7 @@
   tag: A
   note: mi + soft → mi rhîw
   pages:
+  - arctic-ocean
   - finland
   - in
   - lui-in
@@ -4445,6 +4455,7 @@
   tag: A
   note: → doba (after subject)
   pages:
+  - arctic-ocean
   - gaearon
   - hammad
   - loss
