@@ -15,10 +15,12 @@
 - sindarin: adan
   english: human, person
   tag: A
-  note: pl. edain
+  note: 'predicate: no mutation'
   pages:
+  - archimedes
   - athens
   - edain
+  - euclid
 - sindarin: adar
   english: father
   tag: A
@@ -343,6 +345,7 @@
   - alexander
   - aran
   - beijing
+  - charlemagne
   - egypt
   - france
   - greece
@@ -365,6 +368,7 @@
   pages:
   - aran
   - ardh-mongol
+  - charlemagne
   - mali
   - mediterranean
   - persia
@@ -491,6 +495,7 @@
   - cairo
   - canada
   - cervantes
+  - charlemagne
   - cuba
   - dante
   - danube
@@ -749,6 +754,7 @@
   - aedh
   - athens
   - bothol
+  - charlemagne
   - colombia
   - cuil
   - galas
@@ -1005,6 +1011,7 @@
   tag: A
   note: i + soft → i gorod
   pages:
+  - archimedes
   - colosseum
   - corf
   - corod-gond
@@ -1988,8 +1995,10 @@
 - sindarin: gonoded
   english: counting; mathematics
   tag: N
-  note: David Salo
+  note: mi + soft → mi 'onoded
   pages:
+  - archimedes
+  - euclid
   - gonoded
   - greece
   - gwanod
@@ -2494,6 +2503,7 @@
   - agladvalt
   - buddha
   - cuil
+  - euclid
   - gelaidh-iaur
   - gonoded
   - naur
@@ -2504,6 +2514,7 @@
   tag: A
   note: 'after a noun: vowel unchanged'
   pages:
+  - archimedes
   - aristotle
   - athens
   - buddha
@@ -2513,6 +2524,7 @@
   - curie
   - darwin
   - einstein
+  - euclid
   - galileo
   - hippocrates
   - newton
@@ -3349,8 +3361,9 @@
 - sindarin: nedia-
   english: to count
   tag: A
-  note: 'relative i: n unchanged'
+  note: past nediant
   pages:
+  - archimedes
   - gaud-lu
   - gonodaud
   - gwanod
@@ -3765,6 +3778,7 @@
   - darwin
   - einstein
   - ereg
+  - euclid
   - imlad
   - leonardo
   - luin
@@ -4370,6 +4384,7 @@
   - dante
   - darwin
   - einstein
+  - euclid
   - hippocrates
   - homer
   - inca
@@ -4646,6 +4661,7 @@
   tag: A
   note: 'predicate: no mutation'
   pages:
+  - archimedes
   - australia
   - aztec
   - chile
