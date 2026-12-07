@@ -17,7 +17,7 @@ words:
   - [athor, doctor, N, "Paul Strack"]
   - [tir-, "to watch, look at", A, "3sg tîr → dîr"]
   - [lasta-, to listen, A, ""]
-  - [paw, sickness, A, "pl. poe; object → baw"]
+  - [paw, sickness, A, "no attested plural (ᴱN. pauin); object → baw"]
   - [lhaew, sick, A, ""]
   - [athae, "healing herb, healing", A, "S. (element in athelas)"]
   - [salab, herb, A, "trî + soft → trî halab"]
@@ -33,7 +33,7 @@ Athor nesta Edain. Athor dîr i rhond a lasta i chûn.
 
 ## Paw
 
-Paw: rhond lhaew. Laew poe delir o levain dae vîw, i ú-genif.
+Paw: rhond lhaew. Paw dôl o levain dae vîw, i ú-genif.
 
 ## Athae
 
@@ -52,7 +52,7 @@ Athor anna Edain nad i veria i rhond o paw. Se *beriad* (vaccine).
 A doctor heals people. A doctor looks at the body and listens to the heart.
 
 ### Sickness
-Sickness: a sick body. Many sicknesses come from very small animals, which we do not see.
+Sickness: a sick body. Sickness comes from very small animals, which we do not see.
 
 ### Medicine
 Medicine: a herb or a thing that heals sickness. For a long time, people have healed with herbs.

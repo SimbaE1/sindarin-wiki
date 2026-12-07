@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Beach, shore]
 words:
   - [falas, "beach, shore", A, ""]
-  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')"]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (regular would be felf, which clashes with ᴺS. felf 'feeling'): use the singular"]
   - [naurorod, volcano, C, ""]
   - [tol-, to come, A, "pl. telir → delir"]
 ---

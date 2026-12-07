@@ -16,7 +16,7 @@ words:
   - [giliath, "the stars (all of them)", A, "class plural; mi + soft → mi ñiliath"]
   - [haer, "far, remote", A, "→ chaer (soft)"]
   - [cen-, to see, A, "cenif 'we see', genir 'they see' (soft)"]
-  - [cant, shape, A, "pl. cent → gent (object)"]
+  - [cant, shape, A, "pl. caint (VT42/9 chaint) → gaint (object)"]
   - [tiniath, "constellation, star cluster", N, "Paul Strack"]
   - [erui, "single, alone", A, ""]
   - [forod, north, A, ""]
@@ -26,7 +26,7 @@ words:
 
 ## Giliath mi Dhû
 
-Mi dhû, cenif laew gîl mi venel. Edain genir gent mi ñiliath: tiniath.
+Mi dhû, cenif laew gîl mi venel. Edain genir gaint mi ñiliath: tiniath.
 
 ## I Ñil Forod
 

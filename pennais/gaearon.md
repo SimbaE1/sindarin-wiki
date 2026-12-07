@@ -19,7 +19,7 @@ words:
   - [sing, salt, E, ""]
   - [nûr, deep, A, ""]
   - [gwae, wind, A, ""]
-  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')"]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; plural unattested (regular would be felf, which clashes with ᴺS. felf 'feeling'): use the singular"]
   - [laud, tide, E, ""]
   - [hâl, fish, A, "pl. hail"]
   - [cair, ship, A, "mi + soft → mi gair"]

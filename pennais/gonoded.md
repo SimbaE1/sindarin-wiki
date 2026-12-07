@@ -14,12 +14,12 @@ words:
   - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
   - [gonoded, "counting, reckoning; mathematics", N, ""]
   - [gwanod, number, A, "pl. gwenyd"]
-  - [cant, shape, A, "pl. cent"]
+  - [cant, shape, A, "pl. caint (VT42/9 chaint) → gaint"]
   - [neledh, three, A, ""]
   - [ist, knowledge, A, ""]
 ---
 
-**Gonoded**: i ist gwenyd a gent.
+**Gonoded**: i ist gwenyd a gaint.
 
 ## Gwenyd
 
@@ -27,7 +27,7 @@ Mi 'onoded, nediof a gerif o gwenyd: tâd a dâd: canad.
 
 ## Cent
 
-Mi 'onoded, istof gent: corod (circle) a gent egil. *a² + b² = c²*: [Pythagoras](../pythagoras/) istas se.
+Mi 'onoded, istof gaint: corod (circle) a gaint egil. *a² + b² = c²*: [Pythagoras](../pythagoras/) istas se.
 
 ## Gonoded mi Ist Bân
 

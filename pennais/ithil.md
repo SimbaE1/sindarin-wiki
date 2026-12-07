@@ -15,7 +15,7 @@ facts:
 words:
   - [Ithil, the Moon, A, ""]
   - [gond, stone, A, "ú + soft → ú-'ond"]
-  - [cant, "shape, form", A, "pl. cent → i chent"]
+  - [cant, "shape, form", A, "pl. caint → i chaint (VT42/9)"]
   - [gala-, to grow, A, "Ithil 'ala"]
   - [fir-, "to fade, die", A, "3sg fîr"]
   - [cîw, new, A, "Ithil Gîw 'new moon' (soft after noun)"]

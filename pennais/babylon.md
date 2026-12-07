@@ -17,7 +17,7 @@ words:
   - [teitha-, to write, A, "past teithant → deithant after a subject"]
   - [theinas, "law, rule", N, "th unchanged by soft mutation"]
   - [gond, stone, A, "mi + soft → mi 'ond"]
-  - [cant, "shape, form", A, "pl. cent; a + soft → a gent"]
+  - [cant, "shape, form", A, "pl. caint (VT42/9 chaint); a + soft → a gaint"]
 ---
 
 **Babylon**: [caras](../caras/) iaur mi [Mesopotamia](../mesopotamia/), na hîr Euphrates.
@@ -28,7 +28,7 @@ Aran Hammurabi deithant theinas mi 'ond.
 
 ## Annon Ishtar
 
-Mi Babylon, [annon](../annon/) Ishtar: annon luin, a gent levain.
+Mi Babylon, [annon](../annon/) Ishtar: annon luin, a gaint levain.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

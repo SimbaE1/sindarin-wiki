@@ -13,7 +13,7 @@ facts:
   - [Smallpox, "ab 1980: ú-guia"]
 words:
   - [beriad, "vaccine (lit. 'protecting')", C, "gerund of beria-; i + soft → i veriad"]
-  - [paw, sickness, A, "pl. poe"]
+  - [paw, sickness, A, "no attested plural (ᴱN. pauin): use the singular"]
   - [agor, "made (3sg past of car-)", A, "object after it soft"]
   - [cuia-, to live, A, "ú- + soft → ú-guia"]
 ---
@@ -26,7 +26,7 @@ Mi 1796, Jenner agor i veriad vinui.
 
 ## Ab Veriad
 
-Ab veriad, Edain ú-firir o laew poe.
+Ab veriad, Edain ú-firir o paw.
 
 ## Smallpox
 
@@ -41,7 +41,7 @@ Paw *smallpox* ú-guia hí, ab 1980.
 In 1796, Jenner made the first vaccine.
 
 ### After the vaccine
-After the vaccine, people do not die of many sicknesses.
+After the vaccine, people do not die of sickness.
 
 ### Smallpox
 The sickness *smallpox* does not live now, after 1980.

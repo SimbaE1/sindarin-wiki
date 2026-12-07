@@ -662,7 +662,7 @@
 - sindarin: cant
   english: shape, form
   tag: A
-  note: pl. cent; a + soft → a gent
+  note: pl. caint (VT42/9 chaint); a + soft → a gaint
   pages:
   - babylon
   - corod
@@ -1368,7 +1368,7 @@
 - sindarin: falf
   english: foam, breaker, wave
   tag: E
-  note: N., kept by Eldamo; f unchanged by soft mutation; plural unattested (felf is a different word, 'feeling')
+  note: 'N., kept by Eldamo; f unchanged by soft mutation; plural unattested (regular would be felf, which clashes with ᴺS. felf ''feeling''): use the singular'
   pages:
   - alagos-veleg
   - falas
@@ -3497,7 +3497,7 @@
 - sindarin: paw
   english: sickness
   tag: A
-  note: pl. poe
+  note: 'no attested plural (ᴱN. pauin): use the singular'
   pages:
   - beriad
   - nestad

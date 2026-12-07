@@ -12,7 +12,7 @@ facts:
   - [Mi, "Europa, Asia"]
   - [Lû, "1347–1351"]
 words:
-  - [paw, sickness, A, "pl. poe"]
+  - [paw, sickness, A, "no attested plural (ᴱN. pauin): use the singular"]
   - [morn, "black, dark", A, "after a noun → vorn"]
   - [tol-, to come, A, "3sg tôl → dôl after a noun"]
   - [fir-, "to fade, die", A, "pl. firir; f unchanged"]

@@ -31,14 +31,14 @@ words:
   - [siria-, to flow, A, ""]
   - [ad-, again, A, "prefix: aderia 'rises again'"]
   - [nad, thing, E, "pl. naid"]
-  - [cant, "shape, form", A, "pl. cent"]
+  - [cant, "shape, form", A, "pl. caint (VT42/9 chaint)"]
 ---
 
 **Nen** ylin pen grui. Pân i guia aníra nen.
 
 ## Heleg, Nen, Fanu
 
-Io nen ring, heleg. Io nen born, fanu. Nen, heleg a fanu: mîn nad mi neledh cent.
+Io nen ring, heleg. Io nen born, fanu. Nen, heleg a fanu: mîn nad mi neledh caint.
 
 ## I Gorod Nen
 

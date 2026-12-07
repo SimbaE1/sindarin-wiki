@@ -13,7 +13,7 @@ facts:
   - [Japan, "2011"]
 words:
   - [tol-, to come, A, "past odul (Eldamo NS); vowel: no mutation"]
-  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; + beleg → falf veleg; plural unattested (felf is a different word, 'feeling')"]
+  - [falf, "foam, breaker, wave", E, "N., kept by Eldamo; f unchanged by soft mutation; + beleg → falf veleg; plural unattested (regular would be felf, which clashes with ᴺS. felf 'feeling'): use the singular"]
   - [nuin, under, A, ""]
   - [ir, when, A, ""]
 ---
