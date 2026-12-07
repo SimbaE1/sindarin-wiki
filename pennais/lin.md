@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Pool]
 words:
   - [lîn, pool, A, "l unchanged by soft mutation"]
-  - [cabor, frog, A, "pl. cebir"]
+  - [cabor, frog, E, "N.; pl. cebyr (regular: a → e, final o → y; unattested)"]
   - [laew, "frequent, many", E, "+ plural; lîn has the same plural"]
   - [menel, sky, A, "object → venel"]
 ---
@@ -20,7 +20,7 @@ words:
 
 ## Lîn a Gebir
 
-Laew [cebir](../cabor/) mi lîn.
+Laew [cebyr](../cabor/) mi lîn.
 
 ## Menel mi Lîn
 

@@ -11,16 +11,16 @@ facts:
   - [Mi Ingles, "Marsh, fen"]
 words:
   - [both, "fen, marsh", A, "[mb-]; mi + soft → mi moth (PE17/165)"]
-  - [cabor, frog, A, "pl. cebir"]
+  - [cabor, frog, E, "N.; pl. cebyr (regular: a → e, final o → y; unattested)"]
   - [aew, bird, A, "pl. aewin"]
   - [cuia-, to live, A, "after a subject → guiar"]
 ---
 
 **Both** (marsh): dôr o nen.
 
-## Cebir
+## Cebyr
 
-Mi moth, laew [cebir](../cabor/).
+Mi moth, laew [cebyr](../cabor/).
 
 ## Aewin
 

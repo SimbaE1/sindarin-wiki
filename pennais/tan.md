@@ -20,7 +20,7 @@ words:
 
 ## Naur a Nam
 
-Mi naur, ang moe. Tân gâr [vegil](../magol/) trî [nam](../dam/).
+Mi naur, ang moe. Tân gâr [vegyl](../magol/) trî [nam](../dam/).
 
 ## Tân Iaur
 

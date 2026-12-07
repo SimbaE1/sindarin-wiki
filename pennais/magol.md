@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Sword]
   - [O, "ang (iron)"]
 words:
-  - [magol, sword, A, "pl. megil → object vegil"]
+  - [magol, sword, A, "pl. megyl (regular: final o → y) → object vegyl"]
   - [ang, iron, A, ""]
   - [dam, hammer, E, "[nd-]: trî + soft → trî nam"]
 ---
@@ -20,11 +20,11 @@ words:
 
 ## Cared Magol
 
-Edain gerir vegil trî nam a naur.
+Edain gerir vegyl trî nam a naur.
 
 ## Magol a Gû
 
-Mi lû iaur, Edain agorer vegil a [gû](../cu/).
+Mi lû iaur, Edain agorer vegyl a [gû](../cu/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

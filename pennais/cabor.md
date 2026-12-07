@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Frog]
   - [Guia, "mi nen a vi nôr"]
 words:
-  - [cabor, frog, A, "pl. cebir"]
+  - [cabor, frog, E, "N.; pl. cebyr (regular: a → e, final o → y; unattested)"]
   - [cab-, to leap, N, "3sg câb → gâb after a noun"]
   - [dôr, land, A, "[nd-]: a vi nôr"]
 ---
@@ -22,9 +22,9 @@ words:
 
 Cabor gâb. I ess *cabor* o *cab-* (leap).
 
-## Cebir
+## Cebyr
 
-Laew cebir mi aelin.
+Laew cebyr mi aelin.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

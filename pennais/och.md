@@ -23,9 +23,9 @@ words:
 
 Aewin oethar mi [aedh](../aedh/).
 
-## Cebir
+## Cebyr
 
-[Cebir](../cabor/) oethar mi nen.
+[Cebyr](../cabor/) oethar mi nen.
 
 ## Hail
 
