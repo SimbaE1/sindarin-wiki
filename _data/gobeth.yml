@@ -766,6 +766,7 @@
   - lass
   - loth
   - menel
+  - menelvagor
 - sindarin: caras
   english: city
   tag: A
@@ -914,6 +915,7 @@
   - penicillin
   - pluto
   - pythagoras
+  - remmirath
   - tirgaud
   - uranus
 - sindarin: cenedril
@@ -1488,8 +1490,9 @@
 - sindarin: esta-
   english: to name, call
   tag: A
-  note: pl. estar
+  note: past estant
   pages:
+  - menelvagor
   - orod
   - pluto
 - sindarin: ethuil
@@ -1833,6 +1836,8 @@
   - anor
   - elchith
   - gil
+  - menelvagor
+  - remmirath
 - sindarin: gil finnel
   english: comet (lit. 'hair-star')
   tag: C
@@ -2872,6 +2877,7 @@
   - loth
   - luin
   - menel
+  - menelvagor
   - uranus
 - sindarin: lung
   english: heavy
@@ -3082,6 +3088,12 @@
   - lin
   - menel
   - nen
+- sindarin: Menelvagor
+  english: Orion, (lit.) Swordsman of the Sky
+  tag: A
+  note: S. (LotR); menel + magor
+  pages:
+  - menelvagor
 - sindarin: meril
   english: rose
   tag: A
@@ -3142,6 +3154,7 @@
   - malt
   - mir
   - olympics
+  - remmirath
 - sindarin: miru
   english: wine
   tag: E
@@ -3334,6 +3347,7 @@
   pages:
   - columbus
   - gonoded
+  - menelvagor
   - naur
 - sindarin: neleg
   english: tooth
@@ -3504,6 +3518,7 @@
   - dyr
   - eiliant
   - odog-naid
+  - remmirath
 - sindarin: odophaen
   english: seventy
   tag: N
@@ -3885,6 +3900,7 @@
   - gonodaud
   - rem-amar
   - rem
+  - remmirath
   - ungol
 - sindarin: Rem Amar
   english: the Internet (lit. 'Earth-net')
@@ -3893,6 +3909,12 @@
   pages:
   - gonodaud
   - rem-amar
+- sindarin: Remmirath
+  english: the Pleiades, (lit.) Netted Jewels
+  tag: A
+  note: S. (LotR); rem + mîr + -ath
+  pages:
+  - remmirath
 - sindarin: renia-
   english: to stray, wander; to sail
   tag: E

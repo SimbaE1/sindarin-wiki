@@ -32,6 +32,10 @@ Mi dhû, cenif laew gîl mi venel. Edain genir gaint mi ñiliath: tiniath.
 
 Mi forod, gil erui ú-renia: Polaris, i ñil forod. O lû anann, Edain reniar trî galad Polaris.
 
+## Gîl mi Sindarin
+
+Mi Sindarin, [Menelvagor](../menelvagor/): Orion. [Remmirath](../remmirath/): Pleiades.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -42,4 +46,7 @@ At night, we see many stars in the sky. People see shapes in the stars: constell
 
 ### The North Star
 In the north, a single star does not move: Polaris, the star of the north. For a long time, people have travelled by the light of Polaris.
+
+### Stars in Sindarin
+In Sindarin, [Menelvagor](../menelvagor/): Orion. [Remmirath](../remmirath/): the Pleiades.
 </details>
