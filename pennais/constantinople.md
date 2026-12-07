@@ -14,8 +14,8 @@ facts:
 words:
   - [caras, city, A, "object after agor + soft → garas"]
   - [agor, "made (3sg past of car-)", A, ""]
-  - [tol-, to come, A, "pl. telir → delir after a noun"]
-  - [danna-, to fall, A, "→ dhanna after a subject"]
+  - [tol-, to come, A, "past odul (Eldamo NS), pl. oduler; vowel: no mutation"]
+  - [danna-, to fall, A, "past dannant → dhannant after a subject"]
 ---
 
 **Constantinople**: [caras](../caras/) veleg imbe Europa ah Asia.
@@ -26,7 +26,7 @@ Mi 330, aran Constantine agor garas.
 
 ## 1453
 
-Mi 1453, Edain Ottoman delir, a Constantinople dhanna.
+Mi 1453, Edain Ottoman oduler, a Constantinople dhannant.
 
 ## Hí
 
@@ -41,7 +41,7 @@ Hí, Istanbul: caras veleg.
 In 330, King (Emperor) Constantine made the city.
 
 ### 1453
-In 1453, the Ottoman people come, and Constantinople falls.
+In 1453, the Ottoman people came, and Constantinople fell.
 
 ### Now
 Now, Istanbul: a great city.

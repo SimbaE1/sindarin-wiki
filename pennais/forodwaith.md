@@ -12,6 +12,7 @@ facts:
   - [Os, "1200 în nui hí"]
   - [Mi, "Scandinavia"]
 words:
+  - [tol-, to come, A, "past odul (Eldamo NS); vowel: no mutation"]
   - [Forodwaith, "the Vikings (lit. 'north-people')", A, "forod + gwaith"]
   - [cair, ship, A, "object → gair"]
   - [lint, swift, A, ""]
@@ -27,7 +28,7 @@ Cair Forodwaith: and a lint. Trî gair, Forodwaith reniar or 'aear veleg.
 
 ## America
 
-Leif Erikson dôl na America, os 1000 în nui hí.
+Leif Erikson odul na America, os 1000 în nui hí.
 
 ## Teithad
 

@@ -12,6 +12,7 @@ facts:
   - [Asia, "2004"]
   - [Japan, "2011"]
 words:
+  - [tol-, to come, A, "past odul (Eldamo NS); vowel: no mutation"]
   - [falf, wave, A, "+ beleg → falf veleg"]
   - [nuin, under, A, ""]
   - [ir, when, A, ""]
@@ -25,7 +26,7 @@ Falf veleg dôl ir i nôr nuin i 'aear renia.
 
 ## Falf Veleg mi Amar
 
-Mi 2004, falf veleg dôl na Asia. Mi 2011, falf veleg dôl na [Japan](../japan/).
+Mi 2004, falf veleg odul na Asia. Mi 2011, falf veleg odul na [Japan](../japan/).
 
 ## Edain a Falf Veleg
 

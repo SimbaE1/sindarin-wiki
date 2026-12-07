@@ -135,7 +135,7 @@ Leave it out: *Anor gil* "The Sun [is a] star". Locations too: *Sing mi nen* "Sa
 |---|---|---|
 | past (intransitive) | augment: *agor* "made", *onur* "ran" | *-s*: *erias* "rose" |
 | past (transitive) | stops: *ebent* "said" (ped-) | *-nt*: *teithant* "wrote" |
-| past, nasal stems / irregular | augment + vowel change: *evin* "went" (men-, PE17/93), so *egin* "saw" (cen-); never *cenant* | *istas* "knew" (ista-, EtyAC; archaic *sint*); never *istant* |
+| past, nasal stems / irregular | augment + vowel change: *evin* "went" (men-, PE17/93), so *egin* "saw" (cen-); never *cenant*; *odul* "came" (tol-, Eldamo NS recommendation), pl. *oduler* | *istas* "knew" (ista-, EtyAC; archaic *sint*); never *istant* |
 | past, plural subject | *-er*: *agorer* "(they) made" (attested, VT50/18) | **unattested**: no plural past of A-verbs is known. Recast with a singular subject or a passive participle (*lû nediannen* "time was counted") |
 | future | *caratha* | *annatha* |
 | imperative | *-o*: *tiro!* | *-o*: *nesto!* |
