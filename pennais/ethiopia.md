@@ -33,6 +33,10 @@ Sath [Nil](../nil/) dôl o Ethiopia.
 
 Lam Ethiopia: Amharic.
 
+## Mornechui
+
+[Mornechui](../mornechui/) (coffee) o Ethiopia.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -46,4 +50,7 @@ A great [city](../caras/) in Ethiopia: Addis Ababa.
 
 ### Language
 The language of Ethiopia: Amharic.
+
+### Coffee
+[Coffee](../mornechui/) is from Ethiopia.
 </details>

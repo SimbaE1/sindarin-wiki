@@ -1264,11 +1264,12 @@
 - sindarin: eredh
   english: seed
   tag: A
-  note: ''
+  note: 'o: no mutation'
   pages:
   - eredh
   - galadh
   - iaf
+  - mornechui
 - sindarin: eria-
   english: to rise
   tag: A
@@ -1561,6 +1562,7 @@
   - cef
   - galadh
   - galas
+  - mornechui
 - sindarin: ganna-
   english: to play a harp
   tag: A
@@ -1656,6 +1658,7 @@
   - glae
   - imlad
   - ireland
+  - maf
   - midh
   - minuial
   - naeag
@@ -1914,6 +1917,7 @@
   note: object → chammad
   pages:
   - hammad
+  - maf
 - sindarin: harad
   english: south
   tag: A
@@ -2642,6 +2646,7 @@
   - gobem
   - hunc
   - hwand
+  - maf
   - naeag
   - nigol
   - och
@@ -2682,6 +2687,12 @@
   note: a + soft → a vaethar
   pages:
   - greece
+- sindarin: maf
+  english: sheep
+  tag: N
+  note: 'Elaran (2022); plural unattested: avoid'
+  pages:
+  - maf
 - sindarin: magnet
   english: magnet
   tag: C
@@ -2886,9 +2897,16 @@
   - menel
   - mirybin
   - morn
+  - mornechui
   - osp
   - paw-vorn
   - roch
+- sindarin: mornechui
+  english: coffee
+  tag: N
+  note: 'Roman Rausch (VQP): morn ''black'' + echui ''awakening'''
+  pages:
+  - mornechui
 - sindarin: muig
   english: cat
   tag: N
@@ -3032,8 +3050,9 @@
 - sindarin: nen
   english: water
   tag: A
-  note: 'o: no mutation'
+  note: 'predicate: no mutation'
   pages:
+  - mornechui
   - nen
   - netherlands
 - sindarin: nesta-
@@ -3779,6 +3798,8 @@
   note: N. (Eldamo keeps it); 3sg sôg → hôg after a noun; plural unattested
   pages:
   - herw
+  - maf
+  - mornechui
   - thim
   - ylf
 - sindarin: sui
@@ -4003,8 +4024,9 @@
 - sindarin: thim
   english: milk (after separation)
   tag: E
-  note: ᴺS. [G.], kept by Eldamo; th unchanged by soft mutation
+  note: 'o: no mutation'
   pages:
+  - maf
   - thim
 - sindarin: thôn
   english: pine
@@ -4108,6 +4130,12 @@
   note: tir- + gaud
   pages:
   - tirgaud
+- sindarin: tô
+  english: wool, fleece
+  tag: N
+  note: 'Eldamo keeps ᴱN. tô; o: no mutation'
+  pages:
+  - maf
 - sindarin: toba-
   english: to cover, roof over
   tag: A
@@ -4259,8 +4287,9 @@
 - sindarin: ylf
   english: drinking vessel, cup
   tag: A
-  note: pl. ylf
+  note: mi + soft → mi ylf
   pages:
+  - mornechui
   - thim
   - ylf
 - sindarin: ylin
