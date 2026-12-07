@@ -454,6 +454,7 @@
   - nepal
   - nigeria
   - peru
+  - sweden
   - torchal
   - vietnam
 - sindarin: beria-
@@ -697,6 +698,7 @@
   - sir
   - spain
   - sparta
+  - sweden
   - tan
   - troy
   - turkey
@@ -1051,12 +1053,14 @@
   - morocco
   - nepal
   - nigeria
+  - norway
   - peru
   - reniad-aewin
   - ross
   - russia
   - sahara
   - spain
+  - sweden
   - switzerland
   - turkey
   - vietnam
@@ -1431,8 +1435,10 @@
   - mexico
   - morocco
   - nil
+  - norway
   - rhyn
   - russia
+  - sweden
 - sindarin: forodtir
   english: compass (lit. 'north-watcher')
   tag: C
@@ -1445,6 +1451,8 @@
   note: forod + gwaith
   pages:
   - forodwaith
+  - norway
+  - sweden
 - sindarin: gach
   english: cow
   tag: E
@@ -1463,6 +1471,7 @@
   - gaearon
   - iceland
   - nen
+  - norway
   - vietnam
 - sindarin: gaearon
   english: ocean, great sea
@@ -2109,6 +2118,7 @@
   pages:
   - grand-canyon
   - imlad
+  - norway
 - sindarin: în
   english: year
   tag: A
@@ -2263,8 +2273,10 @@
   - lind
   - morocco
   - nigeria
+  - norway
   - peru
   - rhond
+  - sweden
   - switzerland
   - vietnam
 - sindarin: lam gonodoed
@@ -4099,6 +4111,7 @@
   - gobem
   - india
   - lhyg-iaur
+  - norway
   - olympics
   - orod-heleg
   - paw-vorn
