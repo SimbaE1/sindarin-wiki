@@ -41,7 +41,7 @@ Edain reniar or i 'aearon mi gair.
 
 ## Gaearon Bain
 
-Mi Amar, leben gaearon. Gaearon veleg: Pacific. Pacific doba hath veleg Amar.
+Mi Amar, leben gaearon. Gaearon veleg: Pacific. Pacific doba hath veleg Amar. Leben gaearon: [Pacific](../pacific/), [Atlantic](../atlantic/), [India](../indian-ocean/), Arctic, Southern.
 
 ## Cirion
 
@@ -62,7 +62,7 @@ Many animals live in the ocean: fish and great animals. The ocean is deep, and t
 People travel over the ocean in ships.
 
 ### All the oceans
-On Earth there are five oceans. The great ocean: the Pacific. The Pacific covers a large part of Earth (about a third).
+On Earth there are five oceans. The great ocean: the Pacific. The Pacific covers a large part of Earth (about a third). The five oceans: the [Pacific](../pacific/), [Atlantic](../atlantic/), [Indian](../indian-ocean/), Arctic, Southern.
 
 ### Sailors
 A [sailor](../cirion/) sails over the ocean.

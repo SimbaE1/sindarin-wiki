@@ -23,7 +23,7 @@ words:
 
 ## Himalaya
 
-Ganges dôl o [aeglir](../aeglir/) Himalaya. Ganges hiria na amrûn, na ['Aearon](../gaearon/) India.
+Ganges dôl o [aeglir](../aeglir/) Himalaya. Ganges hiria na amrûn, na ['Aearon India](../indian-ocean/).
 
 ## Edain
 
@@ -35,7 +35,7 @@ Laew Edain guiar os i Ganges.
 **The Ganges**: a great [river](../sir/) in [India](../india/).
 
 ### Himalaya
-The Ganges comes from the Himalaya [range of peaks](../aeglir/). The Ganges flows to the east, to the Indian [Ocean](../gaearon/).
+The Ganges comes from the Himalaya [range of peaks](../aeglir/). The Ganges flows to the east, to the [Indian Ocean](../indian-ocean/).
 
 ### People
 Many people live around the Ganges.

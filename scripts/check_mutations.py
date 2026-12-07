@@ -127,6 +127,9 @@ for f in files:
         # Adjective after article/preposition + noun must soften (i adan minui → vinui).
         for m in re.finditer(r"\b(i|in|mi|na|or|trî|ab|pen|sui|a) ([a-zâêîôûŷ'][\wâêîôûŷ']*) (minui|beleg|belig|calen|celin|morn|born|baran|caran|tithen|mîw|pant|gwaen|brûn|tirn|parch|dínen|tond|toll|cûr|cuin|gail|glân|duir|dûr|brand|calan|celeb|maer|mêl)\b", line):
             print(f"{f}\tadj-soft\t{m.group(0)} (adjective after a noun softens)")
+        # felf is the NS coinage 'feeling'; 'wave(s)' is singular falf (plural unattested).
+        for m in re.finditer(r"\b[Ff]elf\b", line):
+            print(f"{f}\tfelf\t{m.group(0)} (use falf: felf means 'feeling')")
         # nef means 'on this side of', not 'near'; no word for 'near'.
         if re.search(r"\bnef\b", line):
             print(f"{f}\tnef\tnef is 'on this side of', not 'near': rephrase")
