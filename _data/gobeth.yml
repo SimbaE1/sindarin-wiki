@@ -229,6 +229,7 @@
   - ianu
   - iavas
   - inca
+  - laboth
   - laer
   - lhug
   - linnas
@@ -464,6 +465,7 @@
   - baran
   - crui
   - draug
+  - pechof
   - roch
 - sindarin: bas
   english: bread
@@ -1057,6 +1059,7 @@
   - meleth
   - nigol
   - pechof
+  - raw
   - rusc
   - sommor
 - sindarin: cuil
@@ -1087,6 +1090,7 @@
   - asia
   - new-york
   - pacific
+  - raw
   - south-america
   - southern-ocean
   - tokyo
@@ -1363,11 +1367,12 @@
 - sindarin: egor
   english: or
   tag: A
-  note: ''
+  note: no mutation
   pages:
   - bas
   - finnel
   - malen
+  - pechof
 - sindarin: eiliant
   english: rainbow
   tag: A
@@ -1903,6 +1908,7 @@
   pages:
   - glim
   - linnas
+  - raw
 - sindarin: glist
   english: sugar
   tag: N
@@ -2710,8 +2716,9 @@
 - sindarin: lhaw
   english: ears (pair)
   tag: A
-  note: mi + soft → mi lhaw
+  note: 'predicate: no mutation'
   pages:
+  - laboth
   - lhaw
   - lhon
 - sindarin: lheweg
@@ -2755,6 +2762,7 @@
   - angroch
   - laboth
   - lhug
+  - pechof
   - roch
   - tuilinn
 - sindarin: lîn
@@ -3468,8 +3476,10 @@
   pages:
   - cu
   - gwae
+  - laboth
   - noriod
   - olympics
+  - pechof
   - roch
 - sindarin: norad
   english: running
@@ -3495,10 +3505,11 @@
 - sindarin: noss
   english: family, house, clan
   tag: A
-  note: ''
+  note: 'mi + soft: n unchanged'
   pages:
   - confucius
   - noss
+  - raw
 - sindarin: nui
   english: before
   tag: E
@@ -4104,8 +4115,9 @@
 - sindarin: rusc
   english: fox
   tag: A
-  note: pl. rysc
+  note: 'o: no mutation'
   pages:
+  - laboth
   - rusc
 - sindarin: salab
   english: herb
@@ -4268,8 +4280,9 @@
 - sindarin: tâl
   english: foot
   tag: A
-  note: pen + soft → pen dâl
+  note: mi + soft → mi dâl
   pages:
+  - leber
   - lhug
   - rhond
   - tal

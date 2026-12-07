@@ -11,7 +11,7 @@ facts:
   - [Mi Ingles, Skin]
 words:
   - [flâd, skin, A, "S. (Eldamo); f unchanged by soft mutation"]
-  - [sereg, blood, A, "ab + soft → ab hereg"]
+  - [sereg, blood, A, "subject: no mutation"]
   - [asg, bone, E, "ᴺS. [ᴱN.]"]
   - [rhond, body, A, "rh unchanged by mutation"]
 ---
@@ -20,7 +20,7 @@ words:
 
 ## Sereg
 
-Ab flâd, [hereg](../sereg/).
+Mi flâd, [sereg](../sereg/).
 
 ## Rhond
 
@@ -32,7 +32,7 @@ Mi [rhond](../rhond/): sereg, [asg](../asg/) a flâd.
 **Skin**: a part of the body.
 
 ### Blood
-Behind the skin, [blood](../sereg/).
+In the skin, [blood](../sereg/).
 
 ### Body
 In the [body](../rhond/): blood, [bone](../asg/) and skin.

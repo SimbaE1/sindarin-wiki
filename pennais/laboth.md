@@ -16,6 +16,10 @@ words:
   - [mad-, to eat, A, "3sg mâd → vâd after a noun"]
   - [glae, grass, A, "object → 'lae"]
   - [lim, "quick, quickly", A, "predicate: no mutation"]
+  - [lhaw, ears (pair), A, "predicate: no mutation"]
+  - [and, long, A, "predicate: no mutation"]
+  - [nor-, to run, A, "3sg nôr; after a subject: n unchanged"]
+  - [rusc, fox, A, "o: no mutation"]
 ---
 
 **Laboth** (hare, rabbit): [lavan](../levain/) vîw.
@@ -28,6 +32,14 @@ Laboth vâd ['lae](../glae/).
 
 Laboth: lim.
 
+## Lhaw
+
+Lhaw laboth: and.
+
+## Rusc
+
+Laboth nôr lim o [rusc](../rusc/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +50,10 @@ A hare eats [grass](../glae/).
 
 ### Quick
 A hare: quick.
+
+### Ears
+The ears of the hare: long.
+
+### The fox
+The hare runs fast from the [fox](../rusc/).
 </details>

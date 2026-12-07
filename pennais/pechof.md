@@ -17,6 +17,10 @@ words:
   - [galadh, tree, A, "mi + soft → mi 'aladh"]
   - [mad-, to eat, A, "3sg mâd → vâd after a noun"]
   - [eredh, seed, A, "object: vowel unchanged"]
+  - [nor-, to run, A, "3sg nôr; after a subject: n unchanged"]
+  - [lim, "quick, quickly", A, "after a verb: l unchanged"]
+  - [baran, brown, A, "predicate: no mutation"]
+  - [egor, or, A, "no mutation"]
 ---
 
 **Pechof** (squirrel): [lavan](../levain/) vîw.
@@ -29,6 +33,14 @@ Pechof guia mi ['aladh](../galadh/).
 
 Pechof vâd [eredh](../eredh/).
 
+## Lim
+
+Pechof nôr lim or i 'aladh.
+
+## Baran
+
+Pechof: baran egor caran.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -39,4 +51,10 @@ A squirrel lives in a [tree](../galadh/).
 
 ### Food
 A squirrel eats [seeds](../eredh/).
+
+### Quick
+The squirrel runs fast over the tree.
+
+### Brown
+The squirrel: brown or red.
 </details>

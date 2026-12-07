@@ -15,6 +15,7 @@ words:
   - [leben, five, A, "before the noun (house choice)"]
   - [nedia-, to count, A, "pl. nediar"]
   - [pae, ten, A, "before the noun (house choice)"]
+  - [tâl, foot, A, "mi + soft → mi dâl"]
 ---
 
 **Leber** (finger): sath [mâb](../mab/).
@@ -27,6 +28,10 @@ Mâb: leben lebir.
 
 Edain nediar trî lebir. Edain: pae lebir.
 
+## Tâl
+
+Mi [dâl](../tal/), leben lebir.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +42,7 @@ A hand: five fingers.
 
 ### Counting
 People count with (through) fingers. People: ten fingers.
+
+### The foot
+On the [foot](../tal/), five toes (fingers).
 </details>
