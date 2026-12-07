@@ -459,6 +459,7 @@
   - morocco
   - naur-anor
   - nepal
+  - netherlands
   - nigeria
   - peru
   - poland
@@ -705,6 +706,7 @@
   - morocco
   - naurorod
   - nepal
+  - netherlands
   - nigeria
   - persia
   - peru
@@ -1071,6 +1073,7 @@
   - mexico
   - morocco
   - nepal
+  - netherlands
   - nigeria
   - norway
   - peru
@@ -2306,6 +2309,7 @@
   - lam
   - lind
   - morocco
+  - netherlands
   - nigeria
   - norway
   - peru
@@ -2439,7 +2443,7 @@
 - sindarin: lhûg iaur
   english: dinosaur (lit. 'old dragon')
   tag: C
-  note: pl. lhŷg iaur
+  note: 'pl. lhŷg iaur: a fixed coined name; iaur has no attested plural (regular would be *ioer)'
   pages:
   - lhyg-iaur
 - sindarin: lim
@@ -2538,6 +2542,7 @@
   pages:
   - galadh
   - loth
+  - netherlands
 - sindarin: lû
   english: time, occasion
   tag: E
@@ -3026,9 +3031,10 @@
 - sindarin: nen
   english: water
   tag: A
-  note: ''
+  note: 'o: no mutation'
   pages:
   - nen
+  - netherlands
 - sindarin: nesta-
   english: to heal
   tag: A

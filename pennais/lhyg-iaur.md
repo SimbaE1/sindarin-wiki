@@ -12,7 +12,7 @@ facts:
   - [Guiar, "230–66 meneg meneg în nui hí"]
   - [Dae veleg, "Argentinosaurus (35 m)"]
 words:
-  - [lhûg iaur, "dinosaur (lit. 'old dragon')", C, "pl. lhŷg iaur"]
+  - [lhûg iaur, "dinosaur (lit. 'old dragon')", C, "pl. lhŷg iaur: a fixed coined name; iaur has no attested plural (regular would be *ioer)"]
   - [fir-, "to fade, die", A, "pl. firir"]
   - [tol-, to come, A, "pl. telir → delir"]
   - [hir-, to find, A, "pl. hirir → chirir"]

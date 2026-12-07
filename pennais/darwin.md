@@ -34,7 +34,7 @@ Mi 1859, Darwin deithant barf os levain (*On the Origin of Species*).
 
 ## Levain Gîw
 
-Ab laew în, levain gîw 'alar o levain iaur.
+Ab laew în, levain gîw 'alar o levain o lû iaur.
 
 ## Edain
 
@@ -52,7 +52,7 @@ In 1835, Darwin sailed to the Galápagos. In the Galápagos, Darwin saw many [bi
 In 1859, Darwin wrote a book about animals (*On the Origin of Species*).
 
 ### New animals
-After many years, new animals grow from old animals.
+After many years, new animals grow from animals of old time.
 
 ### People
 In 1871, Darwin wrote a book about people (*The Descent of Man*).
