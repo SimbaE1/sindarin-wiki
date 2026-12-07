@@ -276,6 +276,8 @@
   - carthage
   - kenya
   - nem
+  - south-africa
+  - thailand
 - sindarin: annon
   english: great door, gate
   tag: A
@@ -464,6 +466,7 @@
   - brazil
   - canada
   - cervantes
+  - cuba
   - dante
   - denmark
   - ethiopia
@@ -485,6 +488,7 @@
   - portugal
   - raw
   - sweden
+  - thailand
   - torchal
   - vietnam
 - sindarin: beria-
@@ -722,6 +726,7 @@
   - caras
   - carthage
   - constantinople
+  - cuba
   - dante
   - denmark
   - edain
@@ -748,6 +753,7 @@
   - sparta
   - sweden
   - tan
+  - thailand
   - troy
   - turkey
   - vietnam
@@ -1120,9 +1126,11 @@
   - ross
   - russia
   - sahara
+  - south-africa
   - spain
   - sweden
   - switzerland
+  - thailand
   - turkey
   - vietnam
 - sindarin: doron
@@ -1600,6 +1608,7 @@
   pages:
   - anorgared
   - cef
+  - cuba
   - galadh
   - galas
   - glist
@@ -1732,9 +1741,10 @@
 - sindarin: glist
   english: sugar
   tag: N
-  note: 'subject: no mutation'
+  note: object → 'list
   pages:
   - anorgared
+  - cuba
   - glist
 - sindarin: glosta-
   english: to snow
@@ -1978,6 +1988,7 @@
   - morocco
   - reniad-aewin
   - rhyn
+  - south-africa
   - vietnam
 - sindarin: harna-
   english: to wound
@@ -2361,6 +2372,7 @@
   - canada
   - cervantes
   - chile
+  - cuba
   - dante
   - denmark
   - england
@@ -2386,8 +2398,10 @@
   - poland
   - portugal
   - rhond
+  - south-africa
   - sweden
   - switzerland
+  - thailand
   - vietnam
 - sindarin: lam gonodoed
   english: programming language (lit. 'tongue of computers')
@@ -2449,6 +2463,7 @@
   - raw
   - roch
   - teleg
+  - thailand
 - sindarin: leben
   english: five
   tag: A
@@ -2907,6 +2922,7 @@
   - ithil
   - lam
   - mercury
+  - south-africa
 - sindarin: minuial
   english: morning twilight, morning
   tag: A
@@ -3645,6 +3661,7 @@
   note: ᴺS. [N.], vetted by HSD; r unchanged by soft mutation; plural unattested
   pages:
   - raw
+  - south-africa
 - sindarin: rem
   english: net, mesh
   tag: A
@@ -4317,6 +4334,7 @@
   - australia
   - aztec
   - chile
+  - cuba
   - denmark
   - greenland
   - iceland
