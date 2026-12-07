@@ -377,10 +377,11 @@
 - sindarin: ast
   english: dust; pollen
   tag: A
-  note: pollen sense used here
+  note: ah before a vowel
   pages:
   - ast
   - dor-parch
+  - elchith
   - loth
   - niw
   - sahara
@@ -613,6 +614,12 @@
   note: → vrassen (after noun)
   pages:
   - anor
+- sindarin: brethil
+  english: silver birch
+  tag: A
+  note: S.; plural unattested
+  pages:
+  - brethil
 - sindarin: brôg
   english: bear
   tag: A
@@ -862,8 +869,9 @@
 - sindarin: celeb
   english: silver
   tag: A
-  note: a + soft → a geleb
+  note: after a noun → geleb
   pages:
+  - brethil
   - celeb
   - malt
   - pant
@@ -895,6 +903,7 @@
   - cell
   - curie
   - darwin
+  - elchith
   - galileo
   - gil
   - hen
@@ -1162,6 +1171,7 @@
   - doll
   - finnel
   - hen
+  - iaeth
   - rhond
   - ri
 - sindarin: dôr
@@ -1373,6 +1383,7 @@
   pages:
   - anor
   - dath-vorn
+  - elchith
   - ilu
   - tirgaud
 - sindarin: emel
@@ -1444,9 +1455,10 @@
 - sindarin: erui
   english: single, alone
   tag: A
-  note: ''
+  note: 'after a noun: vowel unchanged'
   pages:
   - amar
+  - elchith
   - gil
   - odog-naid
 - sindarin: erynor
@@ -1714,6 +1726,7 @@
   note: after a noun → 'ala
   pages:
   - aeglir
+  - brethil
   - celeth
   - cuil
   - darwin
@@ -1725,8 +1738,9 @@
 - sindarin: galadh
   english: tree
   tag: A
-  note: na + soft → na 'aladh
+  note: 'predicate: no mutation'
   pages:
+  - brethil
   - buddha
   - cordof
   - galadh
@@ -1817,6 +1831,7 @@
   note: '[ñ-]: i ñil ''the star'''
   pages:
   - anor
+  - elchith
   - gil
 - sindarin: gil finnel
   english: comet (lit. 'hair-star')
@@ -2032,6 +2047,7 @@
   - glim
   - gwelu
   - gwimmaf
+  - iaeth
   - menel
   - orod
 - sindarin: gwil-
@@ -2065,8 +2081,9 @@
 - sindarin: haer
   english: far, remote
   tag: A
-  note: 'predicate: no mutation'
+  note: after a noun → chaer
   pages:
+  - elchith
   - enedh-amar
   - gil
   - ilu
@@ -2217,8 +2234,9 @@
 - sindarin: hîth
   english: mist, fog
   tag: A
-  note: ''
+  note: 'here: gas'
   pages:
+  - elchith
   - hith
 - sindarin: hortha-
   english: to drive, urge on
@@ -2261,6 +2279,12 @@
   pages:
   - hwand
   - penicillin
+- sindarin: iaeth
+  english: neck
+  tag: E
+  note: N.; Eldamo NS recommendation (joining head and body)
+  pages:
+  - iaeth
 - sindarin: iâf
   english: fruit
   tag: N
@@ -2342,6 +2366,7 @@
   tag: N
   note: Paul Strack
   pages:
+  - elchith
   - ilu
 - sindarin: imbe
   english: between
@@ -2351,6 +2376,7 @@
   - aduial
   - atlantic
   - gwath
+  - iaeth
   - indian-ocean
   - iraq
   - korea
@@ -2591,6 +2617,7 @@
   tag: A
   note: pl. lais
   pages:
+  - brethil
   - calen
   - galadh
   - lass
@@ -3084,6 +3111,7 @@
   tag: A
   note: → vín (soft, after noun)
   pages:
+  - elchith
   - ilu
 - sindarin: minui
   english: first
@@ -3145,6 +3173,7 @@
   note: after a noun → vîw
   pages:
   - arctic-ocean
+  - brethil
   - fanui
   - half
   - laboth
@@ -3673,6 +3702,7 @@
   pages:
   - amon
   - baran
+  - brethil
   - calen
   - caran
   - cervantes
@@ -3935,6 +3965,7 @@
   - cell
   - flad
   - hun
+  - iaeth
   - rhond
   - sereg
 - sindarin: rî
@@ -4062,6 +4093,7 @@
   - ang
   - flad
   - hun
+  - iaeth
   - sereg
 - sindarin: sigil
   english: dagger, knife
@@ -4126,6 +4158,7 @@
   - danube
   - ganges
   - hungary
+  - iaeth
   - mississippi
   - nen
   - paris
@@ -4226,8 +4259,9 @@
 - sindarin: taur
   english: forest
   tag: A
-  note: a + soft → a daur
+  note: 'predicate: no mutation'
   pages:
+  - brethil
   - draug
   - finland
   - galadh

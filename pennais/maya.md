@@ -25,7 +25,7 @@ Edain Maya agorer geraid velig o gond: Tikal, Chichen Itza.
 
 ## Gwanod
 
-Edain Maya istar lad. Edain Maya nediar mi taphaen.
+Edain Maya istar lad. Edain Maya nediar mi daphaen.
 
 ## Lû
 

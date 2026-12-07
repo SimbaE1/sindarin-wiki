@@ -27,7 +27,7 @@ words:
 
 ## Elchith
 
-Anor gil erui mi elchith veleg. Mi elchith vín, laew meneg meneg meneg gîl. Mi Ilu, laew elchith.
+Anor gil erui mi elchith veleg. Mi elchith vín, laew meneg meneg meneg gîl. Mi Ilu, laew [elchith](../elchith/).
 
 ## Calad o Giliath Chaer
 
@@ -43,7 +43,7 @@ Ilu dae iaur: os 13 800 000 000 în. Mi lû vinui, Ilu mîw a dhae vorn. Hí, Il
 **The universe** is all things: Earth, the Sun, the Moon, the planets, the stars and all that is there.
 
 ### Galaxies
-The Sun is a single star in a great star-cloud (galaxy). In our galaxy there are many thousand thousand thousand stars. In the universe there are many galaxies.
+The Sun is a single star in a great star-cloud (galaxy). In our galaxy there are many thousand thousand thousand stars. In the universe there are many [galaxies](../elchith/).
 
 ### Light from far stars
 Light runs very fast. But the universe is very great: light from far stars comes to Earth after many years. When we see a far star, we see old light.

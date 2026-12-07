@@ -133,6 +133,9 @@ for f in files:
         # ab means 'after' (time), never 'by/near': ab + a place name is suspect (ab Cairo, ab Gaear).
         for m in re.finditer(r"\b[Aa]b \[?[A-Z'][\wâêîôûŷ']*", line):
             print(f"{f}\tab-place\t{m.group(0)} (ab = 'after', not 'by')")
+        # mi/na/trî/or/pen soften p/t/c: an unmutated lowercase p/t/c word after them is an error (mi parf → mi barf).
+        for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en) \[?([ptc](?!h)[a-zâêîôûŷ']+)", line):
+            print(f"{f}\tprep-ptc\t{m.group(0)} (soft: p→b, t→d, c→g)")
         # felf is the NS coinage 'feeling'; 'wave(s)' is singular falf (plural unattested).
         for m in re.finditer(r"\b[Ff]elf\b", line):
             print(f"{f}\tfelf\t{m.group(0)} (use falf: felf means 'feeling')")
