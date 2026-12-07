@@ -16,6 +16,7 @@ words:
   - [lass, leaf, A, "pl. lais"]
   - [iavas, autumn, A, ""]
   - [egor, or, A, ""]
+  - [glî, "honey; nectar", A, "subject: no mutation"]
 ---
 
 **Malen** (yellow): [crui](../crui/).
@@ -28,6 +29,10 @@ words:
 
 Mi [iavas](../iavas/), [lass](../lass/) malen egor caran.
 
+## Glî
+
+[Glî](../gli/) malen.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +43,7 @@ Mi [iavas](../iavas/), [lass](../lass/) malen egor caran.
 
 ### Autumn
 In [autumn](../iavas/), a [leaf](../lass/) is yellow or red.
+
+### Honey
+[Honey](../gli/) is yellow.
 </details>

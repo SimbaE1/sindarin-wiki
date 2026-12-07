@@ -80,6 +80,7 @@
   - aztec
   - finland
   - hal
+  - israel
   - sir
   - sommor
   - switzerland
@@ -864,6 +865,7 @@
   note: → i gef
   pages:
   - amar
+  - baran
   - cef
   - egypt
   - galadh
@@ -1900,6 +1902,7 @@
   - gli
   - glist
   - loth
+  - malen
   - niw
 - sindarin: glim
   english: voice
@@ -2260,6 +2263,7 @@
   pages:
   - elchith
   - hith
+  - mith
 - sindarin: hortha-
   english: to drive, urge on
   tag: A
@@ -2542,8 +2546,9 @@
 - sindarin: laer
   english: summer
   tag: A
-  note: ''
+  note: 'mi + soft: l unchanged'
   pages:
+  - calen
   - hammad
   - in
   - laer
@@ -2571,6 +2576,7 @@
   - argentina
   - austria
   - brazil
+  - cairo
   - canada
   - cervantes
   - chile
@@ -4172,6 +4178,7 @@
   - bas
   - gaearon
   - gandhi
+  - israel
   - nir
   - sing
 - sindarin: sîr
@@ -4320,6 +4327,7 @@
   note: 'predicate: no mutation'
   pages:
   - brethil
+  - calen
   - draug
   - finland
   - galadh

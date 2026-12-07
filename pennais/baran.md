@@ -16,6 +16,7 @@ words:
   - [tawar, "wood (material)", A, ""]
   - [duin, (great) river, A, ""]
   - [parf, book, A, "mi + soft → mi barf"]
+  - [cef, "soil, earth", A, "subject: no mutation"]
 ---
 
 **Baran** (brown): [crui](../crui/).
@@ -28,6 +29,10 @@ words:
 
 Mi barf Tolkien, *Baranduin*: [duin](../sir/) varan.
 
+## Cef
+
+[Cef](../cef/) baran.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +43,7 @@ A [bear](../brog/) is brown. Wood is brown.
 
 ### Baranduin
 In Tolkien's book, *Baranduin* (the Brandywine): a brown [river](../sir/).
+
+### Soil
+[Soil](../cef/) is brown.
 </details>

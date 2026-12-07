@@ -15,6 +15,8 @@ words:
   - [caras, city, A, "predicate: no mutation"]
   - [iaur, "old, ancient", A, "after a singular noun; plural unattested"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
+  - [ael, "lake, pool", A, "predicate: no mutation"]
+  - [sing, salt, E, "o: no mutation"]
 ---
 
 **Israel**: dôr mi Asia.
@@ -27,6 +29,10 @@ Jerusalem: [caras](../caras/) iaur mi Israel.
 
 Lam Israel: Hebrew.
 
+## Dead Sea
+
+Mi Israel, *Dead Sea*: [ael](../ael/) o [sing](../sing/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +43,7 @@ Jerusalem: an ancient [city](../caras/) in Israel.
 
 ### Language
 The language of Israel: Hebrew.
+
+### Dead Sea
+In Israel, the *Dead Sea*: a [lake](../ael/) of [salt](../sing/).
 </details>

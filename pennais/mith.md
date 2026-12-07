@@ -15,6 +15,7 @@ words:
   - [fanui, cloud, A, ""]
   - [lond, "harbour, haven", A, "pl. lynd"]
   - [parf, book, A, "mi + soft → mi barf"]
+  - [hîth, "mist, fog", A, "subject: no mutation"]
 ---
 
 **Mith** (grey): [crui](../crui/).
@@ -27,6 +28,10 @@ words:
 
 Mi barf Tolkien, *Mithlond*: [lond](../lond/) vith.
 
+## Hîth
+
+[Hîth](../hith/) mith.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +42,7 @@ A [cloud](../fanui/) is grey or white.
 
 ### Mithlond
 In Tolkien's book, *Mithlond* (the Grey Havens): a grey [haven](../lond/).
+
+### Mist
+[Mist](../hith/) is grey.
 </details>

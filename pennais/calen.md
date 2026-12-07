@@ -15,6 +15,8 @@ words:
   - [lass, leaf, A, "pl. lais"]
   - [dôr, land, A, "[nd-]; after a noun → nôr"]
   - [parf, book, A, "mi + soft → mi barf"]
+  - [laer, summer, A, "mi + soft: l unchanged"]
+  - [taur, forest, A, "subject: no mutation"]
 ---
 
 **Calen** (green): [crui](../crui/).
@@ -27,6 +29,10 @@ words:
 
 Mi barf Tolkien, *Calenardhon*: dôr galen.
 
+## Laer
+
+Mi [laer](../laer/), [taur](../taur/) calen.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +43,7 @@ Mi barf Tolkien, *Calenardhon*: dôr galen.
 
 ### Calenardhon
 In Tolkien's book, *Calenardhon*: a green land.
+
+### Summer
+In [summer](../laer/), the [forest](../taur/) is green.
 </details>
