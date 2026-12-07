@@ -357,6 +357,7 @@
   - aran
   - ardh-mongol
   - mali
+  - mediterranean
   - persia
 - sindarin: asg
   english: bone
@@ -628,6 +629,7 @@
   - gaearon
   - gwimmaf
   - magellan
+  - mediterranean
   - odog-naid
   - phoenicia
   - portugal
@@ -712,6 +714,7 @@
   - cuil
   - galas
   - glist
+  - mediterranean
   - mirybin
   - new-zealand
   - norn
@@ -1153,6 +1156,7 @@
   - italy
   - kenya
   - korea
+  - mediterranean
   - mexico
   - mongolia
   - morocco
@@ -1600,6 +1604,7 @@
   - gaearon
   - gandhi
   - iceland
+  - mediterranean
   - mississippi
   - nen
   - norway
@@ -2274,6 +2279,7 @@
   - gwath
   - iraq
   - korea
+  - mediterranean
   - mesopotamia
   - mongolia
   - tinnu
@@ -3035,6 +3041,7 @@
   note: Paul Strack
   pages:
   - herw
+  - mediterranean
   - mirybin
 - sindarin: mith
   english: grey
@@ -4441,6 +4448,7 @@
   - iceland
   - indonesia
   - ireland
+  - mediterranean
   - napoleon
   - naurorod
   - new-zealand

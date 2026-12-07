@@ -27,6 +27,10 @@ Edain Phoenicia agorer dîw. Ab dîw Phoenicia, tîw [Greece](../greece/) a dîw
 
 [Cîr](../cair/) Phoenicia reniar trî 'aear.
 
+## Gaear
+
+Edain Phoenicia reniar or [Gaear Mediterranean](../mediterranean/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +41,7 @@ The people of Phoenicia made letters (an alphabet). After the letters of Phoenic
 
 ### Ships
 The [ships](../cair/) of Phoenicia sail across the sea.
+
+### The sea
+The people of Phoenicia sail over the [Mediterranean Sea](../mediterranean/).
 </details>

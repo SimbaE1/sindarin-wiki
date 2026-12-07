@@ -34,6 +34,10 @@ Sîr 'ala o laew celith. Duin: sîr veleg. Nil duin dae and. Amazonas duin dae v
 
 O lû anann, Edain gerir mair a geraid na hîr. Sîr anna nen, hail a râd.
 
+## Sîr Velig
+
+Mi Europe: [Danube](../danube/), [Rhine](../rhine/), [Volga](../volga/), [Thames](../thames/). Mi Asia: [Ganges](../ganges/), [Yangtze](../yangtze/). Mi America Forod: [Mississippi](../mississippi/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -44,4 +48,7 @@ A river grows from many streams. *Duin*: a great river. The Nile is a very long 
 
 ### Rivers and people
 For a long time, people have made houses and cities by rivers. A river gives water, fish and a road.
+
+### Great rivers
+In Europe: the [Danube](../danube/), [Rhine](../rhine/), [Volga](../volga/), [Thames](../thames/). In Asia: the [Ganges](../ganges/), [Yangtze](../yangtze/). In North America: the [Mississippi](../mississippi/).
 </details>
