@@ -156,6 +156,7 @@
   pages:
   - amar
   - anor
+  - copernicus
 - sindarin: ammen
   english: to us, for us
   tag: A
@@ -291,6 +292,7 @@
   note: ''
   pages:
   - anor
+  - copernicus
 - sindarin: Anordhû
   english: solar eclipse (lit. 'sun-night')
   tag: C
@@ -459,6 +461,7 @@
   - nepal
   - nigeria
   - peru
+  - poland
   - portugal
   - sweden
   - torchal
@@ -705,6 +708,7 @@
   - nigeria
   - persia
   - peru
+  - poland
   - pompeii
   - portugal
   - sir
@@ -1070,6 +1074,7 @@
   - nigeria
   - norway
   - peru
+  - poland
   - portugal
   - reniad-aewin
   - ross
@@ -1227,6 +1232,7 @@
   pages:
   - amar
   - atom
+  - copernicus
   - dath-vorn
   - enedh-amar
   - lungthaes
@@ -2082,6 +2088,7 @@
   - amar
   - annabon-iaur
   - cair
+  - copernicus
   - darwin
   - grand-canyon
   - italy
@@ -2227,6 +2234,7 @@
   - aristotle
   - buddha
   - confucius
+  - copernicus
   - craban
   - curie
   - darwin
@@ -2301,6 +2309,7 @@
   - nigeria
   - norway
   - peru
+  - poland
   - portugal
   - rhond
   - sweden
@@ -3258,6 +3267,7 @@
   pages:
   - anor
   - aristotle
+  - copernicus
   - hippocrates
   - magellan
   - reniad
@@ -3348,6 +3358,7 @@
   - caran
   - china
   - confucius
+  - copernicus
   - darwin
   - einstein
   - imlad
@@ -3525,6 +3536,7 @@
   - caesar
   - carthage
   - columbus
+  - copernicus
   - darwin
   - dyr
   - einstein
@@ -3862,6 +3874,7 @@
   - aristotle
   - babylon
   - beethoven
+  - copernicus
   - darwin
   - einstein
   - hippocrates
