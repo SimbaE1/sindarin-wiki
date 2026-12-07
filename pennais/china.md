@@ -36,6 +36,10 @@ Edain China agorer ram dae and: os 21 000 km.
 
 [Suithlas](../suithlas/) (tea) o China.
 
+## Yangtze
+
+[Yangtze](../yangtze/): duin dae veleg mi China.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -52,4 +56,7 @@ The people of China made a very long wall: about 21,000 km.
 
 ### Tea
 [Tea](../suithlas/) is from China.
+
+### Yangtze
+The [Yangtze](../yangtze/): a very great river in China.
 </details>

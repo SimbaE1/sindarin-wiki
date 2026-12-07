@@ -485,6 +485,7 @@
   - iraq
   - ireland
   - kenya
+  - mississippi
   - morocco
   - naur-anor
   - nepal
@@ -504,6 +505,8 @@
   - torchal
   - ukraine
   - vietnam
+  - volga
+  - yangtze
 - sindarin: beria-
   english: to protect
   tag: A
@@ -760,6 +763,7 @@
   - israel
   - italy
   - kenya
+  - mississippi
   - morocco
   - naurorod
   - nepal
@@ -784,6 +788,8 @@
   - turkey
   - ukraine
   - vietnam
+  - volga
+  - yangtze
 - sindarin: cared
   english: making
   tag: A
@@ -1020,9 +1026,10 @@
 - sindarin: dae
   english: very
   tag: E
-  note: ''
+  note: before an adjective; no mutation here
   pages:
   - amar
+  - yangtze
 - sindarin: dag-
   english: to slay
   tag: A
@@ -1223,9 +1230,12 @@
   - baran
   - danube
   - ganges
+  - mississippi
   - nil
   - rhine
   - sir
+  - volga
+  - yangtze
 - sindarin: dúlin
   english: nightingale
   tag: A
@@ -1590,12 +1600,15 @@
   - gaearon
   - gandhi
   - iceland
+  - mississippi
   - nen
   - norway
   - rhine
   - romania
   - thames
   - vietnam
+  - volga
+  - yangtze
 - sindarin: gaearon
   english: ocean, great sea
   tag: A
@@ -2034,11 +2047,13 @@
   - antarctica
   - australia
   - loss
+  - mississippi
   - morocco
   - reniad-aewin
   - rhyn
   - south-africa
   - vietnam
+  - volga
 - sindarin: harna-
   english: to wound
   tag: A
@@ -2963,6 +2978,9 @@
   - danube
   - gwanod
   - lu-heleg
+  - mississippi
+  - volga
+  - yangtze
 - sindarin: mîdh
   english: dew
   tag: A
@@ -4000,11 +4018,14 @@
   - danube
   - ganges
   - hungary
+  - mississippi
   - nen
   - rhine
   - romania
   - sir
   - thames
+  - volga
+  - yangtze
 - sindarin: sog-
   english: to drink
   tag: E

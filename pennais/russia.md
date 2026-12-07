@@ -28,6 +28,10 @@ Mi forod Russia, Siberia. Mi [rhîw](../rhiw/), Siberia: dae ring.
 
 Mi Siberia, [loss](../loss/) a [cheleg](../loss/).
 
+## Volga
+
+[Volga](../volga/): duin veleg mi Russia.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +42,7 @@ In the north of Russia, Siberia. In [winter](../rhiw/), Siberia: very cold.
 
 ### Snow
 In Siberia, [snow](../loss/) and [ice](../loss/).
+
+### Volga
+The [Volga](../volga/): a great river in Russia.
 </details>
