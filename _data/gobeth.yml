@@ -330,10 +330,11 @@
 - sindarin: Anor
   english: the Sun
   tag: A
-  note: ''
+  note: 'o: no mutation'
   pages:
   - anor
   - copernicus
+  - forchalad
   - gwaew
   - in
 - sindarin: Anordhû
@@ -736,6 +737,7 @@
   - calar
   - curie
   - einstein
+  - forchalad
   - naur
 - sindarin: calar
   english: lamp
@@ -754,6 +756,7 @@
   - calen
   - crui
   - ereg
+  - forchalad
   - glae
   - ireland
   - lass
@@ -823,6 +826,7 @@
   - australia
   - caran
   - crui
+  - forchalad
   - lass
   - loth
   - menel
@@ -992,6 +996,7 @@
   - curie
   - darwin
   - elchith
+  - forchalad
   - galileo
   - gil
   - hen
@@ -1740,6 +1745,12 @@
   note: S. (Eldamo); f unchanged by soft mutation
   pages:
   - flad
+- sindarin: Forchalad
+  english: aurora, (lit.) northern radiance
+  tag: N
+  note: Röandil & Gilruin; f unchanged by soft mutation
+  pages:
+  - forchalad
 - sindarin: forod
   english: north
   tag: A
@@ -2274,6 +2285,7 @@
   - andes
   - antarctica
   - australia
+  - forchalad
   - loss
   - mississippi
   - morocco
@@ -2284,6 +2296,12 @@
   - southern-ocean
   - vietnam
   - volga
+- sindarin: Harchalad
+  english: aurora, (lit.) southern radiance
+  tag: N
+  note: Röandil & Gilruin
+  pages:
+  - forchalad
 - sindarin: harna-
   english: to wound
   tag: A
@@ -3294,8 +3312,9 @@
 - sindarin: menel
   english: sky
   tag: A
-  note: object → venel
+  note: mi + soft → mi venel
   pages:
+  - forchalad
   - lin
   - menel
   - nen
@@ -4254,6 +4273,7 @@
   - arctic-ocean
   - ereg
   - finland
+  - forchalad
   - in
   - lui-in
   - moscow
@@ -4978,6 +4998,7 @@
   - falas
   - falf-veleg
   - fend
+  - forchalad
   - forodwaith
   - ganges
   - gobem
