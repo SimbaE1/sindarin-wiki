@@ -84,6 +84,7 @@
   - finland
   - hal
   - israel
+  - scotland
   - sir
   - sommor
   - switzerland
@@ -251,6 +252,7 @@
   - ram-china
   - ram
   - rhiw
+  - scotland
   - sir
   - south-america
   - vietnam
@@ -803,6 +805,7 @@
   - babylon
   - bar
   - beijing
+  - belgium
   - brazil
   - cairo
   - canada
@@ -846,6 +849,7 @@
   - portugal
   - romania
   - saudi-arabia
+  - scotland
   - sir
   - spain
   - sparta
@@ -1216,6 +1220,7 @@
   - australia
   - austria
   - bas
+  - belgium
   - brazil
   - cabor
   - calen
@@ -1266,6 +1271,7 @@
   - russia
   - sahara
   - saudi-arabia
+  - scotland
   - south-africa
   - south-america
   - spain
@@ -2425,6 +2431,7 @@
   pages:
   - aduial
   - atlantic
+  - belgium
   - gwath
   - iaeth
   - indian-ocean
@@ -2605,6 +2612,7 @@
   pages:
   - argentina
   - austria
+  - belgium
   - brazil
   - cairo
   - canada
@@ -2648,6 +2656,7 @@
   - rhond
   - romania
   - saudi-arabia
+  - scotland
   - south-africa
   - sweden
   - switzerland
@@ -3686,6 +3695,7 @@
   - nepal
   - orod
   - peru
+  - scotland
   - switzerland
 - sindarin: orod heleg
   english: iceberg (lit. 'mountain of ice')
@@ -4717,6 +4727,7 @@
   - pacific
   - philippines
   - rapa-nui
+  - scotland
   - tol
 - sindarin: tol-
   english: to come
