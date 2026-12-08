@@ -32,7 +32,7 @@ Loch Ness: [ael](../ael/) and mi Scotland.
 
 ## Edinburgh
 
-[Caras](../caras/) mi Scotland: Edinburgh.
+[Caras](../caras/) mi Scotland: [Edinburgh](../edinburgh/).
 
 ## Lam
 
@@ -50,7 +50,7 @@ In Scotland, many [mountains](../orod/).
 Loch Ness: a long [lake](../ael/) in Scotland.
 
 ### Edinburgh
-A [city](../caras/) in Scotland: Edinburgh.
+A [city](../caras/) in Scotland: [Edinburgh](../edinburgh/).
 
 ### Language
 The language of Scotland: English and Gaelic.

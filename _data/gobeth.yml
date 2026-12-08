@@ -363,6 +363,7 @@
   - france
   - greece
   - korea
+  - kyoto
   - mongolia
   - napoleon
   - orod
@@ -500,6 +501,7 @@
   pages:
   - africa
   - alaf
+  - amsterdam
   - argentina
   - asia
   - athens
@@ -526,7 +528,9 @@
   - iraq
   - ireland
   - kenya
+  - lisbon
   - london
+  - madrid
   - mississippi
   - morocco
   - moscow
@@ -817,6 +821,7 @@
   note: object → garas
   pages:
   - alexander
+  - amsterdam
   - annon
   - argentina
   - athens
@@ -840,6 +845,7 @@
   - denmark
   - dublin
   - edain
+  - edinburgh
   - england
   - ethiopia
   - france
@@ -853,7 +859,10 @@
   - israel
   - italy
   - kenya
+  - kyoto
+  - lisbon
   - london
+  - madrid
   - mississippi
   - morocco
   - moscow
@@ -2433,9 +2442,11 @@
   - copernicus
   - czechia
   - darwin
+  - edinburgh
   - grand-canyon
   - israel
   - italy
+  - kyoto
   - mexico
   - pakistan
   - turkey
@@ -2678,6 +2689,7 @@
   tag: A
   note: 'predicate: no mutation'
   pages:
+  - amsterdam
   - argentina
   - austria
   - belgium
@@ -2693,6 +2705,7 @@
   - dante
   - denmark
   - dublin
+  - edinburgh
   - england
   - ethiopia
   - finland
@@ -2709,8 +2722,11 @@
   - israel
   - italy
   - kenya
+  - kyoto
   - lam
   - lind
+  - lisbon
+  - madrid
   - mongolia
   - morocco
   - moscow
@@ -3553,8 +3569,9 @@
 - sindarin: nen
   english: water
   tag: A
-  note: 'a + soft: n unchanged'
+  note: 'o: no mutation'
   pages:
+  - amsterdam
   - him
   - morn
   - mornechui
@@ -3795,6 +3812,7 @@
   - argentina
   - asia
   - carthage
+  - edinburgh
   - fuji
   - galileo
   - imlad
@@ -4152,6 +4170,7 @@
   - in
   - indian-ocean
   - kepler
+  - lisbon
   - magellan
   - marco-polo
   - naeag
@@ -4385,6 +4404,7 @@
   - ianu
   - imlad
   - iraq
+  - lisbon
   - lunt
   - nen
   - nigeria

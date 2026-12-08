@@ -25,7 +25,7 @@ words:
 
 ## Lisbon
 
-[Caras](../caras/) veleg mi Portugal: Lisbon.
+[Caras](../caras/) veleg mi Portugal: [Lisbon](../lisbon/).
 
 ## Cîr
 
@@ -41,7 +41,7 @@ Lam Portugal: Portuguese. Mi Brazil, Portuguese.
 **Portugal**: a land in the west of Europe. Around Portugal: [Spain](../spain/) and the Atlantic [Ocean](../gaearon/).
 
 ### Lisbon
-A great [city](../caras/) in Portugal: Lisbon.
+A great [city](../caras/) in Portugal: [Lisbon](../lisbon/).
 
 ### Ships
 In 1498, Vasco da Gama sailed by (through) [ship](../cair/) over the [ocean](../indian-ocean/) to India. In 1500, Pedro Cabral sailed to [Brazil](../brazil/).

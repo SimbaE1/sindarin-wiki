@@ -21,7 +21,7 @@ words:
 
 ## Madrid
 
-Caras veleg: Madrid. Lam Spain: Spanish.
+Caras veleg: [Madrid](../madrid/). Lam Spain: Spanish.
 
 ## Columbus a Magellan
 
@@ -33,7 +33,7 @@ O Spain, [Columbus](../columbus/) (1492) a [Magellan](../magellan/) (1519) renia
 **Spain**: a land in Europe.
 
 ### Madrid
-The great city: Madrid. The language of Spain: Spanish.
+The great city: [Madrid](../madrid/). The language of Spain: Spanish.
 
 ### Columbus and Magellan
 From Spain, [Columbus](../columbus/) (1492) and [Magellan](../magellan/) (1519) sail across the [sea](../gaearon/).

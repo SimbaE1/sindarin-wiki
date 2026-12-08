@@ -34,7 +34,7 @@ Japan: dôr [dorrinc](../dorrinc/).
 
 ## Tokyo
 
-[Tokyo](../tokyo/): caras dae veleg mi Japan.
+[Tokyo](../tokyo/): caras dae veleg mi Japan. [Kyoto](../kyoto/): caras iaur.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -51,5 +51,5 @@ In the Japanese language, the name of the land: *Nihon*, "the land where the Sun
 Japan: a land of [earthquakes](../dorrinc/).
 
 ### Tokyo
-[Tokyo](../tokyo/): a very great city in Japan.
+[Tokyo](../tokyo/): a very great city in Japan. [Kyoto](../kyoto/): an old city.
 </details>

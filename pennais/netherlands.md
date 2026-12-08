@@ -23,7 +23,7 @@ words:
 
 ## Amsterdam
 
-[Caras](../caras/) veleg mi Netherlands: Amsterdam. Amsterdam: caras o [nen](../nen/).
+[Caras](../caras/) veleg mi Netherlands: [Amsterdam](../amsterdam/). Amsterdam: caras o [nen](../nen/).
 
 ## Lyth
 
@@ -47,7 +47,7 @@ Lam Netherlands: Dutch.
 **The Netherlands**: a land in Europe.
 
 ### Amsterdam
-A great [city](../caras/) in the Netherlands: Amsterdam. Amsterdam: a city of [water](../nen/) (canals).
+A great [city](../caras/) in the Netherlands: [Amsterdam](../amsterdam/). Amsterdam: a city of [water](../nen/) (canals).
 
 ### Flowers
 In the Netherlands, many [flowers](../loth/): the *tulip*.
