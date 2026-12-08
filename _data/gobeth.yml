@@ -86,6 +86,7 @@
   - finland
   - hal
   - israel
+  - jordan
   - mexico-city
   - scotland
   - sir
@@ -539,6 +540,7 @@
   - iraq
   - ireland
   - istanbul
+  - kazakhstan
   - kenya
   - lisbon
   - london
@@ -850,6 +852,7 @@
   - austria
   - babylon
   - bangkok
+  - bangladesh
   - bar
   - beijing
   - belgium
@@ -879,6 +882,7 @@
   - ethiopia
   - france
   - gaes
+  - georgia
   - germany
   - hungary
   - indonesia
@@ -890,6 +894,8 @@
   - italy
   - jamaica
   - jerusalem
+  - jordan
+  - kazakhstan
   - kenya
   - kyoto
   - lisbon
@@ -921,6 +927,7 @@
   - sir
   - spain
   - sparta
+  - sri-lanka
   - sweden
   - sydney
   - tan
@@ -932,6 +939,7 @@
   - turkey
   - ukraine
   - united-states
+  - uruguay
   - venice
   - vienna
   - vietnam
@@ -1301,6 +1309,7 @@
   - asia
   - australia
   - austria
+  - bangladesh
   - bas
   - belgium
   - bolivia
@@ -1324,6 +1333,7 @@
   - europe
   - finland
   - france
+  - georgia
   - germany
   - hungary
   - indonesia
@@ -1332,6 +1342,8 @@
   - ireland
   - israel
   - italy
+  - jordan
+  - kazakhstan
   - kenya
   - korea
   - mediterranean
@@ -1367,6 +1379,7 @@
   - turkey
   - ukraine
   - united-states
+  - uruguay
   - vietnam
   - wales
 - sindarin: doron
@@ -1815,6 +1828,7 @@
   note: na + soft → na 'aear
   pages:
   - amazonas
+  - bangladesh
   - brass
   - bulgaria
   - columbus
@@ -1856,6 +1870,7 @@
   - rapa-nui
   - rio
   - southern-ocean
+  - sri-lanka
 - sindarin: gaes
   english: steel
   tag: E
@@ -2098,6 +2113,7 @@
   - gond
   - grand-canyon
   - ithil
+  - jordan
   - lu-gond
   - michelangelo
   - naeag
@@ -2511,6 +2527,7 @@
   - israel
   - italy
   - jerusalem
+  - jordan
   - kyoto
   - mexico-city
   - mexico
@@ -2556,6 +2573,7 @@
   pages:
   - elchith
   - ilu
+  - kazakhstan
 - sindarin: imbe
   english: between
   tag: A
@@ -2564,11 +2582,13 @@
   - aduial
   - atlantic
   - belgium
+  - georgia
   - gwath
   - iaeth
   - indian-ocean
   - iraq
   - istanbul
+  - jordan
   - korea
   - mediterranean
   - mesopotamia
@@ -2576,6 +2596,7 @@
   - north-america
   - pacific
   - tinnu
+  - uruguay
 - sindarin: imlad
   english: deep valley
   tag: A
@@ -2762,6 +2783,7 @@
   - argentina
   - austria
   - bangkok
+  - bangladesh
   - belgium
   - berlin
   - bolivia
@@ -2787,6 +2809,7 @@
   - finland
   - france
   - gandhi
+  - georgia
   - glim
   - gobem
   - hungary
@@ -2800,6 +2823,8 @@
   - italy
   - jamaica
   - jerusalem
+  - jordan
+  - kazakhstan
   - kenya
   - kyoto
   - lam
@@ -2827,6 +2852,7 @@
   - scotland
   - seoul
   - south-africa
+  - sri-lanka
   - sweden
   - switzerland
   - tanzania
@@ -2835,6 +2861,7 @@
   - toronto
   - ukraine
   - united-states
+  - uruguay
   - vienna
   - vietnam
   - wales
@@ -3910,6 +3937,7 @@
   - edinburgh
   - fuji
   - galileo
+  - georgia
   - imlad
   - inca
   - naeag
@@ -4267,6 +4295,7 @@
   - homer
   - in
   - indian-ocean
+  - kazakhstan
   - kepler
   - lisbon
   - magellan
@@ -4485,6 +4514,7 @@
   - gaearon
   - gandhi
   - israel
+  - jordan
   - nir
   - sing
 - sindarin: sîr
@@ -4530,7 +4560,7 @@
   note: → hiria (after subject)
   pages:
   - agladvalt
-  - bulgaria
+  - bangladesh
   - cairo
   - danube
   - ganges
@@ -5013,6 +5043,7 @@
   - philippines
   - rapa-nui
   - scotland
+  - sri-lanka
   - tol
   - wales
 - sindarin: tol-
