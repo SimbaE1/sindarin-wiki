@@ -36,7 +36,7 @@ Hîn 'eliar lam o adar ah emel.
 
 ## Lam Edhellen
 
-J.R.R. Tolkien agor Sindarin a Quenya. Hí, laew Edain bedir a deithar Sindarin Gîw.
+J.R.R. [Tolkien](../tolkien/) agor Sindarin a Quenya. Hí, laew Edain bedir a deithar Sindarin Gîw.
 
 ## Lem Velig
 
@@ -58,7 +58,7 @@ Grammar: the rules of a language. In Sindarin, the first letter of a word turns:
 Children learn language from father and mother.
 
 ### The Elvish language
-J.R.R. Tolkien made Sindarin and Quenya. Now many people speak and write Neo-Sindarin.
+J.R.R. [Tolkien](../tolkien/) made Sindarin and Quenya. Now many people speak and write Neo-Sindarin.
 
 ### Great languages
 The language that many people speak: Mandarin. Other great languages: English, Hindi, Spanish.

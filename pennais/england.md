@@ -32,6 +32,10 @@ Mi England, [Shakespeare](../shakespeare/), [Newton](../newton/) a [Darwin](../d
 
 [Lû Goed](../lu-goed/): minui mi England.
 
+## Tol Britain
+
+Mi [dol](../tol/) Britain: England, [Scotland](../scotland/) a [Wales](../wales/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +49,7 @@ In England, [Shakespeare](../shakespeare/), [Newton](../newton/) and [Darwin](..
 
 ### The Industrial Revolution
 The [Industrial Revolution](../lu-goed/): first in England.
+
+### The island of Britain
+On the [island](../tol/) of Britain: England, [Scotland](../scotland/) and [Wales](../wales/).
 </details>

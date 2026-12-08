@@ -37,6 +37,10 @@ O Netherlands, Rembrandt a Van Gogh.
 
 Lam Netherlands: Dutch.
 
+## Belgium
+
+[Belgium](../belgium/) a Netherlands: dŷr mi Europe.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -53,4 +57,7 @@ From the Netherlands, Rembrandt and Van Gogh.
 
 ### Language
 The language of the Netherlands: Dutch.
+
+### Belgium
+[Belgium](../belgium/) and the Netherlands: lands in Europe.
 </details>

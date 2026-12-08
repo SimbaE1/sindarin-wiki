@@ -22,6 +22,7 @@
   - edain
   - euclid
   - kepler
+  - tolkien
 - sindarin: adar
   english: father
   tag: A
@@ -777,6 +778,7 @@
   - norn
   - rad-nen
   - teithad
+  - tolkien
 - sindarin: caran
   english: red
   tag: A
@@ -865,6 +867,7 @@
   - venice
   - vietnam
   - volga
+  - wales
   - yangtze
 - sindarin: cared
   english: making
@@ -945,7 +948,9 @@
   - pythagoras
   - remmirath
   - tirgaud
+  - tolkien
   - uranus
+  - wales
 - sindarin: cenedril
   english: mirror; screen
   tag: C
@@ -1282,6 +1287,7 @@
   - ukraine
   - united-states
   - vietnam
+  - wales
 - sindarin: doron
   english: oak
   tag: A
@@ -2557,6 +2563,7 @@
   - pythagoras
   - socrates
   - tesla
+  - tolkien
 - sindarin: ithil
   english: moon; month
   tag: A
@@ -2661,9 +2668,11 @@
   - sweden
   - switzerland
   - thailand
+  - tolkien
   - ukraine
   - united-states
   - vietnam
+  - wales
 - sindarin: lam gonodoed
   english: programming language (lit. 'tongue of computers')
   tag: C
@@ -3697,6 +3706,7 @@
   - peru
   - scotland
   - switzerland
+  - wales
 - sindarin: orod heleg
   english: iceberg (lit. 'mountain of ice')
   tag: C
@@ -3832,6 +3842,7 @@
   - socrates
   - teithad
   - teithgaud
+  - tolkien
 - sindarin: partham
   english: library
   tag: N
@@ -4441,6 +4452,7 @@
   - shakespeare
   - socrates
   - teithgaud
+  - tolkien
   - troy
 - sindarin: teithad
   english: writing
@@ -4729,6 +4741,7 @@
   - rapa-nui
   - scotland
   - tol
+  - wales
 - sindarin: tol-
   english: to come
   tag: A
