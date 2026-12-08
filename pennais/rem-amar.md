@@ -15,7 +15,7 @@ words:
   - [Rem Amar, "the Internet (lit. 'Earth-net')", C, ""]
   - [rem, "net, mesh", A, "not the plural of ram 'wall'"]
   - [ped-, "to speak", A, "pl. pedir → bedir"]
-  - [urun, copper, N, "David Salo"]
+  - [rust, copper, A, "S.; r unchanged by soft mutation"]
   - [hir-, to find, A, "pl. hirir → chirir"]
 ---
 
@@ -23,7 +23,7 @@ words:
 
 ## Urun a Galad
 
-Gonodoed bedir trî urun a drî galad. Gonodaud anna bith na 'onodaud egel.
+Gonodoed bedir trî rust a drî galad. Gonodaud anna bith na 'onodaud egel.
 
 ## Rem Amar Iaur
 

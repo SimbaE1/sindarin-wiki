@@ -14,7 +14,7 @@ $V scripts/check_tags.py || fail=1
 $V scripts/check_glosses.py || fail=1
 [ -z "$FILES" ] && { echo "no changed articles"; exit $fail; }
 python3 scripts/check_parallel.py $FILES || fail=1
-STRICT='^(and|ah|ah-cons|base|h-soft|past|cuia|laew-end|laew-sg|iaur-pl|o-none|o-nomut|o-soft|pl-adj|past-subj|nef|pred-mut|nd-word|adj-soft|felf|a-ph|prep-ptc|m-soft)$'
+STRICT='^(and|ah|ah-cons|base|h-soft|past|cuia|laew-end|laew-sg|iaur-pl|o-none|o-nomut|o-soft|pl-adj|past-subj|nef|pred-mut|nd-word|adj-soft|felf|a-ph|prep-ptc|m-soft|obj-base)$'
 hits=$(python3 scripts/check_mutations.py $FILES)
 sus=$(echo "$hits" | awk -F"\t" -v r="$STRICT" 'NF>2 && $2 !~ r'); [ -n "$sus" ] && { echo "$sus"; echo "(suspects above: review by hand)"; }
 err=$(echo "$hits" | awk -F"\t" -v r="$STRICT" 'NF>2 && $2 ~ r')

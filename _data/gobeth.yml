@@ -260,11 +260,12 @@
 - sindarin: ang
   english: iron
   tag: A
-  note: 'object: vowel, no mutation'
+  note: 'o: no mutation'
   pages:
   - amar
   - ang
   - angroch
+  - gaes
   - magnet
   - magol
   - sereg
@@ -769,6 +770,7 @@
   - charlemagne
   - colombia
   - cuil
+  - gaes
   - galas
   - glist
   - grand-canyon
@@ -778,6 +780,7 @@
   - new-zealand
   - norn
   - rad-nen
+  - rust
   - teithad
   - tolkien
 - sindarin: caran
@@ -795,6 +798,7 @@
   - menelvagor
   - mirybin
   - neldor
+  - rust
 - sindarin: caras
   english: city
   tag: A
@@ -1764,6 +1768,7 @@
   note: Gnomish
   pages:
   - ang
+  - gaes
 - sindarin: gail
   english: bright
   tag: A
@@ -2588,6 +2593,12 @@
   - gwanod
   - india
   - maya
+- sindarin: ladog
+  english: tin [metal]
+  tag: E
+  note: 'ᴺS. [G.]; a + soft: l unchanged'
+  pages:
+  - rust
 - sindarin: laer
   english: summer
   tag: A
@@ -3384,6 +3395,7 @@
   note: 'subject: no mutation'
   pages:
   - bothol
+  - gaes
   - iceland
   - london
   - naur
@@ -4192,6 +4204,15 @@
   pages:
   - laboth
   - rusc
+- sindarin: rust
+  english: copper
+  tag: A
+  note: S.; r unchanged by soft mutation
+  pages:
+  - agladvalt
+  - rem-amar
+  - rust
+  - tinc
 - sindarin: salab
   english: herb
   tag: A
@@ -4537,6 +4558,7 @@
   - asg
   - doron
   - ereg
+  - gaes
   - gond
   - mir
   - nelig
@@ -4638,11 +4660,13 @@
 - sindarin: tinc
   english: metal
   tag: E
-  note: 'o: no mutation'
+  note: 'predicate: no mutation'
   pages:
+  - gaes
   - korea
   - malt
   - pant
+  - rust
   - teithgaud
   - tin
   - tinc
@@ -4839,14 +4863,6 @@
   note: 'vowel: no mutation; Eldamo''s recommended word'
   pages:
   - ungol
-- sindarin: urun
-  english: copper
-  tag: N
-  note: David Salo (marked uncertain by Eldamo)
-  pages:
-  - agladvalt
-  - rem-amar
-  - tinc
 - sindarin: ylf
   english: drinking vessel, cup
   tag: A

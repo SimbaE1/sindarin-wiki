@@ -54,7 +54,7 @@ for entry in open('_data/gobeth.yml', encoding='utf-8').read().split('\n- ')[1:]
         H_BASE.update(p.lower() for p in re.findall(r"pl\. (h[\wâêîôûŷ']+)", entry))
 NOT_VERBS = {'tathar', 'caran', 'tawar', 'harad', 'galadh', 'baran', 'cerain', 'tobar', 'cair'}
 
-BASE = ['galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
+BASE = ['gaes', 'galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith', 'gwae', 'gwath', 'glae', 'glî',
         'glass', 'beleg', 'belig', 'born', 'brôg', 'bruig', 'dû', 'draug', 'droeg', 'dôr', 'dŷr', 'barad',
         'baran', 'gil', 'bâr', 'bair', 'bas', 'doll', 'dagor', 'gaear', 'gaud', 'goed', 'gonodaud', 'gonodoed', 'dam', 'damma']
 PLURAL_OK = {'gelaidh', 'gonn', 'belig', 'bruig', 'droeg', 'dŷr', 'bair', 'goed', 'gonodoed'}
@@ -144,6 +144,9 @@ for f in files:
         # [mb-] words are headed b- (bâr → mi mâr), so they are not in M_HEAD and stay allowed.
         for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en|[Aa]|[Ss]ui) \[?(" + "|".join(map(re.escape, M_HEAD)) + r")\b", line):
             print(f"{f}\tm-soft\t{m.group(0)} (m → v after a soft trigger)")
+        # A known b/d/g base form right after a verb is an unmutated object (gerir gaes → gerir 'aes).
+        for m in re.finditer(VERBS + r"\s+(" + "|".join(BASE) + r")\b", line):
+            print(f"{f}\tobj-base\t{m.group(0)} (object after verb: soften)")
         # felf is the NS coinage 'feeling'; 'wave(s)' is singular falf (plural unattested).
         for m in re.finditer(r"\b[Ff]elf\b", line):
             print(f"{f}\tfelf\t{m.group(0)} (use falf: felf means 'feeling')")

@@ -10,13 +10,13 @@ order: 28
 facts:
   - [Mi Ingles, Electricity]
   - [Mi venel, "aglad (lightning)"]
-  - [Hiria trî, "urun (copper)"]
+  - [Hiria trî, "rust (copper)"]
 words:
   - [agladvalt, "electricity (lit. 'lightning-force')", C, "aglad + balt (soft → valt)"]
   - [aglad, lightning, N, Elaran]
   - [balt, force, A, ""]
   - [tîn, spark, A, ""]
-  - [urun, copper, N, "David Salo (marked uncertain by Eldamo)"]
+  - [rust, copper, A, "S.; r unchanged by soft mutation"]
   - [siria-, to flow, A, "→ hiria (after subject)"]
   - [hortha-, "to drive, urge on", A, "a + soft → a chortha"]
   - [gonodaud, computer, C, "pl. gonodoed → 'onodoed (object)"]
@@ -29,7 +29,7 @@ words:
 
 ## Agladvalt mi Mair
 
-Agladvalt hiria trî urun. Agladvalt anna galad a vôr mi mair, a chortha 'onodoed.
+Agladvalt hiria trî rust. Agladvalt anna galad a vôr mi mair, a chortha 'onodoed.
 
 ## Cared Agladvalt
 
@@ -45,7 +45,7 @@ Agladvalt vîw hiria mi ind a vi chûn.
 
 ## Avo!
 
-Agladvalt veleg dâg. Avo nabo urun i hiria agladvalt.
+Agladvalt veleg dâg. Avo nabo rust i hiria agladvalt.
 
 ## Edain o Agladvalt
 

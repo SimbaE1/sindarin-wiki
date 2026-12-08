@@ -9,11 +9,11 @@ level: beleg
 order: 68
 facts:
   - [Mi Ingles, Metal]
-  - [Tinc, "malt, celeb, ang, urun"]
+  - [Tinc, "malt, celeb, ang, rust, gaes"]
 words:
   - [tinc, metal, E, "object → dinc"]
   - [gail, bright, A, "a + soft → a 'ail"]
-  - [urun, copper, N, "David Salo"]
+  - [rust, copper, A, "S.; r unchanged by soft mutation"]
   - [moe, soft, A, ""]
   - [hir-, to find, A, "pl. hirir → chirir"]
 ---
@@ -22,11 +22,11 @@ words:
 
 ## Tinc mi Amar
 
-Malt, celeb, ang ah urun: tinc. Edain chirir dinc mi 'ond.
+Malt, celeb, ang a [rust](../rust/): tinc. Edain chirir dinc mi 'ond.
 
 ## Tinc ah Edain
 
-Os 7000 în nui hí, Edain agorer 'oed o urun. Ab lû, Edain agorer 'oed o ang.
+Os 7000 în nui hí, Edain agorer 'oed o rust. Ab lû, Edain agorer 'oed o ang.
 
 ## Tinc a Naur
 
@@ -34,7 +34,11 @@ Mi naur vorn, tinc moe. Ennas i dân echad i dinc.
 
 ## Tinc ah Agladvalt
 
-Agladvalt hiria trî urun a dinc egil.
+Agladvalt hiria trî rust a dinc egil.
+
+## Gaes
+
+Edain gerir ['aes](../gaes/) o ang.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -52,4 +56,7 @@ In hot fire, metal is soft. There the smith shapes the metal.
 
 ### Metal and electricity
 Electricity flows through copper and other metals.
+
+### Steel
+People make [steel](../gaes/) from iron.
 </details>

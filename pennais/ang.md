@@ -45,6 +45,10 @@ Gaes: ang a hath dae vîw o pruin. Gaes dae tharn.
 
 Ang mi hereg vín. Sereg caran trî ang.
 
+## Gaes
+
+O ang, Edain gerir ['aes](../gaes/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -61,4 +65,7 @@ Steel: iron and a very small part of charcoal. Steel is very hard.
 
 ### Iron in blood
 Iron is in our blood. Blood is red through iron.
+
+### Steel
+From iron, people make [steel](../gaes/).
 </details>
