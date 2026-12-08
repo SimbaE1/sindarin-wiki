@@ -16,6 +16,8 @@ words:
   - [galas, "plant, growth", A, "o: no mutation"]
   - [glî, "honey; nectar", A, "subject: no mutation"]
   - [nîw, bee, E, "pl. nîw; o: no mutation"]
+  - [loss, snow, A, "sui + soft: l unchanged"]
+  - [sui, "like, as", A, "+ soft"]
 ---
 
 **Glist** (sugar): [nim](../nim/).
@@ -28,6 +30,10 @@ Edain gerir 'list o [galas](../galas/).
 
 [Glî](../gli/) (honey): glist o [nîw](../niw/).
 
+## Nim
+
+Glist: nim, sui [loss](../loss/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +44,7 @@ People make sugar from [plants](../galas/).
 
 ### Honey
 [Honey](../gli/): sugar of [bees](../niw/).
+
+### White
+Sugar: white, like [snow](../loss/).
 </details>

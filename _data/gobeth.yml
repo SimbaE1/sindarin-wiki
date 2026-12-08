@@ -787,6 +787,7 @@
   - loth
   - menel
   - menelvagor
+  - mirybin
   - neldor
 - sindarin: caras
   english: city
@@ -2620,6 +2621,7 @@
   - glim
   - gobem
   - hungary
+  - iceland
   - indonesia
   - iran
   - iraq
@@ -2882,6 +2884,7 @@
   pages:
   - alps
   - fuji
+  - glist
   - loss
   - lui-in
   - moscow
@@ -3468,12 +3471,14 @@
 - sindarin: nim
   english: white
   tag: A
-  note: 'predicate: no mutation'
+  note: 'a + soft: n unchanged'
   pages:
+  - asg
   - brass
   - crui
   - glist
   - loth
+  - mirybin
   - nim
   - roch
   - thim
@@ -4275,6 +4280,7 @@
   - herw
   - maf
   - mornechui
+  - naeag
   - suithlas
   - thim
   - ylf
@@ -4289,6 +4295,7 @@
   tag: A
   note: + soft
   pages:
+  - glist
   - hun
   - loss
 - sindarin: suithlas
@@ -4494,10 +4501,11 @@
 - sindarin: tharn
   english: hard, rigid
   tag: A
-  note: 'th unchanged: a tharn'
+  note: 'predicate: no mutation'
   pages:
   - amar
   - ang
+  - asg
   - doron
   - ereg
   - gond
@@ -4531,6 +4539,7 @@
   note: 'o: no mutation'
   pages:
   - maf
+  - naeag
   - thim
 - sindarin: thôn
   english: pine

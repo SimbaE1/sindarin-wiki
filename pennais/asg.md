@@ -14,6 +14,8 @@ words:
   - [doll, head, A, "mi + soft → mi dholl"]
   - [ranc, arm, E, "pl. renc"]
   - [teleg, leg, N, "mi + soft → mi deleg"]
+  - [tharn, "hard, rigid", A, "predicate: no mutation"]
+  - [nim, white, A, "a + soft: n unchanged"]
 ---
 
 **Asg** (bone): sath rhond.
@@ -30,6 +32,10 @@ Mi [ranc](../ranc/), asg.
 
 Mi [deleg](../teleg/), asg.
 
+## Tharn
+
+Asg: tharn a nim.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -43,4 +49,7 @@ In the [arm](../ranc/), a bone.
 
 ### Leg
 In the [leg](../teleg/), a bone.
+
+### Hard
+Bone: hard and white.
 </details>

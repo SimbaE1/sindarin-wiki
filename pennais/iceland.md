@@ -15,6 +15,7 @@ words:
   - [naurorod, "volcano (lit. 'fire-mountain')", C, "pl. naureryd"]
   - [heleg, ice, A, ""]
   - [naur, fire, A, "a + soft: n unchanged"]
+  - [lam, "tongue; language", A, "predicate: no mutation"]
 ---
 
 **Iceland**: [tol](../tol/) mi ['aear](../gaearon/).
@@ -27,6 +28,10 @@ Mi Iceland, laew [naureryd](../naurorod/).
 
 Mi Iceland, [heleg](../loss/) a [naur](../naur/).
 
+## Lam
+
+[Lam](../lam/) Iceland: Icelandic.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +42,7 @@ In Iceland, many [volcanoes](../naurorod/).
 
 ### Ice and fire
 In Iceland, [ice](../loss/) and [fire](../naur/).
+
+### Language
+The [language](../lam/) of Iceland: Icelandic.
 </details>
