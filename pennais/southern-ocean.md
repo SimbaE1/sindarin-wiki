@@ -21,11 +21,11 @@ words:
 
 ## Eryd Heleg
 
-Mi Gaearon Charad, laew [eryd heleg](../orod-heleg/).
+Mi 'Aearon Charad, laew [eryd heleg](../orod-heleg/).
 
 ## Gwae
 
-Mi Gaearon Charad, [gwae](../gwae/): dae veleg.
+Mi 'Aearon Charad, [gwae](../gwae/): dae veleg.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

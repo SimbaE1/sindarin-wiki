@@ -198,7 +198,9 @@
   pages:
   - amon
   - athens
+  - cape-town
   - orod
+  - rio
 - sindarin: amrûn
   english: sunrise, east
   tag: A
@@ -508,11 +510,14 @@
   - asia
   - athens
   - austria
+  - bangkok
   - beijing
   - berlin
   - brazil
+  - buenos-aires
   - cairo
   - canada
+  - cape-town
   - cervantes
   - charlemagne
   - cuba
@@ -555,6 +560,7 @@
   - poland
   - portugal
   - raw
+  - rio
   - romania
   - saudi-arabia
   - seoul
@@ -833,13 +839,16 @@
   - athens
   - austria
   - babylon
+  - bangkok
   - bar
   - beijing
   - belgium
   - berlin
   - brazil
+  - buenos-aires
   - cairo
   - canada
+  - cape-town
   - caras
   - carthage
   - charlemagne
@@ -889,6 +898,7 @@
   - poland
   - pompeii
   - portugal
+  - rio
   - romania
   - saudi-arabia
   - scotland
@@ -1811,6 +1821,7 @@
   - pacific
   - portugal
   - rapa-nui
+  - rio
   - southern-ocean
 - sindarin: gaes
   english: steel
@@ -2707,11 +2718,14 @@
   - amsterdam
   - argentina
   - austria
+  - bangkok
   - belgium
   - berlin
   - brazil
+  - buenos-aires
   - cairo
   - canada
+  - cape-town
   - cervantes
   - chile
   - colombia
@@ -2759,6 +2773,7 @@
   - poland
   - portugal
   - rhond
+  - rio
   - romania
   - saudi-arabia
   - scotland
@@ -4415,7 +4430,9 @@
   pages:
   - ael
   - babylon
+  - bangkok
   - berlin
+  - buenos-aires
   - caesar
   - celeth
   - dublin

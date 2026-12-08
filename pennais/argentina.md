@@ -27,7 +27,7 @@ Mi Argentina, Aconcagua: i [orod](../orod/) orchal mi [Andes](../andes/).
 
 ## Buenos Aires
 
-[Caras](../caras/) veleg mi Argentina: Buenos Aires.
+[Caras](../caras/) veleg mi Argentina: [Buenos Aires](../buenos-aires/).
 
 ## Lam
 
@@ -42,7 +42,7 @@ Lam Argentina: Spanish.
 In Argentina, Aconcagua: the high [mountain](../orod/) in the [Andes](../andes/).
 
 ### Buenos Aires
-A great [city](../caras/) in Argentina: Buenos Aires.
+A great [city](../caras/) in Argentina: [Buenos Aires](../buenos-aires/).
 
 ### Language
 The language of Argentina: Spanish.

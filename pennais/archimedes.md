@@ -23,7 +23,7 @@ words:
 
 ## Sicily
 
-Sicily: [tol](../tol/) mi [Gaear Mediterranean](../mediterranean/).
+Sicily: [tol](../tol/) mi ['Aear Mediterranean](../mediterranean/).
 
 ## Corod
 

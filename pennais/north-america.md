@@ -20,7 +20,7 @@ words:
   - [gaearon, "ocean, great sea", A, "no mutation after imbe"]
 ---
 
-**America Forod**: dôr veleg mi [Amar](../amar/), imbe [Gaearon](../gaearon/) Atlantic a Gaearon Pacific.
+**America Forod**: dôr veleg mi [Amar](../amar/), imbe [Gaearon](../gaearon/) Atlantic a 'Aearon Pacific.
 
 ## Dŷr
 

@@ -20,7 +20,7 @@ words:
 
 ## Tyl
 
-Mi Gaearon India, laew [tyl](../tol/): Madagascar, Sri Lanka, Maldives.
+Mi 'Aearon India, laew [tyl](../tol/): Madagascar, Sri Lanka, Maldives.
 
 ## Vasco da Gama
 

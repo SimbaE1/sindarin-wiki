@@ -19,11 +19,11 @@ words:
 
 ## Columbus
 
-Mi 1492, [Columbus](../columbus/) reniant or Gaearon Atlantic o [Spain](../spain/) na America.
+Mi 1492, [Columbus](../columbus/) reniant or 'Aearon Atlantic o [Spain](../spain/) na America.
 
 ## Iceland
 
-Mi Gaearon Atlantic, [Iceland](../iceland/): tol.
+Mi 'Aearon Atlantic, [Iceland](../iceland/): tol.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

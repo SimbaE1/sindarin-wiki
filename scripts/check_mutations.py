@@ -137,6 +137,12 @@ for f in files:
         # ab means 'after' (time), never 'by/near': ab + a place name is suspect (ab Cairo, ab Gaear).
         for m in re.finditer(r"\b[Aa]b \[?[A-Z'][\wâêîôûŷ']*", line):
             print(f"{f}\tab-place\t{m.group(0)} (ab = 'after', not 'by')")
+        # Sea names keep their Sindarin head noun, which softens like any noun: mi 'Aearon Pacific, na 'Aear Vorn.
+        for m in re.finditer(r"\b([Mm]i|[Nn]a|[Oo]r|trî|[Pp]en|[Aa]|[Ss]ui) \[?(Gaear(?:on)?) [A-Z]", line):
+            print(f"{f}\tgaear-soft\t{m.group(0)} (→ '{m.group(2)[1:].capitalize()})")
+        # ab + a place noun is a strict error: 'after the lake' is never meant (ab ael → mi ael / nef ael).
+        for m in re.finditer(r"\b[Aa]b \[?(ael|aelin|sîr|gaear|'aear|orod|eryd|tol|dol|dôr|nôr|caras|garas|ram|taur|daur|imlad|nen)\b", line):
+            print(f"{f}\tab-noun\t{m.group(0)} (ab = 'after': not 'beside/near')")
         # mi/na/trî/or/pen soften p/t/c: an unmutated lowercase p/t/c word after them is an error (mi parf → mi barf).
         for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en|[Dd]ae) \[?([ptc](?!h)[a-zâêîôûŷ']+)", line):
             print(f"{f}\tprep-ptc\t{m.group(0)} (soft: p→b, t→d, c→g)")

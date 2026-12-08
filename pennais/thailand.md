@@ -23,7 +23,7 @@ words:
 
 ## Bangkok
 
-[Caras](../caras/) veleg mi Thailand: Bangkok.
+[Caras](../caras/) veleg mi Thailand: [Bangkok](../bangkok/).
 
 ## Annabon
 
@@ -39,7 +39,7 @@ Lam Thailand: Thai.
 **Thailand**: a land in Asia.
 
 ### Bangkok
-A great [city](../caras/) in Thailand: Bangkok.
+A great [city](../caras/) in Thailand: [Bangkok](../bangkok/).
 
 ### Elephant
 In Thailand, the [elephant](../annabon/) is an animal of the people.

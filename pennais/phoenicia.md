@@ -29,7 +29,7 @@ Edain Phoenicia agorer dîw. Ab dîw Phoenicia, tîw [Greece](../greece/) a dîw
 
 ## Gaear
 
-Edain Phoenicia reniar or [Gaear Mediterranean](../mediterranean/).
+Edain Phoenicia reniar or ['Aear Mediterranean](../mediterranean/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

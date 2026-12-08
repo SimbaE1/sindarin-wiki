@@ -21,11 +21,11 @@ words:
 
 ## Tyl
 
-Mi Gaearon Pacific, laew [tyl](../tol/): [Japan](../japan/), [New Zealand](../new-zealand/), [Rapa Nui](../rapa-nui/)...
+Mi 'Aearon Pacific, laew [tyl](../tol/): [Japan](../japan/), [New Zealand](../new-zealand/), [Rapa Nui](../rapa-nui/)...
 
 ## Magellan
 
-Mi 1520, [Magellan](../magellan/) reniant or Gaearon Pacific.
+Mi 1520, [Magellan](../magellan/) reniant or 'Aearon Pacific.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
