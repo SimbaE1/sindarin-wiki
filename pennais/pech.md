@@ -31,6 +31,10 @@ Pech dôl o [galadh](../galadh/), sui [neldor](../neldor/).
 
 [Pechof](../pechof/) vâd bech.
 
+## Edain
+
+Edain vedir bech.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -41,4 +45,7 @@ A nut comes from a [tree](../galadh/), like the [beech](../neldor/).
 
 ### Squirrel
 The [squirrel](../pechof/) eats nuts.
+
+### People
+People eat nuts.
 </details>

@@ -96,6 +96,7 @@
   pages:
   - math
   - naur
+  - solph
 - sindarin: aew
   english: (small) bird
   tag: A
@@ -836,6 +837,7 @@
   - england
   - ethiopia
   - france
+  - gaes
   - germany
   - hungary
   - indonesia
@@ -2650,8 +2652,9 @@
 - sindarin: laew
   english: frequent, many
   tag: E
-  note: + plural; lîn has the same plural
+  note: before a plural noun, unmutated
   pages:
+  - gaes
   - lin
   - sparta
 - sindarin: lais
@@ -3414,6 +3417,7 @@
   note: pl. naid
   pages:
   - aristotle
+  - gaes
   - greece
   - him
   - hunc
@@ -4297,6 +4301,12 @@
   - egypt
   - nestad
   - salab
+- sindarin: salph
+  english: broth
+  tag: E
+  note: ᴺS. [N.]; plural unattested
+  pages:
+  - solph
 - sindarin: sath
   english: part
   tag: N
