@@ -18,13 +18,14 @@ words:
   - [thuiol, lungs, C, ""]
   - [nab-, to take, E, "3sg nâb"]
   - [gaud, device, A, ""]
+  - [egel, other, N, "pl. egil"]
 ---
 
 **Gwelu** i fanu os Amar. Ú-genif 'welu, ach thuiof 'welu.
 
 ## Fanu mi 'Welu
 
-Gwelu: N₂ (78 %), O₂ (21 %) a fanu egil.
+Gwelu: N₂ (78 %), O₂ (21 %) a fanu egel.
 
 ## Thuiad
 
@@ -44,7 +45,7 @@ Menel luin trî 'welu.
 **Air** is the gas around Earth. We do not see air, but we breathe air.
 
 ### Gases in the air
-Air: N₂ (78%), O₂ (21%) and other gases.
+Air: N₂ (78%), O₂ (21%) and other gas.
 
 ### Breathing
 In the lungs, the body takes O₂ from the air. The blood carries O₂ to the whole body. Plants give O₂ in photosynthesis.

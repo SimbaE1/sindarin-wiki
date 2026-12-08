@@ -16,6 +16,7 @@ words:
   - [rust, copper, A, "S.; r unchanged by soft mutation"]
   - [moe, soft, A, ""]
   - [hir-, to find, A, "pl. hirir → chirir"]
+  - [egel, other, N, "pl. egil"]
 ---
 
 **Tinc**: nad tharn a 'ail o gond.
@@ -34,7 +35,7 @@ Mi naur vorn, tinc moe. Ennas i dân echad i dinc.
 
 ## Tinc ah Agladvalt
 
-Agladvalt hiria trî rust a dinc egil.
+Agladvalt hiria trî rust a dinc egel.
 
 ## Gaes
 
@@ -55,7 +56,7 @@ About 7000 years before now, people made tools of copper. After a time, people m
 In hot fire, metal is soft. There the smith shapes the metal.
 
 ### Metal and electricity
-Electricity flows through copper and other metals.
+Electricity flows through copper and other metal.
 
 ### Steel
 People make [steel](../gaes/) from iron.

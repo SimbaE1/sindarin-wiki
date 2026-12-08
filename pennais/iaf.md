@@ -15,6 +15,7 @@ words:
   - [eredh, seed, A, ""]
   - [orf, apple, E, "Gnomish"]
   - [col-, "to carry", A, "a + soft → a gelir"]
+  - [egel, other, N, "pl. egil"]
 ---
 
 **Iâf** sath galas i 'ala o loth. Mi iâf, eredh.
@@ -25,7 +26,7 @@ Levain vedir iâf, a gelir i eredh na nôr egel. Se i 'ala galas gîw.
 
 ## Iâf ah Edain
 
-Edain vedir orf ah iâf egil.
+Edain vedir orf ah iâf egel.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
