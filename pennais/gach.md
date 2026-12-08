@@ -33,7 +33,7 @@ Adan hôg [thim](../thim/) o gach.
 
 ## Mund a Munneg
 
-[Mund](../mund/): bull. Munneg: calf.
+Mi Sindarin: [mund](../mund/) (bull), munneg (calf).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -50,5 +50,5 @@ In many lands, the cow lives near people.
 A person drinks [milk](../thim/) from a cow.
 
 ### Bull and calf
-[Mund](../mund/): bull. Munneg: calf.
+In Sindarin: [mund](../mund/) (bull), munneg (calf).
 </details>
