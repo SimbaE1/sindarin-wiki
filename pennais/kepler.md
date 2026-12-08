@@ -21,6 +21,8 @@ words:
   - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
   - [parf, "book; paper", A, "object → barf"]
   - [teitha-, to write, A, "past teithant → deithant after a noun"]
+  - [tîrgaud, "telescope (lit. 'watch-device')", C, "object → dîrgaud"]
+  - [car-, "to make, do", A, "3sg past agor"]
 ---
 
 **Johannes Kepler** (1571–1630): [adan](../edain/) istui o [Germany](../germany/).
@@ -33,6 +35,10 @@ Kepler deithant: [rendir](../rendir/) reniar os [Anor](../anor/). Râd rendir: �
 
 Kepler istas [barf](../parf/) [Copernicus](../copernicus/), sui [Galileo](../galileo/).
 
+## Tîrgaud
+
+Kepler agor [dîrgaud](../tirgaud/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -43,4 +49,7 @@ Kepler wrote: the [planets](../rendir/) wander around the [Sun](../anor/). The p
 
 ### Copernicus
 Kepler knew the [book](../parf/) of [Copernicus](../copernicus/), like [Galileo](../galileo/).
+
+### Telescope
+Kepler made a [telescope](../tirgaud/).
 </details>

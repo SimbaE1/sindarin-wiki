@@ -34,6 +34,14 @@ Tolkien agor [lem](../lam/): Sindarin a Quenya. Mi lam [Wales](../wales/), Tolki
 
 Parf Ist: [parf](../parf/) mi Sindarin.
 
+## Oxford
+
+Mi Oxford, Tolkien: adan istui o [lem](../lam/).
+
+## Lû
+
+*The Hobbit*: 1937. *The Lord of the Rings*: 1954–1955.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -47,4 +55,10 @@ Tolkien made [languages](../lam/): Sindarin and Quenya. In the language of [Wale
 
 ### Parf Ist
 Parf Ist: a [book](../parf/) in Sindarin.
+
+### Oxford
+In Oxford, Tolkien: a learned person of [languages](../lam/) (a professor).
+
+### Time
+*The Hobbit*: 1937. *The Lord of the Rings*: 1954–1955.
 </details>

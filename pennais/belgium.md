@@ -27,6 +27,10 @@ words:
 
 Lam Belgium: Dutch, French a German.
 
+## Edain
+
+O Belgium, Hergé a Magritte.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +41,7 @@ A [city](../caras/) in Belgium: Brussels.
 
 ### Language
 The language of Belgium: Dutch, French and German.
+
+### People
+From Belgium, Hergé and Magritte.
 </details>

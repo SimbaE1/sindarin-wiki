@@ -772,6 +772,7 @@
   - galas
   - glist
   - grand-canyon
+  - kepler
   - mediterranean
   - mirybin
   - new-zealand
@@ -813,6 +814,7 @@
   - canada
   - caras
   - carthage
+  - charlemagne
   - constantinople
   - cuba
   - czechia
@@ -4669,8 +4671,9 @@
 - sindarin: tîrgaud
   english: telescope (lit. 'watch-device')
   tag: C
-  note: tir- + gaud
+  note: object → dîrgaud
   pages:
+  - kepler
   - tirgaud
 - sindarin: tô
   english: wool, fleece
