@@ -15,6 +15,7 @@ words:
   - [beleg, great, A, "after a noun → veleg"]
   - [ael, "lake, pool", A, "predicate: no mutation"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
+  - [os, "around, about", A, "no mutation"]
 ---
 
 **Toronto**: [caras](../caras/) veleg mi [Canada](../canada/).
@@ -27,6 +28,10 @@ Mi Toronto, [ael](../ael/) Ontario.
 
 [Lam](../lam/) Toronto: Ingles.
 
+## Edain
+
+Mi Toronto, os 3 000 000 Edain.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +42,7 @@ In Toronto, [lake](../ael/) Ontario.
 
 ### Language
 The [language](../lam/) of Toronto: English.
+
+### People
+In Toronto, about 3,000,000 people.
 </details>

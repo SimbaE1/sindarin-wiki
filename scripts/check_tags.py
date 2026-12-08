@@ -21,3 +21,6 @@ bad = {w: t for w, t in tags.items() if len(t) > 1 and w not in ALLOW}
 for w, t in sorted(bad.items()):
     print(w, '  '.join(f"{k}: {', '.join(v[:5])}" for k, v in t.items()))
 print('tags consistent' if not bad else f'{len(bad)} words with mixed tags')
+
+import sys
+sys.exit(1 if bad else 0)

@@ -14,6 +14,8 @@ words:
   - [gwil-, "to fly, float", E, "3sg gwîl → 'wîl after a noun"]
   - [feleg, cave, E, "f unchanged by soft mutation"]
   - [dû, "night, darkness", A, "mi + soft → mi dhû"]
+  - [lasta-, "to listen, hear", A, ""]
+  - [lhôn, sound, A, "object → lôn"]
 ---
 
 **Pillor** (bat): [lavan](../levain/) vîw.
@@ -26,6 +28,10 @@ Pillor 'wîl mi dhû.
 
 Pillor guia mi [feleg](../feleg/). Pillor 'wîl sui [aew](../aew/).
 
+## Lhôn
+
+Mi dhû, pillor lasta [lôn](../lhon/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +42,7 @@ A bat flies in the night.
 
 ### Cave
 A bat lives in a [cave](../feleg/). A bat flies like a [bird](../aew/).
+
+### Sound
+In the dark, a bat listens to [sound](../lhon/).
 </details>

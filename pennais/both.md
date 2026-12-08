@@ -14,6 +14,8 @@ words:
   - [cabor, frog, E, "N.; pl. cebyr (regular: a → e, final o → y; unattested)"]
   - [aew, bird, A, "pl. aewin"]
   - [cuia-, to live, A, "after a subject → guiar"]
+  - [galas, "plant, growth", A, "pl. gelais"]
+  - [laew, "frequent, many", E, "before a plural noun, unmutated"]
 ---
 
 **Both** (marsh): dôr o nen.
@@ -26,6 +28,10 @@ Mi moth, laew [cebyr](../cabor/).
 
 Laew [aewin](../aew/) guiar mi moth.
 
+## Gelais
+
+Mi moth, laew [gelais](../galas/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +42,7 @@ In a marsh, many [frogs](../cabor/).
 
 ### Birds
 Many [birds](../aew/) live in a marsh.
+
+### Plants
+In a marsh, many [plants](../galas/).
 </details>

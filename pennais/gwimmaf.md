@@ -16,6 +16,8 @@ words:
   - [beleg, "big, great", A, "predicate after a colon: no mutation"]
   - [cair, ship, A, "sui + soft → sui gair"]
   - [gwelu, "air (as a substance)", E, "object → 'welu"]
+  - [linna-, to sing, A, ""]
+  - [anann, long (time), A, ""]
 ---
 
 **Gwimmaf** (whale): [lavan](../levain/) veleg mi ['aear](../gaearon/).
@@ -28,6 +30,14 @@ Gwimmaf guia mi 'aear, ach [thuia](../thuiol/) 'welu.
 
 Gwimmaf: beleg sui [gair](../cair/).
 
+## Lind
+
+Gwimmaf [linna](../lind/).
+
+## Cuil
+
+Gwimmaf guia anann.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -38,4 +48,10 @@ A whale lives in the sea, but [breathes](../thuiol/) air.
 
 ### Big
 A whale: big like a [ship](../cair/).
+
+### Song
+A whale [sings](../lind/).
+
+### Life
+A whale lives long.
 </details>

@@ -234,6 +234,7 @@
   note: ''
   pages:
   - alph
+  - gwimmaf
   - linnas
   - lui-in
   - roch
@@ -343,6 +344,7 @@
   pages:
   - anor
   - copernicus
+  - flad
   - forchalad
   - gwaew
   - in
@@ -732,6 +734,7 @@
   - odog-naid
   - phoenicia
   - portugal
+  - singapore
 - sindarin: cair menel
   english: spaceship (lit. 'sky-ship')
   tag: C
@@ -819,6 +822,7 @@
   - colombia
   - cuil
   - cur
+  - flad
   - gaes
   - galas
   - glist
@@ -845,6 +849,7 @@
   - australia
   - caran
   - crui
+  - flad
   - forchalad
   - lass
   - loth
@@ -1236,6 +1241,7 @@
   pages:
   - amar
   - asia
+  - delhi
   - new-york
   - pacific
   - raw
@@ -1980,6 +1986,7 @@
   note: → 'alas (object)
   pages:
   - anorgared
+  - both
   - cef
   - cuba
   - galadh
@@ -2167,6 +2174,7 @@
   - gond
   - grand-canyon
   - ithil
+  - jerusalem
   - jordan
   - lu-gond
   - michelangelo
@@ -2826,6 +2834,7 @@
   tag: E
   note: before a plural noun, unmutated
   pages:
+  - both
   - croatia
   - dagor
   - ecuador
@@ -2986,6 +2995,7 @@
   - lhaw
   - mellon
   - nestad
+  - pillor
   - tavor
 - sindarin: laud
   english: tide
@@ -3073,6 +3083,7 @@
   - gwae
   - lhon
   - linnas
+  - pillor
 - sindarin: lhûg
   english: snake, serpent
   tag: A
@@ -3126,6 +3137,7 @@
   - dulin
   - glim
   - gobem
+  - gwimmaf
   - lind
   - linnas
 - sindarin: linnas
@@ -4057,14 +4069,24 @@
   pages:
   - anor
   - aristotle
+  - bangkok
   - copernicus
+  - delhi
+  - dublin
+  - edinburgh
   - hippocrates
   - in
+  - jerusalem
   - kepler
+  - kyoto
+  - madrid
   - magellan
   - reniad
+  - seoul
+  - singapore
   - socrates
   - tol
+  - toronto
 - sindarin: osp
   english: smoke
   tag: A
@@ -4314,6 +4336,7 @@
   - brass
   - china
   - henneth
+  - jerusalem
   - ram-china
   - ram
 - sindarin: ranc

@@ -8,3 +8,6 @@ for f in glob.glob('pennais/*.md'):
 dups = {t: fs for t, fs in titles.items() if len(fs) > 1}
 for t, fs in dups.items(): print(t, fs)
 print('no duplicates' if not dups else f'{len(dups)} duplicate(s)')
+
+import sys
+sys.exit(1 if dups else 0)

@@ -14,6 +14,7 @@ words:
   - [caras, city, A, "predicate: no mutation"]
   - [sîr, river, A, "predicate: no mutation"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
+  - [os, "around, about", A, "no mutation"]
 ---
 
 **Dublin**: [caras](../caras/) mi [Ireland](../ireland/).
@@ -26,6 +27,10 @@ Mi Dublin, [sîr](../sir/) Liffey.
 
 [Lam](../lam/) Dublin: Ingles ah Irish.
 
+## Edain
+
+Mi Dublin, os 600 000 Edain.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +41,7 @@ In Dublin, the [river](../sir/) Liffey.
 
 ### Language
 The [language](../lam/) of Dublin: English and Irish.
+
+### People
+In Dublin, about 600,000 people.
 </details>

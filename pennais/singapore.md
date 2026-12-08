@@ -14,6 +14,8 @@ words:
   - [tol, island, A, "pl. tyl"]
   - [caras, city, A, "a + soft → a garas"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
+  - [os, "around, about", A, "no mutation"]
+  - [cair, ship, A, "o: no mutation"]
 ---
 
 **Singapore**: [tol](../tol/) a [garas](../caras/) mi [Asia](../asia/).
@@ -22,6 +24,14 @@ words:
 
 [Lam](../lam/) Singapore: Ingles, Malay, Chinese a Tamil.
 
+## Edain
+
+Mi Singapore, os 6 000 000 Edain.
+
+## Cair
+
+Singapore: caras o [cair](../cair/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +39,10 @@ words:
 
 ### Language
 The [language](../lam/) of Singapore: English, Malay, Chinese and Tamil.
+
+### People
+In Singapore, about 6,000,000 people.
+
+### Ships
+Singapore: a city of [ships](../cair/) (a great port).
 </details>

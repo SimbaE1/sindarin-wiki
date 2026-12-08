@@ -14,6 +14,9 @@ words:
   - [caras, city, A, "predicate: no mutation"]
   - [iaur, "old, ancient", A, "after a noun: vowel unchanged"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
+  - [os, "around, about", A, "no mutation"]
+  - [ram, wall, A, "pl. rem"]
+  - [gond, stone, A, "o: no mutation"]
 ---
 
 **Jerusalem**: [caras](../caras/) iaur mi [Israel](../israel/).
@@ -22,6 +25,14 @@ words:
 
 [Lam](../lam/) Jerusalem: Hebrew ah Arabic.
 
+## Ram
+
+Os Jerusalem, ram iaur o [gond](../gond/).
+
+## Edain
+
+Mi Jerusalem, os 1 000 000 Edain.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -29,4 +40,10 @@ words:
 
 ### Language
 The [language](../lam/) of Jerusalem: Hebrew and Arabic.
+
+### Wall
+Around Jerusalem, an old wall of [stone](../gond/).
+
+### People
+In Jerusalem, about 1,000,000 people.
 </details>
