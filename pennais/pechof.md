@@ -31,7 +31,7 @@ Pechof guia mi ['aladh](../galadh/).
 
 ## Math
 
-Pechof vâd [eredh](../eredh/).
+Pechof vâd [eredh](../eredh/) a [bech](../pech/).
 
 ## Lim
 
@@ -50,7 +50,7 @@ Pechof: baran egor caran.
 A squirrel lives in a [tree](../galadh/).
 
 ### Food
-A squirrel eats [seeds](../eredh/).
+A squirrel eats [seeds](../eredh/) and [nuts](../pech/).
 
 ### Quick
 The squirrel runs fast over the tree.

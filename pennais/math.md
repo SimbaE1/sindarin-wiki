@@ -37,6 +37,10 @@ Mi naur, Edain gerir aes. Aes ú-lhaew.
 
 Rhond aníra vath. Pen vath, rhond lhaew a fîr.
 
+## Math mi Sindarin
+
+Mi Sindarin: [cûr](../cur/) (cheese), [pech](../pech/) (nut), [solph](../solph/) (soup).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -53,4 +57,7 @@ In fire, people make cooked food. Cooked food does not sicken (is not sick).
 
 ### Food and the body
 The body needs food. Without food, the body is sick and dies.
+
+### Food in Sindarin
+In Sindarin: [cûr](../cur/) (cheese), [pech](../pech/) (nut), [solph](../solph/) (soup).
 </details>

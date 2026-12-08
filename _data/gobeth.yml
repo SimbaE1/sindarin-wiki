@@ -603,6 +603,7 @@
   - mercury
   - nen
   - sahara
+  - solph
   - suithlas
   - venus
 - sindarin: both
@@ -771,6 +772,7 @@
   - charlemagne
   - colombia
   - cuil
+  - cur
   - gaes
   - galas
   - glist
@@ -783,6 +785,7 @@
   - norn
   - rad-nen
   - rust
+  - solph
   - teithad
   - tolkien
 - sindarin: caran
@@ -1114,6 +1117,12 @@
   note: Elaran
   pages:
   - linnas
+- sindarin: cûr
+  english: cheese
+  tag: E
+  note: ᴺS. [ᴱN.]; object → gûr; plural unattested
+  pages:
+  - cur
 - sindarin: cúron
   english: crescent moon
   tag: E
@@ -1723,8 +1732,9 @@
 - sindarin: gach
   english: cow
   tag: E
-  note: ᴺS. [G.], kept by Eldamo; object / i → 'ach
+  note: 'o: no mutation'
   pages:
+  - cur
   - gach
   - thim
 - sindarin: gaear
@@ -1816,6 +1826,7 @@
   - neldor
   - nim
   - parf
+  - pech
   - pechof
 - sindarin: galas
   english: plant, growth
@@ -2371,6 +2382,7 @@
   - iaf
   - mirybin
   - niw
+  - pech
 - sindarin: ianu
   english: bridge
   tag: A
@@ -3053,6 +3065,7 @@
   - nigol
   - och
   - orod
+  - pech
   - pechof
   - raw
   - roch
@@ -3094,8 +3107,9 @@
 - sindarin: maf
   english: sheep
   tag: N
-  note: 'Elaran (2022); plural unattested: avoid'
+  note: 'o: no mutation'
   pages:
+  - cur
   - maf
 - sindarin: magnet
   english: magnet
@@ -3140,11 +3154,13 @@
 - sindarin: math
   english: food
   tag: E
-  note: object → vath
+  note: 'predicate: no mutation'
   pages:
   - bas
+  - cur
   - gwael
   - math
+  - solph
 - sindarin: maul
   english: flour
   tag: N
@@ -3379,8 +3395,9 @@
 - sindarin: naeag
   english: goat
   tag: N
-  note: Gábor Lőrinczi (VQP), from ✶najak-; n unchanged by soft mutation
+  note: 'o: no mutation'
   pages:
+  - cur
   - naeag
   - thim
 - sindarin: naeth
@@ -3414,6 +3431,7 @@
   - london
   - lu-gond
   - naur
+  - solph
   - tin
 - sindarin: naurorod
   english: volcano (lit. 'fire-mountain')
@@ -3457,6 +3475,7 @@
   note: S.; plural unattested (Neldoreth)
   pages:
   - neldor
+  - pech
 - sindarin: neledh
   english: three
   tag: A
@@ -3494,6 +3513,7 @@
   - mornechui
   - nen
   - netherlands
+  - solph
   - sommor
   - suithlas
   - venice
@@ -3895,11 +3915,18 @@
   - nestad
   - paw-vorn
   - penicillin
+- sindarin: pech
+  english: nut
+  tag: N
+  note: Eldamo NS neologism; object → bech; plural unattested
+  pages:
+  - pech
 - sindarin: pechof
   english: squirrel
   tag: N
-  note: 'Lokyt; subject: no mutation'
+  note: 'subject: no mutation'
   pages:
+  - pech
   - pechof
 - sindarin: ped-
   english: to say, speak
@@ -4347,9 +4374,16 @@
   - maf
   - mornechui
   - naeag
+  - solph
   - suithlas
   - thim
   - ylf
+- sindarin: solph
+  english: soup
+  tag: N
+  note: Eldamo NS neologism; object → holph; plural unattested
+  pages:
+  - solph
 - sindarin: sommor
   english: duck, waterfowl
   tag: N
@@ -4364,6 +4398,7 @@
   - glist
   - hun
   - loss
+  - pech
 - sindarin: suithlas
   english: tea (lit. 'drink of leaf')
   tag: N
@@ -4574,6 +4609,7 @@
   - amar
   - ang
   - asg
+  - cur
   - doron
   - ereg
   - gaes
@@ -4581,6 +4617,7 @@
   - lu-gond
   - mir
   - nelig
+  - pech
 - sindarin: theinas
   english: law, rule
   tag: N
@@ -4606,8 +4643,9 @@
 - sindarin: thim
   english: milk (after separation)
   tag: E
-  note: 'object: th unchanged'
+  note: 'o: no mutation'
   pages:
+  - cur
   - gach
   - maf
   - naeag
@@ -4813,6 +4851,7 @@
   - olympics
   - orod-heleg
   - paw-vorn
+  - pech
   - rapa-nui
   - reniad-aewin
   - rhine
