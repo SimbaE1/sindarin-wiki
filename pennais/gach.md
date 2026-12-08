@@ -31,6 +31,10 @@ Mi laew dŷr, gach guia na Edain.
 
 Adan hôg [thim](../thim/) o gach.
 
+## Mund a Munneg
+
+[Mund](../mund/): bull. Munneg: calf.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -44,4 +48,7 @@ In many lands, the cow lives near people.
 
 ### Milk
 A person drinks [milk](../thim/) from a cow.
+
+### Bull and calf
+[Mund](../mund/): bull. Munneg: calf.
 </details>

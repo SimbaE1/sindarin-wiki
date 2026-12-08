@@ -528,6 +528,7 @@
   - mississippi
   - morocco
   - moscow
+  - mund
   - naur-anor
   - neldor
   - nepal
@@ -1737,6 +1738,7 @@
   pages:
   - cur
   - gach
+  - mund
   - thim
 - sindarin: gaear
   english: sea
@@ -1943,6 +1945,7 @@
   - maf
   - midh
   - minuial
+  - mund
   - naeag
   - roch
 - sindarin: glass
@@ -2781,6 +2784,7 @@
   - kenya
   - laboth
   - levain
+  - mund
   - pechof
   - raw
   - roch
@@ -3071,6 +3075,7 @@
   - hwand
   - laboth
   - maf
+  - mund
   - naeag
   - nigol
   - och
@@ -3323,6 +3328,7 @@
   - fanui
   - half
   - laboth
+  - mund
   - pechof
   - tin
 - sindarin: moe
@@ -3376,6 +3382,18 @@
   note: N.; pl. muinthil
   pages:
   - tor-thel
+- sindarin: mund
+  english: bull
+  tag: A
+  note: S. (Let/423); soft → vund; plural unattested
+  pages:
+  - mund
+- sindarin: munneg
+  english: calf
+  tag: N
+  note: 'Eldamo NS: diminutive of mund; plural unattested'
+  pages:
+  - mund
 - sindarin: nab-
   english: to take, grab
   tag: E
@@ -3628,9 +3646,10 @@
 - sindarin: noss
   english: family, house, clan
   tag: A
-  note: 'mi + soft: n unchanged'
+  note: 'o: no mutation'
   pages:
   - confucius
+  - mund
   - noss
   - raw
 - sindarin: nui
@@ -4605,10 +4624,11 @@
 - sindarin: thalion
   english: strong
   tag: A
-  note: ''
+  note: 'a + soft: th unchanged'
   pages:
   - aew
   - hun
+  - mund
 - sindarin: thand
   english: shield
   tag: A
