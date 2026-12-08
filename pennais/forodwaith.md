@@ -36,7 +36,7 @@ Forodwaith deithar mi dîw (runes).
 
 ## Forchalad
 
-Mi Forodwaith, [Forchalad](../forchalad/) mi venel.
+Mi dôr Forodwaith, [Forchalad](../forchalad/) mi venel.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -53,5 +53,5 @@ Leif Erikson came to America, about 1000 years before now.
 The Vikings wrote in signs (runes).
 
 ### Aurora
-In the Northlands, the [aurora](../forchalad/) in the sky.
+In the land of the Vikings, the [aurora](../forchalad/) in the sky.
 </details>
