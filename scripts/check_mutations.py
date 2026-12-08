@@ -59,6 +59,17 @@ BASE = ['gaes', 'galas', 'galadh', 'gelaidh', 'gond', 'gonn', 'gwelu', 'gwaith',
         'baran', 'gil', 'bâr', 'bair', 'bas', 'doll', 'dagor', 'gaear', 'gaud', 'goed', 'gonodaud', 'gonodoed', 'dam', 'damma']
 PLURAL_OK = {'gelaidh', 'gonn', 'belig', 'bruig', 'droeg', 'dŷr', 'bair', 'goed', 'gonodoed'}
 
+# Names of places with their own article (category Amar a Gaear): 'ab' + one of these is a location
+# misread as "beyond/near" (ab Israel, ab England). ab only means 'after'.
+LAND_NAMES = set()
+for _p in glob.glob('pennais/*.md'):
+    _t = open(_p, encoding='utf-8').read().split('\n---\n', 1)[0]
+    if 'category: Amar a Gaear' in _t:
+        for _k in ('title', 'english'):
+            _m = re.search(r"^" + _k + r": (.+)$", _t, re.M)
+            if _m:
+                LAND_NAMES.add(_m.group(1).strip().strip('"').split(' (')[0])
+
 def body(path):
     s = open(path, encoding="utf-8").read().split('---', 2)[2]
     return s.split('<details')[0]
@@ -140,6 +151,10 @@ for f in files:
         # Sea names keep their Sindarin head noun, which softens like any noun: mi 'Aearon Pacific, na 'Aear Vorn.
         for m in re.finditer(r"\b([Mm]i|[Nn]a|[Oo]r|trî|[Pp]en|[Aa]|[Ss]ui) \[?(Gaear(?:on)?) [A-Z]", line):
             print(f"{f}\tgaear-soft\t{m.group(0)} (→ '{m.group(2)[1:].capitalize()})")
+        for m in re.finditer(r"\b[Aa]b \[?([A-Z][\w'âêîôûŷ]*(?: [A-Z][\w'âêîôûŷ]*)?)", line):
+            nm = m.group(1)
+            if nm in LAND_NAMES or nm.split(' ')[0] in LAND_NAMES:
+                print(f"{f}\tab-land\t{m.group(0)} (ab = 'after': use imbe X a Y or mi)")
         # ab + a place noun is a strict error: 'after the lake' is never meant (ab ael → mi ael / nef ael).
         for m in re.finditer(r"\b[Aa]b \[?(ael|aelin|sîr|gaear|'aear|orod|eryd|tol|dol|dôr|nôr|caras|garas|ram|taur|daur|imlad|nen)\b", line):
             print(f"{f}\tab-noun\t{m.group(0)} (ab = 'after': not 'beside/near')")

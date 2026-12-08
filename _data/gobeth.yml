@@ -87,6 +87,7 @@
   - hal
   - israel
   - jordan
+  - lithuania
   - mexico-city
   - scotland
   - sir
@@ -529,6 +530,7 @@
   - danube
   - delhi
   - denmark
+  - estonia
   - ethiopia
   - europe
   - gwaew
@@ -879,6 +881,7 @@
   - edain
   - edinburgh
   - england
+  - estonia
   - ethiopia
   - france
   - gaes
@@ -898,7 +901,9 @@
   - kazakhstan
   - kenya
   - kyoto
+  - latvia
   - lisbon
+  - lithuania
   - london
   - madagascar
   - madrid
@@ -924,6 +929,7 @@
   - saudi-arabia
   - scotland
   - seoul
+  - serbia
   - sir
   - spain
   - sparta
@@ -1329,6 +1335,7 @@
   - dyr
   - edain
   - england
+  - estonia
   - ethiopia
   - europe
   - finland
@@ -1346,6 +1353,8 @@
   - kazakhstan
   - kenya
   - korea
+  - latvia
+  - lithuania
   - mediterranean
   - mexico
   - mongolia
@@ -1369,6 +1378,7 @@
   - sahara
   - saudi-arabia
   - scotland
+  - serbia
   - south-africa
   - south-america
   - spain
@@ -1835,10 +1845,13 @@
   - croatia
   - danube
   - denmark
+  - estonia
   - gaearon
   - gandhi
   - iceland
   - jamaica
+  - latvia
+  - lithuania
   - mediterranean
   - mississippi
   - nen
@@ -2765,6 +2778,7 @@
   - croatia
   - gaes
   - lin
+  - lithuania
   - sparta
 - sindarin: lais
   english: leaves
@@ -2805,6 +2819,7 @@
   - dublin
   - edinburgh
   - england
+  - estonia
   - ethiopia
   - finland
   - france
@@ -2828,8 +2843,10 @@
   - kenya
   - kyoto
   - lam
+  - latvia
   - lind
   - lisbon
+  - lithuania
   - madagascar
   - madrid
   - mexico-city
@@ -2851,6 +2868,7 @@
   - saudi-arabia
   - scotland
   - seoul
+  - serbia
   - south-africa
   - sri-lanka
   - sweden
@@ -4571,6 +4589,7 @@
   - paris
   - rhine
   - romania
+  - serbia
   - sir
   - thames
   - vienna
@@ -4685,6 +4704,7 @@
   - brethil
   - calen
   - draug
+  - estonia
   - finland
   - galadh
   - levain
