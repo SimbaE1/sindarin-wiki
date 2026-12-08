@@ -23,7 +23,7 @@ words:
 
 ## Jerusalem
 
-Jerusalem: [caras](../caras/) iaur mi Israel.
+[Jerusalem](../jerusalem/): [caras](../caras/) iaur mi Israel.
 
 ## Lam
 
@@ -39,7 +39,7 @@ Mi Israel, *Dead Sea*: [ael](../ael/) o [sing](../sing/).
 **Israel**: a land in Asia.
 
 ### Jerusalem
-Jerusalem: an ancient [city](../caras/) in Israel.
+[Jerusalem](../jerusalem/): an ancient [city](../caras/) in Israel.
 
 ### Language
 The language of Israel: Hebrew.

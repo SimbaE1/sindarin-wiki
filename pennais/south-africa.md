@@ -33,6 +33,10 @@ Nelson Mandela o South Africa. Mi 1994, Mandela: i adan vinui o South Africa.
 
 Mi South Africa, laew lem: Zulu, Xhosa, Afrikaans, English...
 
+## Cape Town
+
+[Caras](../caras/) veleg mi South Africa: [Cape Town](../cape-town/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -46,4 +50,7 @@ Nelson Mandela was from South Africa. In 1994, Mandela: the first person (leader
 
 ### Languages
 In South Africa, many languages: Zulu, Xhosa, Afrikaans, English...
+
+### Cape Town
+A great [city](../caras/) in South Africa: [Cape Town](../cape-town/).
 </details>

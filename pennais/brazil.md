@@ -31,6 +31,10 @@ Lam Brazil: Portuguese, o [Portugal](../portugal/).
 
 [Caras](../caras/) veleg mi Brazil: São Paulo.
 
+## Rio
+
+Mi Brazil, [Rio de Janeiro](../rio/): [caras](../caras/) veleg.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -44,4 +48,7 @@ The language of Brazil: Portuguese, from [Portugal](../portugal/).
 
 ### City
 A great [city](../caras/) in Brazil: São Paulo.
+
+### Rio
+In Brazil, [Rio de Janeiro](../rio/): a great [city](../caras/).
 </details>

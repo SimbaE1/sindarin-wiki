@@ -41,6 +41,10 @@ I aran Egypt: Pharaoh.
 
 Edain Egypt nestar trî halab.
 
+## Cairo
+
+Hí, [caras](../caras/) veleg mi Egypt: [Cairo](../cairo/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -60,4 +64,7 @@ The king of Egypt: the Pharaoh.
 
 ### Healing
 The people of Egypt healed with (through) herbs.
+
+### Cairo
+Now, a great [city](../caras/) in Egypt: [Cairo](../cairo/).
 </details>

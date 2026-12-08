@@ -33,6 +33,10 @@ Caras veleg: [Paris](../paris/). Mi Paris, *Eiffel Tower*: [barad](../barad/) or
 
 Lam France: French.
 
+## Charlemagne
+
+Mi 800, [Charlemagne](../charlemagne/): aran o France.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -46,4 +50,7 @@ The great city: [Paris](../paris/). In Paris, the *Eiffel Tower*: a tall [tower]
 
 ### Language
 The language of France: French.
+
+### Charlemagne
+In 800, [Charlemagne](../charlemagne/): a king of France.
 </details>

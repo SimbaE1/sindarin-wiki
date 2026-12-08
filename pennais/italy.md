@@ -36,6 +36,10 @@ Mi Italia, [Pompeii](../pompeii/) a [naurorod](../naurorod/) Vesuvius.
 
 Lam Italia: Italian.
 
+## Venice
+
+Mi Italy, [Venice](../venice/): caras o [nen](../nen/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -52,4 +56,7 @@ In Italy, [Pompeii](../pompeii/) and the [volcano](../naurorod/) Vesuvius.
 
 ### Language
 The language of Italy: Italian.
+
+### Venice
+In Italy, [Venice](../venice/): a city of [water](../nen/).
 </details>

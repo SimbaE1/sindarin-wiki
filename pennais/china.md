@@ -44,6 +44,10 @@ Edain China agorer ram dae and: os 21 000 km.
 
 [Beijing](../beijing/): caras veleg mi China.
 
+## Confucius
+
+O China, [Confucius](../confucius/): adan istui.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -66,4 +70,7 @@ The [Yangtze](../yangtze/): a very great river in China.
 
 ### Beijing
 [Beijing](../beijing/): a great city in China.
+
+### Confucius
+From China, [Confucius](../confucius/): a learned person.
 </details>

@@ -36,6 +36,10 @@ Edain India agorer lad (0). Gwenyd hí (1, 2, 3...) delir o India.
 
 [Ganges](../ganges/): duin veleg mi India.
 
+## Delhi
+
+Hí, [caras](../caras/) veleg mi India: [Delhi](../delhi/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -52,4 +56,7 @@ The people of India made zero (0). The numbers of now (1, 2, 3…) come from Ind
 
 ### Ganges
 The [Ganges](../ganges/): a great river in India.
+
+### Delhi
+Now, a great [city](../caras/) in India: [Delhi](../delhi/).
 </details>

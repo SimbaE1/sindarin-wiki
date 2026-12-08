@@ -31,7 +31,11 @@ words:
 
 ## Pluto
 
-Pluto dae vîw. Hí, Edain ú-estar Pluto randir.
+[Pluto](../pluto/) dae vîw. Hí, Edain ú-estar Pluto randir.
+
+## Kepler
+
+[Kepler](../kepler/) deithant: rendir reniar os [Anor](../anor/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -45,5 +49,8 @@ Pluto dae vîw. Hí, Edain ú-estar Pluto randir.
 [Jupiter](../jupiter/), [Saturn](../saturn/), [Uranus](../uranus/), [Neptune](../neptune/): great planets of gas. Jupiter is the great planet.
 
 ### Pluto
-Pluto is very small. Now, people do not call Pluto a planet.
+[Pluto](../pluto/) is very small. Now, people do not call Pluto a planet.
+
+### Kepler
+[Kepler](../kepler/) wrote: the planets wander around the [Sun](../anor/).
 </details>

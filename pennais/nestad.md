@@ -43,6 +43,10 @@ Athae: salab egor nad i nesta baw. O lû anann, Edain nestar trî halab.
 
 Athor anna Edain nad i veria i rhond o paw. Se *beriad* (vaccine).
 
+## Penicillin
+
+Mi 1928, Alexander Fleming egin [*penicillin*](../penicillin/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -59,4 +63,7 @@ Medicine: a herb or a thing that heals sickness. For a long time, people have he
 
 ### Vaccine
 A doctor gives people a thing that protects the body from sickness. That is *beriad*, "protecting" (a vaccine).
+
+### Penicillin
+In 1928, Alexander Fleming saw (discovered) [penicillin](../penicillin/).
 </details>

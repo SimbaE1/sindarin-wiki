@@ -20,7 +20,7 @@ words:
 
 ## Aztec
 
-Caras veleg: Mexico City. Mi lû iaur, caras [Aztec](../aztec/): Tenochtitlan.
+Caras veleg: [Mexico City](../mexico-city/). Mi lû iaur, caras [Aztec](../aztec/): Tenochtitlan.
 
 ## Maya
 
@@ -32,7 +32,7 @@ Mi Mexico, [Maya](../maya/) iaur.
 **Mexico**: a great land in North America.
 
 ### Aztec
-The great city: Mexico City. In the old time, the city of the [Aztecs](../aztec/): Tenochtitlan.
+The great city: [Mexico City](../mexico-city/). In the old time, the city of the [Aztecs](../aztec/): Tenochtitlan.
 
 ### Maya
 In Mexico, the ancient [Maya](../maya/).

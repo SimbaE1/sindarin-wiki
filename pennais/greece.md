@@ -40,6 +40,10 @@ Mi Olympia, Edain Greece nerir a vaethar. Hí, Edain bain ennas mi [Olympics](..
 
 [Alexander](../alexander/): aran Macedon a Persia.
 
+## Sparta
+
+Caras egel: [Sparta](../sparta/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -56,4 +60,7 @@ At Olympia, the people of Greece ran and competed (fought). Now all people are t
 
 ### Alexander
 [Alexander](../alexander/): king of Macedon and Persia.
+
+### Sparta
+Another city: [Sparta](../sparta/).
 </details>

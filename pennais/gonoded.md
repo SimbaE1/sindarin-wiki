@@ -33,6 +33,10 @@ Mi 'onoded, istof gaint: corod (circle) a gaint egil. *a² + b² = c²*: [Pythag
 
 Mi lungthaes, mi 'onodoed, mi linnas: gonoded.
 
+## Edain Istui
+
+Edain istui o gonoded: [Pythagoras](../pythagoras/), [Euclid](../euclid/), [Archimedes](../archimedes/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -46,4 +50,7 @@ In mathematics, we know shapes: the circle and other shapes. *a² + b² = c²*: 
 
 ### Mathematics in all knowledge
 In gravity, in computers, in music: mathematics.
+
+### Learned people
+Learned people of mathematics: [Pythagoras](../pythagoras/), [Euclid](../euclid/), [Archimedes](../archimedes/).
 </details>
