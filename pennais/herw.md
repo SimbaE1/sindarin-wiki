@@ -27,6 +27,10 @@ words:
 
 Mi [ylf](../ylf/), herw. Adan hôg cherw.
 
+## Hîm
+
+[Hîm](../him/) (beer): nad o iau.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -37,4 +41,7 @@ Mi [ylf](../ylf/), herw. Adan hôg cherw.
 
 ### Cup
 In a [cup](../ylf/), wine. A person drinks wine.
+
+### Beer
+[Beer](../him/): a thing (drink) from grain.
 </details>

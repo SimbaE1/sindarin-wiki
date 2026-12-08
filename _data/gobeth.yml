@@ -777,6 +777,7 @@
   - galas
   - glist
   - grand-canyon
+  - him
   - kepler
   - lu-gond
   - mediterranean
@@ -2298,6 +2299,7 @@
   note: S., PE23/139 (published 2024); object → cherw
   pages:
   - herw
+  - him
   - mirybin
 - sindarin: hest
   english: command, instruction
@@ -2306,6 +2308,12 @@
   pages:
   - gonodaud
   - lam-gonodoed
+- sindarin: hîm
+  english: beer
+  tag: N
+  note: Eldamo NS neologism; object → chîm; plural unattested
+  pages:
+  - him
 - sindarin: hir-
   english: to find
   tag: A
@@ -2394,10 +2402,11 @@
 - sindarin: iau
   english: grain, corn
   tag: A
-  note: ''
+  note: 'o: no mutation'
   pages:
   - bas
   - eredh
+  - him
   - nigol
 - sindarin: iaur
   english: old, ancient
@@ -2487,9 +2496,10 @@
 - sindarin: în
   english: year
   tag: A
-  note: 'mi + soft: vowel unchanged'
+  note: pl. în
   pages:
   - genediad
+  - him
   - in
   - lu-gond
   - lu
@@ -3387,6 +3397,7 @@
   pages:
   - aristotle
   - greece
+  - him
   - hunc
   - lu-gond
   - lungthaes
@@ -3507,8 +3518,9 @@
 - sindarin: nen
   english: water
   tag: A
-  note: + morn → nen vorn
+  note: 'a + soft: n unchanged'
   pages:
+  - him
   - morn
   - mornechui
   - nen
@@ -3627,6 +3639,7 @@
   note: time only
   pages:
   - bach
+  - him
   - lu-gond
   - norn
 - sindarin: nuin
@@ -4371,6 +4384,7 @@
   pages:
   - gach
   - herw
+  - him
   - maf
   - mornechui
   - naeag
@@ -4927,6 +4941,7 @@
   tag: A
   note: mi + soft → mi ylf
   pages:
+  - him
   - mornechui
   - suithlas
   - thim

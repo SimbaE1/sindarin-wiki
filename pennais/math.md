@@ -39,7 +39,7 @@ Rhond aníra vath. Pen vath, rhond lhaew a fîr.
 
 ## Math mi Sindarin
 
-Mi Sindarin: [cûr](../cur/) (cheese), [pech](../pech/) (nut), [solph](../solph/) (soup).
+Mi Sindarin: [cûr](../cur/) (cheese), [pech](../pech/) (nut), [solph](../solph/) (soup), [hîm](../him/) (beer).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -59,5 +59,5 @@ In fire, people make cooked food. Cooked food does not sicken (is not sick).
 The body needs food. Without food, the body is sick and dies.
 
 ### Food in Sindarin
-In Sindarin: [cûr](../cur/) (cheese), [pech](../pech/) (nut), [solph](../solph/) (soup).
+In Sindarin: [cûr](../cur/) (cheese), [pech](../pech/) (nut), [solph](../solph/) (soup), [hîm](../him/) (beer).
 </details>
