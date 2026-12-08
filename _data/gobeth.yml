@@ -183,6 +183,7 @@
   pages:
   - amar
   - anor
+  - apollo-11
   - copernicus
   - in
 - sindarin: ammen
@@ -696,8 +697,9 @@
 - sindarin: cair
   english: ship
   tag: A
-  note: → i gair, mi gair
+  note: mi + soft → mi gair
   pages:
+  - apollo-11
   - cair
   - cirion
   - columbus
@@ -715,6 +717,7 @@
   tag: C
   note: pl. cair menel
   pages:
+  - apollo-11
   - cair-menel
 - sindarin: cair roval
   english: airplane (lit. 'winged ship')
@@ -1807,8 +1810,9 @@
 - sindarin: gaearon
   english: ocean, great sea
   tag: A
-  note: i + soft → i 'aearon
+  note: mi + soft → mi 'Aearon
   pages:
+  - apollo-11
   - arctic-ocean
   - atlantic
   - australia
@@ -2053,8 +2057,9 @@
 - sindarin: gond
   english: stone
   tag: A
-  note: a + soft → a 'ond
+  note: 'subject: no mutation'
   pages:
+  - apollo-11
   - ast
   - athens
   - australia
@@ -2654,11 +2659,12 @@
   - socrates
   - tesla
   - tolkien
-- sindarin: ithil
+- sindarin: Ithil
   english: moon; month
   tag: A
-  note: ''
+  note: 'na: no mutation of vowel'
   pages:
+  - apollo-11
   - genediad
   - ithil
 - sindarin: laboth
@@ -3336,6 +3342,7 @@
   note: after a noun → vinui
   pages:
   - angroch
+  - apollo-11
   - ardh-mongol
   - bas
   - corf
@@ -3578,6 +3585,7 @@
   tag: A
   note: before a plural noun, unmutated
   pages:
+  - apollo-11
   - columbus
   - gonoded
   - menelvagor
@@ -3788,6 +3796,12 @@
   note: pl. olthar
   pages:
   - lur
+- sindarin: or
+  english: over, above
+  tag: A
+  note: + soft
+  pages:
+  - apollo-11
 - sindarin: ora-
   english: to heat up
   tag: N
@@ -3904,6 +3918,7 @@
   tag: A
   note: 'past 3sg padrant → badrant after a subject; plural past unattested: avoid'
   pages:
+  - apollo-11
   - cair-menel
   - gandhi
   - ithil
@@ -4185,6 +4200,7 @@
   pages:
   - alexander
   - anor
+  - apollo-11
   - ardh-mongol
   - atlantic
   - caesar
@@ -4950,8 +4966,9 @@
 - sindarin: tol-
   english: to come
   tag: A
-  note: pl. telir → delir
+  note: past odul (Eldamo NS recommendation)
   pages:
+  - apollo-11
   - aras
   - aztec
   - constantinople

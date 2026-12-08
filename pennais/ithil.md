@@ -44,7 +44,7 @@ Ithil thâg i 'aear. I thaes gâr i laud: ilaurui i 'aear eria a dhanna.
 
 ## Edain mi Ithil
 
-Mi în 1969, Neil Armstrong badrant mi Ithil: i adan vinui mi Ithil.
+Mi în 1969, mi [Apollo 11](../apollo-11/), Neil Armstrong badrant mi Ithil: i adan vinui mi Ithil.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -60,5 +60,5 @@ From full Moon to full Moon: twenty-nine and a half days.
 The Moon pulls the sea. The pull makes the tide: every day the sea rises and falls.
 
 ### People on the Moon
-In the year 1969, Neil Armstrong walked on the Moon: the first man on the Moon.
+In the year 1969, in [Apollo 11](../apollo-11/), Neil Armstrong walked on the Moon: the first man on the Moon.
 </details>
