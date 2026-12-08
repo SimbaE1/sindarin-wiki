@@ -29,7 +29,7 @@ Ireland: dôr o [ross](../ross/). I ['lae](../glae/) Ireland: calen.
 
 ## Dublin
 
-[Caras](../caras/) veleg mi Ireland: Dublin.
+[Caras](../caras/) veleg mi Ireland: [Dublin](../dublin/).
 
 ## Lem
 
@@ -44,7 +44,7 @@ Lem Ireland: Irish ah English.
 Ireland: a land of [rain](../ross/). The [grass](../glae/) of Ireland: green.
 
 ### Dublin
-A great [city](../caras/) in Ireland: Dublin.
+A great [city](../caras/) in Ireland: [Dublin](../dublin/).
 
 ### Languages
 The languages of Ireland: Irish and English.

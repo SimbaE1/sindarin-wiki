@@ -22,7 +22,7 @@ words:
 
 ## Vienna
 
-[Caras](../caras/) veleg mi Austria: Vienna. Mi Vienna, Edain o [linnas](../linnas/): [Mozart](../mozart/) a [Beethoven](../beethoven/).
+[Caras](../caras/) veleg mi Austria: [Vienna](../vienna/). Mi Vienna, Edain o [linnas](../linnas/): [Mozart](../mozart/) a [Beethoven](../beethoven/).
 
 ## Lam
 
@@ -34,7 +34,7 @@ Lam Austria: German.
 **Austria**: a land in Europe, in the [Alps](../alps/).
 
 ### Vienna
-A great [city](../caras/) in Austria: Vienna. In Vienna, people of [music](../linnas/): [Mozart](../mozart/) and [Beethoven](../beethoven/).
+A great [city](../caras/) in Austria: [Vienna](../vienna/). In Vienna, people of [music](../linnas/): [Mozart](../mozart/) and [Beethoven](../beethoven/).
 
 ### Language
 The language of Austria: German.

@@ -505,6 +505,7 @@
   - athens
   - austria
   - beijing
+  - berlin
   - brazil
   - cairo
   - canada
@@ -547,6 +548,7 @@
   - raw
   - romania
   - saudi-arabia
+  - seoul
   - south-america
   - sweden
   - sydney
@@ -556,6 +558,7 @@
   - ukraine
   - united-states
   - venice
+  - vienna
   - vietnam
   - volga
   - yangtze
@@ -791,6 +794,7 @@
   - solph
   - teithad
   - tolkien
+  - vienna
 - sindarin: caran
   english: red
   tag: A
@@ -821,6 +825,7 @@
   - bar
   - beijing
   - belgium
+  - berlin
   - brazil
   - cairo
   - canada
@@ -833,6 +838,7 @@
   - dante
   - danube
   - denmark
+  - dublin
   - edain
   - england
   - ethiopia
@@ -867,6 +873,7 @@
   - romania
   - saudi-arabia
   - scotland
+  - seoul
   - sir
   - spain
   - sparta
@@ -880,6 +887,7 @@
   - ukraine
   - united-states
   - venice
+  - vienna
   - vietnam
   - volga
   - wales
@@ -2673,6 +2681,7 @@
   - argentina
   - austria
   - belgium
+  - berlin
   - brazil
   - cairo
   - canada
@@ -2683,6 +2692,7 @@
   - czechia
   - dante
   - denmark
+  - dublin
   - england
   - ethiopia
   - finland
@@ -2717,6 +2727,7 @@
   - romania
   - saudi-arabia
   - scotland
+  - seoul
   - south-africa
   - sweden
   - switzerland
@@ -2724,6 +2735,7 @@
   - tolkien
   - ukraine
   - united-states
+  - vienna
   - vietnam
   - wales
 - sindarin: lam gonodoed
@@ -2896,6 +2908,7 @@
   - mozart
   - shakespeare
   - sydney
+  - vienna
 - sindarin: linna-
   english: to sing
   tag: A
@@ -4060,6 +4073,7 @@
   pages:
   - annon
   - bar
+  - berlin
   - brass
   - china
   - henneth
@@ -4362,8 +4376,10 @@
   pages:
   - ael
   - babylon
+  - berlin
   - caesar
   - celeth
+  - dublin
   - grand-canyon
   - hungary
   - ianu
@@ -4377,6 +4393,7 @@
   - pakistan
   - paris
   - rad
+  - seoul
   - sir
   - thames
   - vietnam
@@ -4404,6 +4421,7 @@
   - romania
   - sir
   - thames
+  - vienna
   - volga
   - yangtze
 - sindarin: sog-

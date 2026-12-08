@@ -20,7 +20,7 @@ words:
 
 ## Berlin
 
-Caras veleg: Berlin.
+Caras veleg: [Berlin](../berlin/).
 
 ## Gutenberg ah Einstein
 
@@ -32,7 +32,7 @@ Mi Germany, Gutenberg agor [deithgaud](../teithgaud/). [Albert Einstein](../eins
 **Germany**: a land in Europe.
 
 ### Berlin
-The great city: Berlin.
+The great city: [Berlin](../berlin/).
 
 ### Gutenberg and Einstein
 In Germany, Gutenberg made the [printing press](../teithgaud/). [Albert Einstein](../einstein/): a learned person from Germany.
