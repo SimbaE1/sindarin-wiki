@@ -548,6 +548,7 @@
   - london
   - madagascar
   - madrid
+  - malaysia
   - mexico-city
   - mississippi
   - morocco
@@ -582,6 +583,7 @@
   - toronto
   - ukraine
   - united-states
+  - venezuela
   - venice
   - vienna
   - vietnam
@@ -878,6 +880,7 @@
   - delhi
   - denmark
   - dublin
+  - ecuador
   - edain
   - edinburgh
   - england
@@ -887,6 +890,7 @@
   - gaes
   - georgia
   - germany
+  - ghana
   - hungary
   - indonesia
   - iran
@@ -907,6 +911,7 @@
   - london
   - madagascar
   - madrid
+  - malaysia
   - mexico-city
   - mississippi
   - morocco
@@ -930,6 +935,7 @@
   - scotland
   - seoul
   - serbia
+  - singapore
   - sir
   - spain
   - sparta
@@ -942,10 +948,12 @@
   - tokyo
   - toronto
   - troy
+  - tunisia
   - turkey
   - ukraine
   - united-states
   - uruguay
+  - venezuela
   - venice
   - vienna
   - vietnam
@@ -1018,6 +1026,7 @@
   - cell
   - curie
   - darwin
+  - ecuador
   - elchith
   - forchalad
   - galileo
@@ -1333,6 +1342,7 @@
   - denmark
   - dor-parch
   - dyr
+  - ecuador
   - edain
   - england
   - estonia
@@ -1342,6 +1352,7 @@
   - france
   - georgia
   - germany
+  - ghana
   - hungary
   - indonesia
   - iran
@@ -1355,6 +1366,7 @@
   - korea
   - latvia
   - lithuania
+  - malaysia
   - mediterranean
   - mexico
   - mongolia
@@ -1386,10 +1398,12 @@
   - switzerland
   - tanzania
   - thailand
+  - tunisia
   - turkey
   - ukraine
   - united-states
   - uruguay
+  - venezuela
   - vietnam
   - wales
 - sindarin: doron
@@ -2536,6 +2550,7 @@
   - czechia
   - darwin
   - edinburgh
+  - ghana
   - grand-canyon
   - israel
   - italy
@@ -2545,6 +2560,7 @@
   - mexico-city
   - mexico
   - pakistan
+  - tunisia
   - turkey
 - sindarin: iavas
   english: autumn
@@ -2776,6 +2792,7 @@
   note: before a plural noun, unmutated
   pages:
   - croatia
+  - ecuador
   - gaes
   - lin
   - lithuania
@@ -2817,6 +2834,7 @@
   - delhi
   - denmark
   - dublin
+  - ecuador
   - edinburgh
   - england
   - estonia
@@ -2825,6 +2843,7 @@
   - france
   - gandhi
   - georgia
+  - ghana
   - glim
   - gobem
   - hungary
@@ -2849,6 +2868,7 @@
   - lithuania
   - madagascar
   - madrid
+  - malaysia
   - mexico-city
   - mongolia
   - morocco
@@ -2869,6 +2889,7 @@
   - scotland
   - seoul
   - serbia
+  - singapore
   - south-africa
   - sri-lanka
   - sweden
@@ -2877,9 +2898,11 @@
   - thailand
   - tolkien
   - toronto
+  - tunisia
   - ukraine
   - united-states
   - uruguay
+  - venezuela
   - vienna
   - vietnam
   - wales
@@ -2901,6 +2924,7 @@
   note: lant 'fall' + sîr
   pages:
   - lanthir
+  - venezuela
 - sindarin: lass
   english: leaf
   tag: A
@@ -2941,6 +2965,7 @@
   note: pl. levain
   pages:
   - africa
+  - ecuador
   - kenya
   - laboth
   - levain
@@ -3315,8 +3340,9 @@
 - sindarin: malt
   english: gold
   tag: A
-  note: object after ú-dôg + soft → valt
+  note: 'o: no mutation'
   pages:
+  - ghana
   - magnet
   - malen
   - mali
@@ -4708,6 +4734,7 @@
   - finland
   - galadh
   - levain
+  - malaysia
   - neldor
   - taur
 - sindarin: tavor
@@ -5046,6 +5073,7 @@
   - croatia
   - cuba
   - denmark
+  - ecuador
   - greenland
   - iceland
   - indian-ocean
@@ -5063,6 +5091,7 @@
   - philippines
   - rapa-nui
   - scotland
+  - singapore
   - sri-lanka
   - tol
   - wales
