@@ -16,6 +16,7 @@ words:
   - [dae, very, E, "before an adjective"]
   - [orod, mountain, A, "predicate: no mutation"]
   - [duin, "(great) river", A, "pl. duin"]
+  - [egel, other, N, "pl. egil"]
 ---
 
 **Asia**: dôr dae veleg mi [Amar](../amar/). Mi Asia, laew Edain.
@@ -32,6 +33,10 @@ Mi Asia, Everest: i [orod](../orod/) orchal mi Amar.
 
 Duin Asia: [Yangtze](../yangtze/), [Ganges](../ganges/).
 
+## Dŷr Egil
+
+Dŷr egil mi Asia: [Bangladesh](../bangladesh/), [Georgia](../georgia/), [Iraq](../iraq/), [Israel](../israel/), [Jordan](../jordan/), [Kazakhstan](../kazakhstan/), [Malaysia](../malaysia/), [Nepal](../nepal/), [Pakistan](../pakistan/), [Philippines](../philippines/), [Saudi Arabia](../saudi-arabia/), [Singapore](../singapore/), [Sri Lanka](../sri-lanka/), [Thailand](../thailand/), [Vietnam](../vietnam/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +50,7 @@ In Asia, Everest: the high (highest) [mountain](../orod/) on Earth.
 
 ### Rivers
 The rivers of Asia: the [Yangtze](../yangtze/), [Ganges](../ganges/).
+
+### Other lands
+Other lands in Asia: [Bangladesh](../bangladesh/), [Georgia](../georgia/), [Iraq](../iraq/), [Israel](../israel/), [Jordan](../jordan/), [Kazakhstan](../kazakhstan/), [Malaysia](../malaysia/), [Nepal](../nepal/), [Pakistan](../pakistan/), [Philippines](../philippines/), [Saudi Arabia](../saudi-arabia/), [Singapore](../singapore/), [Sri Lanka](../sri-lanka/), [Thailand](../thailand/), [Vietnam](../vietnam/).
 </details>

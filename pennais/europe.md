@@ -15,6 +15,7 @@ words:
   - [beleg, great, A, "after a noun → veleg"]
   - [aeglir, "range of peaks", A, "predicate: no mutation"]
   - [duin, "(great) river", A, "pl. duin"]
+  - [egel, other, N, "pl. egil"]
 ---
 
 **Europe**: dôr veleg mi [Amar](../amar/), forod o Africa.
@@ -31,6 +32,10 @@ Mi Europe, [Alps](../alps/): [aeglir](../aeglir/) veleg.
 
 Duin Europe: [Danube](../danube/), [Rhine](../rhine/), [Volga](../volga/).
 
+## Dŷr Egil
+
+Dŷr egil mi Europe: [Austria](../austria/), [Belgium](../belgium/), [Bulgaria](../bulgaria/), [Croatia](../croatia/), [Czechia](../czechia/), [Denmark](../denmark/), [Estonia](../estonia/), [Finland](../finland/), [Hungary](../hungary/), [Ireland](../ireland/), [Latvia](../latvia/), [Lithuania](../lithuania/), [Netherlands](../netherlands/), [Norway](../norway/), [Portugal](../portugal/), [Romania](../romania/), [Scotland](../scotland/), [Serbia](../serbia/), [Switzerland](../switzerland/), [Ukraine](../ukraine/), [Wales](../wales/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -44,4 +49,7 @@ In Europe, the [Alps](../alps/): a great [range of peaks](../aeglir/).
 
 ### Rivers
 The rivers of Europe: the [Danube](../danube/), [Rhine](../rhine/), [Volga](../volga/).
+
+### Other lands
+Other lands in Europe: [Austria](../austria/), [Belgium](../belgium/), [Bulgaria](../bulgaria/), [Croatia](../croatia/), [Czechia](../czechia/), [Denmark](../denmark/), [Estonia](../estonia/), [Finland](../finland/), [Hungary](../hungary/), [Ireland](../ireland/), [Latvia](../latvia/), [Lithuania](../lithuania/), [Netherlands](../netherlands/), [Norway](../norway/), [Portugal](../portugal/), [Romania](../romania/), [Scotland](../scotland/), [Serbia](../serbia/), [Switzerland](../switzerland/), [Ukraine](../ukraine/), [Wales](../wales/).
 </details>

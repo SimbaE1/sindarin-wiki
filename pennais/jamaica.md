@@ -9,7 +9,7 @@ level: tithen
 order: 463
 facts:
   - [Mi Ingles, Jamaica]
-  - [Mi, America]
+  - [Mi, America Forod]
 words:
   - [tol, island, A, "pl. tyl"]
   - [gaear, sea, A, "mi + soft → mi 'Aear"]

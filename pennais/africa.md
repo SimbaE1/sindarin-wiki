@@ -16,6 +16,7 @@ words:
   - [duin, "(great) river", A, "predicate: no mutation"]
   - [and, long, A, "predicate after dae: no mutation"]
   - [lavan, animal, A, "pl. levain"]
+  - [egel, other, N, "pl. egil"]
 ---
 
 **Africa**: dôr veleg mi [Amar](../amar/), harad o Europe.
@@ -32,6 +33,10 @@ Mi Africa, [Nil](../nil/): duin dae and. Mi forod Africa, [Sahara](../sahara/).
 
 Mi Africa, [annabon](../annabon/) a [raw](../raw/).
 
+## Dŷr Egil
+
+Dŷr egil mi Africa: [Ghana](../ghana/), [Madagascar](../madagascar/), [Tanzania](../tanzania/), [Tunisia](../tunisia/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +50,7 @@ In Africa, the [Nile](../nil/): a very long river. In the north of Africa, the [
 
 ### Animals
 In Africa, the [elephant](../annabon/) and the [lion](../raw/).
+
+### Other lands
+Other lands in Africa: [Ghana](../ghana/), [Madagascar](../madagascar/), [Tanzania](../tanzania/), [Tunisia](../tunisia/).
 </details>

@@ -18,6 +18,7 @@ words:
   - [and, long, A, "after a noun: vowel unchanged"]
   - [harad, south, A, "after a noun → charad"]
   - [aeglir, "range of peaks", A, "predicate: no mutation"]
+  - [egel, other, N, "pl. egil"]
 ---
 
 **America Charad**: dôr veleg mi [Amar](../amar/), harad o [America Forod](../north-america/).
@@ -34,6 +35,10 @@ Mi America Charad, [Amazonas](../amazonas/): duin dae veleg.
 
 [Andes](../andes/): [aeglir](../aeglir/) and mi America Charad.
 
+## Dŷr Egil
+
+Dŷr egil mi America Charad: [Bolivia](../bolivia/), [Ecuador](../ecuador/), [Uruguay](../uruguay/), [Venezuela](../venezuela/).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -47,4 +52,7 @@ In South America, the [Amazon](../amazonas/): a very great river.
 
 ### Andes
 The [Andes](../andes/): a long [range of peaks](../aeglir/) in South America.
+
+### Other lands
+Other lands in South America: [Bolivia](../bolivia/), [Ecuador](../ecuador/), [Uruguay](../uruguay/), [Venezuela](../venezuela/).
 </details>
