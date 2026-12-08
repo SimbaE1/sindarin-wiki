@@ -13,6 +13,8 @@ words:
   - [gach, cow, E, "ᴺS. [G.], kept by Eldamo; object / i → 'ach"]
   - [mad-, to eat, A, "3sg mâd → vâd after a noun"]
   - [glae, grass, A, "object → 'lae"]
+  - [thim, milk (after separation), E, "object: th unchanged"]
+  - [sog-, to drink, E, "3sg sôg → hôg after a noun"]
 ---
 
 **Gach** (cow): [lavan](../levain/) veleg.
@@ -25,6 +27,10 @@ Gach vâd ['lae](../glae/).
 
 Mi laew dŷr, gach guia na Edain.
 
+## Thim
+
+Adan hôg [thim](../thim/) o gach.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -35,4 +41,7 @@ A cow eats [grass](../glae/).
 
 ### The cow and people
 In many lands, the cow lives near people.
+
+### Milk
+A person drinks [milk](../thim/) from a cow.
 </details>

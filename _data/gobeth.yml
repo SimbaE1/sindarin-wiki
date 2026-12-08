@@ -768,6 +768,7 @@
   - cuil
   - galas
   - glist
+  - grand-canyon
   - mediterranean
   - mirybin
   - new-zealand
@@ -2541,6 +2542,7 @@
   - euclid
   - galileo
   - hippocrates
+  - hunc
   - kepler
   - newton
   - partham-alexandria
@@ -2633,6 +2635,7 @@
   - lind
   - mongolia
   - morocco
+  - moscow
   - netherlands
   - new-zealand
   - nigeria
@@ -2901,8 +2904,9 @@
 - sindarin: lû
   english: time, occasion
   tag: E
-  note: lû vinui 'the first time'
+  note: lû anann 'a long time'
   pages:
+  - grand-canyon
   - hun
   - ilu
   - lu
@@ -4275,8 +4279,9 @@
 - sindarin: sog-
   english: to drink
   tag: E
-  note: N. (Eldamo keeps it); 3sg sôg → hôg after a noun; plural unattested
+  note: 3sg sôg → hôg after a noun
   pages:
+  - gach
   - herw
   - maf
   - mornechui
@@ -4536,8 +4541,9 @@
 - sindarin: thim
   english: milk (after separation)
   tag: E
-  note: 'o: no mutation'
+  note: 'object: th unchanged'
   pages:
+  - gach
   - maf
   - naeag
   - thim

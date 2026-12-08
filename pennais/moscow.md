@@ -17,6 +17,7 @@ words:
   - [loss, snow, A, "subject: no mutation"]
   - [toba-, "to cover, roof over", A, "→ doba (after subject)"]
   - [tol-, to come, A, "past odul (Eldamo NS recommendation)"]
+  - [lam, "tongue; language", A, "predicate: no mutation"]
 ---
 
 **Moscow**: [caras](../caras/) veleg mi [Russia](../russia/).
@@ -29,6 +30,10 @@ Mi rhîw, [loss](../loss/) doba Moscow.
 
 Mi 1812, [Napoleon](../napoleon/) odul na Moscow.
 
+## Lam
+
+[Lam](../lam/) Moscow: Russian.
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -39,4 +44,7 @@ In winter, [snow](../loss/) covers Moscow.
 
 ### Napoleon
 In 1812, [Napoleon](../napoleon/) came to Moscow.
+
+### Language
+The [language](../lam/) of Moscow: Russian.
 </details>
