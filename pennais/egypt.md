@@ -45,6 +45,10 @@ Edain Egypt nestar trî halab.
 
 Hí, [caras](../caras/) veleg mi Egypt: [Cairo](../cairo/).
 
+## Egypt mi Sindarin
+
+Mi Sindarin: [Odog Naid Velig](../odog-naid/) (the Seven Wonders), [Partham Alexandria](../partham-alexandria/) (the Library of Alexandria).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -67,4 +71,7 @@ The people of Egypt healed with (through) herbs.
 
 ### Cairo
 Now, a great [city](../caras/) in Egypt: [Cairo](../cairo/).
+
+### Egypt in Sindarin
+In Sindarin: [Odog Naid Velig](../odog-naid/) (the Seven Wonders), [Partham Alexandria](../partham-alexandria/) (the Library of Alexandria).
 </details>

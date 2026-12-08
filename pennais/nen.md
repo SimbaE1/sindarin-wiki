@@ -42,7 +42,7 @@ Io nen ring, heleg. Io nen born, fanu. Nen, heleg a fanu: mîn nad mi neledh cai
 
 ## I Gorod Nen
 
-Anor ora i nen mi 'aear, ah i nen eria na venel. Mi venel, i nen gâr fain. O fain, ross dhanna na Amar. I nen hiria mi hîr na 'aear, ah i nen aderia.
+Anor ora i nen mi 'aear, ah i nen eria na venel. Mi venel, i nen gâr fain. O fain, ross dhanna na Amar. I nen hiria mi hîr na 'aear, ah i nen aderia: [râd nen](../rad-nen/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -53,5 +53,5 @@ Anor ora i nen mi 'aear, ah i nen eria na venel. Mi venel, i nen gâr fain. O fa
 When water is cold, it is ice. When water is hot, it is vapour. Water, ice and vapour: one thing in three shapes.
 
 ### The water circle
-The Sun heats the water in the sea, and the water rises to the sky. In the sky, the water makes clouds. From the clouds, rain falls to Earth. The water flows in rivers to the sea, and the water rises again.
+The Sun heats the water in the sea, and the water rises to the sky. In the sky, the water makes clouds. From the clouds, rain falls to Earth. The water flows in rivers to the sea, and the water rises again: [the water cycle](../rad-nen/).
 </details>

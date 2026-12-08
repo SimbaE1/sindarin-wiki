@@ -45,7 +45,7 @@ Calad Anor dôl na Amar mi doloth luig.
 
 ## Anor ah Amar
 
-Ilaurui Anor eria mi amrûn a dhanna mi annûn. Amar berna; i bernad gâr aur a dhû.
+Ilaurui Anor eria mi amrûn a dhanna mi annûn. Amar berna; i bernad gâr aur a dhû. [Naur Anor](../naur-anor/): i naur mi Anor.
 
 Amar renia os Anor mi în. Se i în.
 
@@ -68,7 +68,7 @@ The Sun is round and very great. The Sun is not stone; it is a great fire. The S
 The light of the Sun comes to Earth in eight minutes.
 
 ### The Sun and Earth
-Every day the Sun rises in the east and sets in the west. Earth turns; the turning makes day and night.
+Every day the Sun rises in the east and sets in the west. Earth turns; the turning makes day and night. [How the Sun shines](../naur-anor/): the fire in the Sun.
 
 Earth wanders around the Sun in a year. That is the year.
 

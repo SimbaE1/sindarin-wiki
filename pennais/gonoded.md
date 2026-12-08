@@ -23,7 +23,7 @@ words:
 
 ## Gwenyd
 
-Mi 'onoded, nediof a gerif o gwenyd: tâd a dâd: canad.
+Mi 'onoded, nediof a gerif o [gwenyd](../gwanod/): tâd a dâd: canad.
 
 ## Cent
 
@@ -43,7 +43,7 @@ Edain istui o gonoded: [Pythagoras](../pythagoras/), [Euclid](../euclid/), [Arch
 **Mathematics**: the knowledge of numbers and shapes.
 
 ### Numbers
-In mathematics, we count and make (things) from numbers: two and two: four.
+In mathematics, we count and make (things) from [numbers](../gwanod/): two and two: four.
 
 ### Shapes
 In mathematics, we know shapes: the circle and other shapes. *a² + b² = c²*: [Pythagoras](../pythagoras/) knew it.

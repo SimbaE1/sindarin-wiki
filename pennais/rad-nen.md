@@ -1,6 +1,6 @@
 ---
 layout: article
-title: Rad Nen
+title: Râd Nen
 english: The Water Cycle
 permalink: /pennais/rad-nen/
 icon: "🔄"
@@ -18,7 +18,7 @@ words:
   - [danna-, to fall, A, "→ dhanna after a noun"]
 ---
 
-**Rad Nen** ("the road of water"): nen mi Amar renia: o gaear na venel, o menel na 'aear.
+**Râd Nen** ("the road of water"): nen mi Amar renia: o gaear na venel, o menel na 'aear.
 
 ## Anor a 'Aear
 

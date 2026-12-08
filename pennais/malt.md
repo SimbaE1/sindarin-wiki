@@ -36,6 +36,10 @@ O lû anann, Edain gerir vîr a bant o malt. Malthen: carnen o malt.
 
 [Celeb](../celeb/) tinc nim a 'ail.
 
+## Malt mi Sindarin
+
+Mi Sindarin: [pant](../pant/) (money).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -49,4 +53,7 @@ For a long time, people have made jewels and money from gold. *Malthen*: made of
 
 ### Silver
 Silver is a white and bright metal.
+
+### Gold in Sindarin
+In Sindarin: [pant](../pant/) (money).
 </details>

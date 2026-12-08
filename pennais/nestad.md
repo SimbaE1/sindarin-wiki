@@ -33,7 +33,7 @@ Athor nesta Edain. Athor dîr i rhond a lasta i chûn.
 
 ## Paw
 
-Paw: rhond lhaew. Paw dôl o levain dae vîw, i ú-genif.
+Paw: rhond lhaew. Paw dôl o levain dae vîw, i ú-genif. Paw veleg: [Paw Vorn](../paw-vorn/).
 
 ## Athae
 
@@ -41,7 +41,7 @@ Athae: [salab](../salab/) egor nad i nesta baw. O lû anann, Edain nestar trî h
 
 ## Beriad
 
-Athor anna Edain nad i veria i rhond o paw. Se *beriad* (vaccine).
+Athor anna Edain nad i veria i rhond o paw. Se [*beriad*](../beriad/) (vaccine).
 
 ## Penicillin
 
@@ -56,13 +56,13 @@ Mi 1928, Alexander Fleming egin [*penicillin*](../penicillin/).
 A doctor heals people. A doctor looks at the body and listens to the heart.
 
 ### Sickness
-Sickness: a sick body. Sickness comes from very small animals, which we do not see.
+Sickness: a sick body. Sickness comes from very small animals, which we do not see. A great sickness: [the Black Death](../paw-vorn/).
 
 ### Medicine
 Medicine: a herb or a thing that heals sickness. For a long time, people have healed with herbs.
 
 ### Vaccine
-A doctor gives people a thing that protects the body from sickness. That is *beriad*, "protecting" (a vaccine).
+A doctor gives people a thing that protects the body from sickness. That is [*beriad*](../beriad/), "protecting" (a vaccine).
 
 ### Penicillin
 In 1928, Alexander Fleming saw (discovered) [penicillin](../penicillin/).

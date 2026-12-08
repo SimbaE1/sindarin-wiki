@@ -42,6 +42,10 @@ Io sîr or râd, Edain gerir ianu. Ianu: râd or nen.
 
 Hí, Edain reniar mi venel mi gair roval.
 
+## Reniad
+
+Mi Sindarin: [angroch](../angroch/) (train), [cair roval](../cair-roval/) (airplane), [râd Silk](../rad-silk/) (the Silk Road).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -61,4 +65,7 @@ When a river is on the road, people make a bridge. A bridge: a road over water.
 
 ### Roads in the sky
 Now people travel in the sky in winged ships (airplanes).
+
+### Travel
+In Sindarin: [angroch](../angroch/) (train), [cair roval](../cair-roval/) (airplane), [râd Silk](../rad-silk/) (the Silk Road).
 </details>

@@ -36,6 +36,10 @@ O lû iaur, Edain nediar lû trî Anor. Anorgaud: gaud i nedia lû trî 'wath An
 
 Amar dae iaur: os 4 500 000 000 în. Ilu dae iaur: os 13 800 000 000 în.
 
+## Lû mi Sindarin
+
+Mi Sindarin: [gaud lû](../gaud-lu/) (clock), [în](../in/) (year).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -49,4 +53,7 @@ From old times, people have counted time through the Sun. *Anorgaud* (sundial): 
 
 ### Old time
 Earth is very old: about 4,500,000,000 years. The universe is very old: about 13,800,000,000 years.
+
+### Time in Sindarin
+In Sindarin: [gaud lû](../gaud-lu/) (clock), [în](../in/) (year).
 </details>

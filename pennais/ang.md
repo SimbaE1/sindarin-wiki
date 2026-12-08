@@ -39,15 +39,19 @@ Mi enedh Amar, ang vorn. Edain chirir 'er mi 'ond, a gerir ang o ger mi naur.
 
 ## Gaes
 
-Gaes: ang a hath dae vîw o pruin. Gaes dae tharn.
+Gaes: ang a hath dae vîw o pruin. Gaes dae tharn. O ang, Edain gerir ['aes](../gaes/).
 
 ## Ang mi Hereg
 
 Ang mi hereg vín. Sereg caran trî ang.
 
-## Gaes
+## Naid o Ang
 
-O ang, Edain gerir ['aes](../gaes/).
+Mi Sindarin: [sigil](../sigil/) (knife), [thand](../thand/) (shield), [magnet](../magnet/) (magnet).
+
+## Lû Ang
+
+Mi Sindarin: [Lû Gond, Lû Rust, Lû Ang](../lu-gond/) (Stone, Bronze and Iron Ages).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -61,11 +65,14 @@ In the centre of Earth is hot iron. People find ore in stone, and make iron from
 A smith: a person who makes things from iron. The smith heats the iron in fire. Hot iron is soft. There the smith shapes knives and other things.
 
 ### Steel
-Steel: iron and a very small part of charcoal. Steel is very hard.
+Steel: iron and a very small part of charcoal. Steel is very hard. From iron, people make [steel](../gaes/).
 
 ### Iron in blood
 Iron is in our blood. Blood is red through iron.
 
-### Steel
-From iron, people make [steel](../gaes/).
+### Things of iron
+In Sindarin: [sigil](../sigil/) (knife), [thand](../thand/) (shield), [magnet](../magnet/) (magnet).
+
+### The Iron Age
+In Sindarin: [Lû Gond, Lû Rust, Lû Ang](../lu-gond/) (Stone, Bronze and Iron Ages).
 </details>

@@ -32,6 +32,10 @@ Mi [vinuial](../minuial/) ah [aduial](../aduial/), menel caran.
 
 Ab [ross](../ross/), mi venel, [eiliant](../eiliant/).
 
+## Menel mi Sindarin
+
+Mi Sindarin: [tinnu](../tinnu/) (twilight), [gwaew](../gwaew/) (storm, wind).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +49,7 @@ In the [morning](../minuial/) and [evening](../aduial/), the sky is red.
 
 ### Rainbow
 After [rain](../ross/), in the sky, a [rainbow](../eiliant/).
+
+### The sky in Sindarin
+In Sindarin: [tinnu](../tinnu/) (twilight), [gwaew](../gwaew/) (storm, wind).
 </details>

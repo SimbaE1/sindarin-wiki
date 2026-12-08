@@ -31,7 +31,7 @@ words:
 
 ## Ethuil, Laer, Iavas a Rhîw
 
-Mi în: [ethuil](../ethuil/), [laer](../laer/), [iavas](../iavas/) a [rhîw](../rhiw/).
+Mi în: [ethuil](../ethuil/), [laer](../laer/), [iavas](../iavas/) a [rhîw](../rhiw/) ([i lui în](../lui-in/)).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -42,5 +42,5 @@ Mi în: [ethuil](../ethuil/), [laer](../laer/), [iavas](../iavas/) a [rhîw](../
 The [Earth](../amar/) wanders around the [Sun](../anor/) in a year.
 
 ### Spring, summer, autumn and winter
-In a year: [spring](../ethuil/), [summer](../laer/), [autumn](../iavas/) and [winter](../rhiw/).
+In a year: [spring](../ethuil/), [summer](../laer/), [autumn](../iavas/) and [winter](../rhiw/) ([the seasons](../lui-in/)).
 </details>

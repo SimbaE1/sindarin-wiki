@@ -26,7 +26,7 @@ Lhŷg vedir levain vîw. Laew lhŷg guiar mi nôr vorn.
 
 ## Lhûg mi Sindarin
 
-Mi Sindarin, *lhûg* lhûg ah amlug (dragon).
+Mi Sindarin, *lhûg* lhûg ah amlug (dragon). [Lhŷg iaur](../lhyg-iaur/) (dinosaurs).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -37,5 +37,5 @@ Mi Sindarin, *lhûg* lhûg ah amlug (dragon).
 Snakes eat small animals. Many snakes live in hot lands.
 
 ### *Lhûg* in Sindarin
-In Sindarin, *lhûg* means both snake and dragon.
+In Sindarin, *lhûg* means both snake and dragon. [Ancient snakes](../lhyg-iaur/): dinosaurs.
 </details>

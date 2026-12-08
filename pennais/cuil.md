@@ -25,7 +25,7 @@ Cuil vinui 'ala mi 'aear, os 3 800 000 000 în nui hí.
 
 ## Naid dae Vîw
 
-Laew naid i guiar dae vîw: ú-genif.
+Laew naid i guiar dae vîw: ú-genif. Cuil 'ala o [cell](../cell/).
 
 ## Cuil mi Ilu?
 
@@ -40,7 +40,7 @@ Edain ú-istar: cuil mi rendir egil?
 The first life grew in the sea, about 3,800,000,000 years before now.
 
 ### Very small things
-Many living things are very small: we do not see (them).
+Many living things are very small: we do not see (them). Life grows from [cells](../cell/).
 
 ### Life in the universe?
 People do not know: is there life on other planets?

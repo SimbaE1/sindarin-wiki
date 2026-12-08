@@ -36,6 +36,10 @@ Mi mâr, Edain vedir, lerir a linnar.
 
 Laew bair a laew Edain: caras.
 
+## Bar mi Sindarin
+
+Mi Sindarin: [henneth](../henneth/) (window), [panas](../panas/) (floor).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -49,4 +53,7 @@ In a house, people eat, sleep and sing.
 
 ### City
 Many houses and many people: a city.
+
+### The house in Sindarin
+In Sindarin: [henneth](../henneth/) (window), [panas](../panas/) (floor).
 </details>

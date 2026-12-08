@@ -31,6 +31,10 @@ Aewin linnar. [Dúlin](../dulin/) linna mi dhû.
 
 O lû anann, Edain linnar. Mi laew [lem](../lam/), laew lind.
 
+## Lind mi Sindarin
+
+Mi Sindarin: [gannel](../gannel/) (harp).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -44,4 +48,7 @@ Birds sing. The [nightingale](../dulin/) sings at night.
 
 ### Songs and people
 For a long time, people have sung. In many [languages](../lam/), many songs.
+
+### Song in Sindarin
+In Sindarin: [gannel](../gannel/) (harp).
 </details>

@@ -24,7 +24,7 @@ words:
 
 ## Mi Enedh Anor
 
-Mi enedh Anor, i fanu (H) dae vorn a dhae lung: 15 000 000 °C. Ennas, tâd naid H gerir mîn nad He. Se anna galad a vôr.
+Mi enedh Anor, i fanu (H) dae vorn a dhae lung: 15 000 000 °C. Ennas, tâd [naid H](../atom/) gerir mîn nad He. Se anna galad a vôr.
 
 ## O Enedh na Venel
 
@@ -40,7 +40,7 @@ Mi Anor, H veleg. Ach ab 5 000 000 000 în, i H firatha, ah Anor firatha.
 **The Sun** does not burn like fire in wood. In the Sun there is another fire.
 
 ### In the centre of the Sun
-In the centre of the Sun, the gas (H, hydrogen) is very hot and very heavy (dense): 15,000,000 °C. There, two H things (atoms) make one He thing (helium). That gives light and heat.
+In the centre of the Sun, the gas (H, hydrogen) is very hot and very heavy (dense): 15,000,000 °C. There, two H things ([atoms](../atom/)) make one He thing (helium). That gives light and heat.
 
 ### From the centre to the sky
 The light runs from the centre of the Sun through the whole Sun, after many thousand years. After a long time, the Sun's light comes to Earth.

@@ -32,6 +32,10 @@ Rostaur: taur vorn, a ross dhanna ilaurui. Amazonas i rostaur veleg mi Amar.
 
 Toer annar ammen 'welu, nen a dawar.
 
+## Levain mi Daur
+
+Mi Sindarin: [aras](../aras/) (deer), [nigol](../nigol/) (mouse), [lhûg](../lhug/) (snake), [gwilwileth](../gwilwileth/) (butterfly).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -45,4 +49,7 @@ A rainforest: a hot forest, and rain falls every day. The Amazon is the great ra
 
 ### Forests and people
 Forests give us air, water and wood.
+
+### Animals in the forest
+In Sindarin: [aras](../aras/) (deer), [nigol](../nigol/) (mouse), [lhûg](../lhug/) (snake), [gwilwileth](../gwilwileth/) (butterfly).
 </details>

@@ -36,6 +36,10 @@ Munneg (calf): gach vîw.
 
 Mi Quenya, *mundo*: mund.
 
+## Levain Egil
+
+Mi Sindarin: [hunc](../hunc/) (pig), [hû](../hu/) (dog).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -49,4 +53,7 @@ Munneg (calf): a small cow.
 
 ### Mundo
 In Quenya, *mundo*: bull.
+
+### Other animals
+In Sindarin: [hunc](../hunc/) (pig), [hû](../hu/) (dog).
 </details>

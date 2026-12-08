@@ -29,6 +29,10 @@ words:
 
 Mi noss, Edain velir chîn a veriar chîn.
 
+## Noss mi Sindarin
+
+Mi Sindarin: [mellon](../mellon/) (friend).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -36,4 +40,7 @@ Mi noss, Edain velir chîn a veriar chîn.
 
 ### Family and people
 In a family, people love children and protect children.
+
+### Family in Sindarin
+In Sindarin: [mellon](../mellon/) (friend).
 </details>

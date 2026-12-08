@@ -48,6 +48,10 @@ Mi în 1945, gonodaud beleg sui mâr. Hí, gonodaud mîw: Edain gelir 'onodaud m
 
 Laew gonodoed mi rem veleg: i Rem Amar. Trî Rem Amar, gonodaud bêd na 'onodaud egel.
 
+## Gonodaud mi Sindarin
+
+Mi Sindarin: [lam gonodoed](../lam-gonodoed/) (programming languages).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -64,4 +68,7 @@ In the year 1945, a computer was as big as a house. Now a computer is small: peo
 
 ### The Earth-net
 Many computers are in a great net: the Internet ("Earth-net"). Through the Internet, a computer speaks to another computer.
+
+### The computer in Sindarin
+In Sindarin: [lam gonodoed](../lam-gonodoed/) (programming languages).
 </details>
