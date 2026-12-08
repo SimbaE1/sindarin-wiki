@@ -372,6 +372,7 @@
   pages:
   - alexander
   - aran
+  - ardh
   - beijing
   - charlemagne
   - egypt
@@ -397,6 +398,7 @@
   pages:
   - aran
   - ardh-mongol
+  - ardh
   - charlemagne
   - mali
   - mediterranean
@@ -517,6 +519,7 @@
   - africa
   - alaf
   - amsterdam
+  - ardh
   - argentina
   - asia
   - athens
@@ -532,6 +535,7 @@
   - cervantes
   - charlemagne
   - cuba
+  - dagor
   - dante
   - danube
   - delhi
@@ -1176,6 +1180,7 @@
   note: trî / object → gû
   pages:
   - cu
+  - dagor
 - sindarin: cuia-
   english: to live
   tag: A
@@ -1252,6 +1257,7 @@
   tag: A
   note: '[nd-]; starts the clause: no mutation'
   pages:
+  - dagor
   - napoleon
   - sparta
 - sindarin: dam
@@ -1332,6 +1338,7 @@
   note: '[nd-]; pl. dŷr; predicate: no mutation'
   pages:
   - africa
+  - ardh
   - argentina
   - asia
   - australia
@@ -1528,7 +1535,9 @@
   pages:
   - africa
   - amar
+  - ardh
   - asia
+  - dagor
   - europe
   - gwelu
   - iaf
@@ -1541,6 +1550,7 @@
   tag: A
   note: no mutation
   pages:
+  - ardh
   - bas
   - finnel
   - malen
@@ -2561,10 +2571,12 @@
   pages:
   - amar
   - annabon-iaur
+  - ardh
   - athens
   - cair
   - copernicus
   - czechia
+  - dagor
   - darwin
   - edinburgh
   - ghana
@@ -2815,6 +2827,7 @@
   note: before a plural noun, unmutated
   pages:
   - croatia
+  - dagor
   - ecuador
   - gaes
   - lin
@@ -3027,6 +3040,7 @@
   tag: A
   note: ''
   pages:
+  - dagor
   - lur
   - math
   - nestad
@@ -3329,6 +3343,12 @@
   note: a + soft → a vaethar
   pages:
   - greece
+- sindarin: maethad
+  english: fighting
+  tag: A
+  note: 'gerund of maetha- (A-verb: -d, as pernad)'
+  pages:
+  - dagor
 - sindarin: maf
   english: sheep
   tag: N
@@ -3347,6 +3367,7 @@
   tag: A
   note: 'pl. megyl (regular: final o → y) → object vegyl'
   pages:
+  - dagor
   - magol
   - thand
 - sindarin: malen
@@ -3844,10 +3865,10 @@
   - olympics
   - pechof
   - roch
-- sindarin: norad
+- sindarin: nored
   english: running
   tag: A
-  note: gerund of nor-
+  note: 'gerund of nor- (basic verb: -ed, as cared)'
   pages:
   - hun
 - sindarin: noriod
@@ -4434,6 +4455,7 @@
   note: r unchanged by soft mutation
   pages:
   - aran
+  - ardh
   - cleopatra
   - niw
   - ri
@@ -4890,6 +4912,7 @@
   tag: A
   note: th unchanged by soft mutation
   pages:
+  - dagor
   - thand
 - sindarin: tharn
   english: hard, rigid

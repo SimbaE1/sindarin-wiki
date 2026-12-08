@@ -25,7 +25,7 @@ Mi 1804, Napoleon: aran France.
 
 ## Waterloo
 
-Mi 1815, dagor Waterloo.
+Mi 1815, [dagor](../dagor/) Waterloo.
 
 ## Saint Helena
 
@@ -40,7 +40,7 @@ Ab Waterloo, Napoleon mi [dol](../tol/) *Saint Helena*.
 In 1804, Napoleon: king of France.
 
 ### Waterloo
-In 1815, the battle of Waterloo.
+In 1815, the [battle](../dagor/) of Waterloo.
 
 ### Saint Helena
 After Waterloo, Napoleon on the [island](../tol/) of *Saint Helena*.

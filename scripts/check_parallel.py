@@ -4,7 +4,7 @@ import glob, re, sys
 
 def sentences(t):
     t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)   # links → text
-    t = re.sub(r"\d[\d.,]*", "0", t)                 # 1.5, 14,000
+    t = re.sub(r"\d+(?:[.,]\d+)*", "0", t)          # 1.5, 14,000 (a full stop after a number still ends the sentence)
     t = t.replace('…', '...')
     return len(re.findall(r"[.!?](?:\s|$)", t.replace('...', '.')))
 
@@ -24,3 +24,4 @@ for f in files:
         if sentences(x) != sentences(y):
             print(f, f'section {i}: {sentences(x)} vs {sentences(y)} sentences'); bad += 1
 print('all parallel' if not bad else f'{bad} mismatch(es)')
+sys.exit(1 if bad else 0)

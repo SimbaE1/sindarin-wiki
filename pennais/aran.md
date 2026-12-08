@@ -28,7 +28,7 @@ Mi lû iaur, laew erain: mi [Egypt](../egypt/), mi [Persia](../persia/), mi [Mal
 
 ## Aran mi Sindarin
 
-Mi Sindarin: [rî](../ri/) (crown), [corf](../corf/) (ring).
+Mi Sindarin: [rî](../ri/) (crown), [corf](../corf/) (ring), [ardh](../ardh/) (realm).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -42,5 +42,5 @@ In the old time, many kings: in [Egypt](../egypt/), in [Persia](../persia/), in 
 [Cleopatra](../cleopatra/): queen in Egypt. Elizabeth I: queen in [England](../england/).
 
 ### Kings in Sindarin
-In Sindarin: [rî](../ri/) (crown), [corf](../corf/) (ring).
+In Sindarin: [rî](../ri/) (crown), [corf](../corf/) (ring), [ardh](../ardh/) (realm).
 </details>

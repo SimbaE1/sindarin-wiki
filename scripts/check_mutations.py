@@ -12,6 +12,9 @@ import glob, re, sys
 import os
 # m- headwords from the word list (plain regex: this script runs without pyyaml).
 _GOB = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '_data', 'gobeth.yml')
+# Basic (non -a) verb stems from the word list: their gerund is -ed (cened, nored, peded), never -ad.
+_BASIC = {v.lower() for v in re.findall(r"^- sindarin: ([^\s'\"]+)-$", open(_GOB).read(), re.M) if not v.endswith('a')}
+_UNMUT = [("v","b"),("v","m"),("dh","d"),("'","g"),("g","c"),("b","p"),("d","t"),("ch","h"),("n","d"),("m","b"),("ph","p"),("th","t"),("'w","gw"),("","")]
 M_HEAD = sorted(set(re.findall(r"^- sindarin: (m[^\s'\"]+)$", open(_GOB).read(), re.M))) or ['menel']
 
 MUTABLE = "bcdghmptsBCDGHMPTS"
@@ -168,6 +171,10 @@ for f in files:
         # A known b/d/g base form right after a verb is an unmutated object (gerir gaes → gerir 'aes).
         for m in re.finditer(VERBS + r"\s+(" + "|".join(BASE) + r")\b", line):
             print(f"{f}\tobj-base\t{m.group(0)} (object after verb: soften)")
+        for m in re.finditer(r"(?<![\w'])([\w'âêîôûŷ]+)ad\b", line):
+            st = m.group(1).lower()
+            if any(st.startswith(x) and y + st[len(x):] in _BASIC for x, y in _UNMUT):
+                print(f"{f}\tgerund-ed\t{m.group(0)} (basic verb: gerund in -ed, as cared)")
         # felf is the NS coinage 'feeling'; 'wave(s)' is singular falf (plural unattested).
         for m in re.finditer(r"\b[Ff]elf\b", line):
             print(f"{f}\tfelf\t{m.group(0)} (use falf: felf means 'feeling')")

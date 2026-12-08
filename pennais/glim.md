@@ -21,7 +21,7 @@ words:
 
 **Glim** (voice): [gwelu](../gwelu/) o [thuiol](../thuiol/).
 
-## Pedad
+## Peded
 
 Trî 'lim, Edain bedir mi [lam](../lam/).
 

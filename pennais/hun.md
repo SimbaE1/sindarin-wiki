@@ -27,7 +27,7 @@ words:
   - [col-, to carry, A, "3sg côl → gôl"]
   - [thuiol, "lungs (lit. 'breathing [thing]')", C, "thuia- + -ol"]
   - [padrad, walking, A, "gerund of padra-"]
-  - [norad, running, A, "gerund of nor-"]
+  - [nored, running, A, "gerund of nor- (basic verb: -ed, as cared)"]
   - [thalion, strong, A, ""]
   - [athor, doctor, N, "Paul Strack"]
   - [lasta-, to listen, A, ""]
@@ -52,7 +52,7 @@ Mi chûn, canad saith. Tâd saith chorthar hereg na thuiol; ennas i hereg nâb '
 
 ## Hûn Thalion
 
-Padrad a norad gerir chûn thalion. Athor lasta i chûn.
+Padrad a nored gerir chûn thalion. Athor lasta i chûn.
 
 ## Hûn, Gûr
 
