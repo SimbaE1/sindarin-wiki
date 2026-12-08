@@ -138,11 +138,11 @@ for f in files:
         for m in re.finditer(r"\b[Aa]b \[?[A-Z'][\wâêîôûŷ']*", line):
             print(f"{f}\tab-place\t{m.group(0)} (ab = 'after', not 'by')")
         # mi/na/trî/or/pen soften p/t/c: an unmutated lowercase p/t/c word after them is an error (mi parf → mi barf).
-        for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en) \[?([ptc](?!h)[a-zâêîôûŷ']+)", line):
+        for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en|[Dd]ae) \[?([ptc](?!h)[a-zâêîôûŷ']+)", line):
             print(f"{f}\tprep-ptc\t{m.group(0)} (soft: p→b, t→d, c→g)")
         # Word-list headwords in m- soften to v- after soft triggers (mi menel → mi venel, a mîr → a vîr).
         # [mb-] words are headed b- (bâr → mi mâr), so they are not in M_HEAD and stay allowed.
-        for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en|[Aa]|[Ss]ui) \[?(" + "|".join(map(re.escape, M_HEAD)) + r")\b", line):
+        for m in re.finditer(r"\b([Mm]i|[Nn]a|trî|[Oo]r|[Pp]en|[Aa]|[Ss]ui|[Dd]ae) \[?(" + "|".join(map(re.escape, M_HEAD)) + r")\b", line):
             print(f"{f}\tm-soft\t{m.group(0)} (m → v after a soft trigger)")
         # A known b/d/g base form right after a verb is an unmutated object (gerir gaes → gerir 'aes).
         for m in re.finditer(VERBS + r"\s+(" + "|".join(BASE) + r")\b", line):
@@ -167,7 +167,7 @@ for f in files:
                 print(f"{f}\to-soft\t{m.group(0)} (→ {base}?)")
         # Words that begin with h- in their own right soften to ch- (a hîn → a chîn, Rem a Chail).
         # Words that could be softened s- words (hîr < sîr, hing < sing) are skipped.
-        for m in re.finditer(r"(?<![\w'])(a|mi|na|or|trî|ab|pen|sui|" + VERBS[1:-1] + r") \[?(h[\wâêîôûŷ']*)", line, re.I):
+        for m in re.finditer(r"(?<![\w'])(a|mi|na|or|trî|ab|pen|sui|dae|" + VERBS[1:-1] + r") \[?(h[\wâêîôûŷ']*)", line, re.I):
             w = m.group(2).lower()
             if w in H_BASE and ('s' + w[1:] not in GOBETH or 's' + w[1:] in ('sui', 'sîn', 'sen')):
                 print(f"{f}\th-soft\t{m.group(0)} (→ ch{w[1:]})")

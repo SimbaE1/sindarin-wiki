@@ -17,7 +17,7 @@ words:
   - [aedh, nest, E, ""]
 ---
 
-**Thoron** aew veleg a thalion. Thoron 'wîl orchal a gên dae hae.
+**Thoron** aew veleg a thalion. Thoron 'wîl orchal a gên dae chae.
 
 ## Cuil Thoron
 

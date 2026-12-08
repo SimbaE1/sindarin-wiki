@@ -16,7 +16,7 @@ words:
   - [cen-, to see, A, "3sg cên; relative i gên"]
   - [ind, "mind, inner thought", A, ""]
   - [muig, cat, N, "Fiona Jallings"]
-  - [hae, far, A, ""]
+  - [hae, far, A, "dae + soft → dae chae"]
   - [thoron, eagle, A, ""]
 ---
 
@@ -32,7 +32,7 @@ Crui hîn: luin, baran, calen egor mith.
 
 ## Hîn Levain
 
-Thoron gên dae hae. Muig gên mi dhû.
+Thoron gên dae chae. Muig gên mi dhû.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
