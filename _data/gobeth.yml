@@ -82,6 +82,7 @@
   - ael
   - alph
   - aztec
+  - bolivia
   - finland
   - hal
   - israel
@@ -541,6 +542,7 @@
   - kenya
   - lisbon
   - london
+  - madagascar
   - madrid
   - mexico-city
   - mississippi
@@ -569,6 +571,7 @@
   - south-america
   - sweden
   - sydney
+  - tanzania
   - thailand
   - tokyo
   - torchal
@@ -851,8 +854,10 @@
   - beijing
   - belgium
   - berlin
+  - bolivia
   - brazil
   - buenos-aires
+  - bulgaria
   - cairo
   - canada
   - cape-town
@@ -860,6 +865,7 @@
   - carthage
   - charlemagne
   - constantinople
+  - croatia
   - cuba
   - czechia
   - dante
@@ -882,11 +888,13 @@
   - israel
   - istanbul
   - italy
+  - jamaica
   - jerusalem
   - kenya
   - kyoto
   - lisbon
   - london
+  - madagascar
   - madrid
   - mexico-city
   - mississippi
@@ -916,6 +924,7 @@
   - sweden
   - sydney
   - tan
+  - tanzania
   - thailand
   - tokyo
   - toronto
@@ -1148,6 +1157,7 @@
   - ganges
   - greenland
   - imlad
+  - madagascar
   - meleth
   - nigol
   - pechof
@@ -1293,13 +1303,16 @@
   - austria
   - bas
   - belgium
+  - bolivia
   - brazil
+  - bulgaria
   - cabor
   - calen
   - canada
   - chile
   - cleopatra
   - colombia
+  - croatia
   - czechia
   - danube
   - denmark
@@ -1349,6 +1362,7 @@
   - spain
   - sweden
   - switzerland
+  - tanzania
   - thailand
   - turkey
   - ukraine
@@ -1802,12 +1816,15 @@
   pages:
   - amazonas
   - brass
+  - bulgaria
   - columbus
+  - croatia
   - danube
   - denmark
   - gaearon
   - gandhi
   - iceland
+  - jamaica
   - mediterranean
   - mississippi
   - nen
@@ -1831,6 +1848,7 @@
   - gaearon
   - ganges
   - indian-ocean
+  - madagascar
   - new-zealand
   - north-america
   - pacific
@@ -2723,6 +2741,7 @@
   tag: E
   note: before a plural noun, unmutated
   pages:
+  - croatia
   - gaes
   - lin
   - sparta
@@ -2745,14 +2764,17 @@
   - bangkok
   - belgium
   - berlin
+  - bolivia
   - brazil
   - buenos-aires
+  - bulgaria
   - cairo
   - canada
   - cape-town
   - cervantes
   - chile
   - colombia
+  - croatia
   - cuba
   - czechia
   - dante
@@ -2776,12 +2798,14 @@
   - israel
   - istanbul
   - italy
+  - jamaica
   - jerusalem
   - kenya
   - kyoto
   - lam
   - lind
   - lisbon
+  - madagascar
   - madrid
   - mexico-city
   - mongolia
@@ -2805,6 +2829,7 @@
   - south-africa
   - sweden
   - switzerland
+  - tanzania
   - thailand
   - tolkien
   - toronto
@@ -2874,6 +2899,7 @@
   - kenya
   - laboth
   - levain
+  - madagascar
   - mund
   - pechof
   - raw
@@ -3879,6 +3905,7 @@
   - andes
   - argentina
   - asia
+  - bolivia
   - carthage
   - edinburgh
   - fuji
@@ -3891,6 +3918,7 @@
   - peru
   - scotland
   - switzerland
+  - tanzania
   - wales
 - sindarin: orod heleg
   english: iceberg (lit. 'mountain of ice')
@@ -4502,6 +4530,7 @@
   note: → hiria (after subject)
   pages:
   - agladvalt
+  - bulgaria
   - cairo
   - danube
   - ganges
@@ -4964,6 +4993,7 @@
   - australia
   - aztec
   - chile
+  - croatia
   - cuba
   - denmark
   - greenland
@@ -4971,6 +5001,8 @@
   - indian-ocean
   - indonesia
   - ireland
+  - jamaica
+  - madagascar
   - mediterranean
   - mexico-city
   - napoleon
