@@ -30,7 +30,7 @@ Mi 1453, Edain Ottoman oduler, a Constantinople dhannant.
 
 ## Hí
 
-Hí, Istanbul: caras veleg.
+Hí, [Istanbul](../istanbul/): caras veleg.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -44,5 +44,5 @@ In 330, King (Emperor) Constantine made the city.
 In 1453, the Ottoman people came, and Constantinople fell.
 
 ### Now
-Now, Istanbul: a great city.
+Now, [Istanbul](../istanbul/): a great city.
 </details>

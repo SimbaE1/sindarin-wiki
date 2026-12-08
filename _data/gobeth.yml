@@ -85,10 +85,12 @@
   - finland
   - hal
   - israel
+  - mexico-city
   - scotland
   - sir
   - sommor
   - switzerland
+  - toronto
 - sindarin: aes
   english: cooked food
   tag: E
@@ -516,6 +518,7 @@
   - cuba
   - dante
   - danube
+  - delhi
   - denmark
   - ethiopia
   - europe
@@ -527,10 +530,12 @@
   - iran
   - iraq
   - ireland
+  - istanbul
   - kenya
   - lisbon
   - london
   - madrid
+  - mexico-city
   - mississippi
   - morocco
   - moscow
@@ -559,6 +564,7 @@
   - thailand
   - tokyo
   - torchal
+  - toronto
   - ukraine
   - united-states
   - venice
@@ -842,6 +848,7 @@
   - czechia
   - dante
   - danube
+  - delhi
   - denmark
   - dublin
   - edain
@@ -857,12 +864,15 @@
   - iraq
   - ireland
   - israel
+  - istanbul
   - italy
+  - jerusalem
   - kenya
   - kyoto
   - lisbon
   - london
   - madrid
+  - mexico-city
   - mississippi
   - morocco
   - moscow
@@ -891,6 +901,7 @@
   - tan
   - thailand
   - tokyo
+  - toronto
   - troy
   - turkey
   - ukraine
@@ -1489,7 +1500,7 @@
 - sindarin: enedh
   english: middle, centre, core
   tag: A
-  note: ''
+  note: 'mi + soft: vowel unchanged'
   pages:
   - amar
   - atom
@@ -1497,6 +1508,7 @@
   - dath-vorn
   - enedh-amar
   - lungthaes
+  - madrid
   - naur-anor
 - sindarin: eneg
   english: six
@@ -2446,7 +2458,9 @@
   - grand-canyon
   - israel
   - italy
+  - jerusalem
   - kyoto
+  - mexico-city
   - mexico
   - pakistan
   - turkey
@@ -2502,6 +2516,7 @@
   - iaeth
   - indian-ocean
   - iraq
+  - istanbul
   - korea
   - mediterranean
   - mesopotamia
@@ -2703,6 +2718,7 @@
   - cuba
   - czechia
   - dante
+  - delhi
   - denmark
   - dublin
   - edinburgh
@@ -2720,13 +2736,16 @@
   - iraq
   - ireland
   - israel
+  - istanbul
   - italy
+  - jerusalem
   - kenya
   - kyoto
   - lam
   - lind
   - lisbon
   - madrid
+  - mexico-city
   - mongolia
   - morocco
   - moscow
@@ -2749,6 +2768,7 @@
   - switzerland
   - thailand
   - tolkien
+  - toronto
   - ukraine
   - united-states
   - vienna
@@ -4899,6 +4919,7 @@
   - indonesia
   - ireland
   - mediterranean
+  - mexico-city
   - napoleon
   - naurorod
   - new-zealand

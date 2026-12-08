@@ -32,7 +32,7 @@ Mi forod Canada, [heleg](../loss/) a [loss](../loss/).
 
 ## Toronto
 
-[Caras](../caras/) veleg mi Canada: Toronto.
+[Caras](../caras/) veleg mi Canada: [Toronto](../toronto/).
 
 ## Levain
 
@@ -50,7 +50,7 @@ The languages of Canada: English and French.
 In the north of Canada, [ice](../loss/) and [snow](../loss/).
 
 ### Toronto
-A great [city](../caras/) in Canada: Toronto.
+A great [city](../caras/) in Canada: [Toronto](../toronto/).
 
 ### Animals
 In Canada, the [bear](../brog/) and the [wolf](../draug/).
