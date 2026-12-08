@@ -189,6 +189,12 @@
   - apollo-11
   - copernicus
   - in
+- sindarin: amlug
+  english: dragon
+  tag: A
+  note: 'ah + vowel: ah amlug'
+  pages:
+  - lhug
 - sindarin: ammen
   english: to us, for us
   tag: A
@@ -1044,6 +1050,12 @@
   - tolkien
   - uranus
   - wales
+- sindarin: cened
+  english: sight, seeing
+  tag: A
+  note: 'gerund of cen- (-ed, as cared); adj. after it softens: cened chaer'
+  pages:
+  - tirgaud
 - sindarin: cenedril
   english: mirror; screen
   tag: C
@@ -1964,6 +1976,7 @@
   - galas
   - glist
   - mornechui
+  - niw
 - sindarin: ganna-
   english: to play a harp
   tag: A
@@ -2638,6 +2651,12 @@
   - grand-canyon
   - imlad
   - norway
+- sindarin: imp
+  english: twelve
+  tag: A
+  note: ''
+  pages:
+  - gwanod
 - sindarin: în
   english: year
   tag: A
@@ -3456,6 +3475,12 @@
   pages:
   - elchith
   - ilu
+- sindarin: minib
+  english: eleven
+  tag: A
+  note: ''
+  pages:
+  - gwanod
 - sindarin: minui
   english: first
   tag: A

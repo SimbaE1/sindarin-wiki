@@ -20,6 +20,7 @@ words:
   - [och, egg, E, "pl. ych"]
   - [ast, "dust; pollen", A, ""]
   - [iâf, fruit, N, ""]
+  - [galas, "plant, growth", A, "pl. gelais"]
 ---
 
 **Nîw** lavan vîw roval. Niwrim guiar mi 'waith veleg. I niwrim gerir 'lî.

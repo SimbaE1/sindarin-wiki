@@ -25,6 +25,8 @@ words:
   - [gonoded, "counting; mathematics", N, "David Salo"]
   - [taphaen, twenty, N, "Elaran, Fiona Jallings"]
   - [methed, end, A, "pen + soft → pen vethed"]
+  - [minib, eleven, A, ""]
+  - [imp, twelve, A, ""]
 ---
 
 **Gwanod** peth an nediad naid. Nediof mi 'wenyd.

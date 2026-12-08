@@ -17,9 +17,10 @@ words:
   - [tir-, "to watch, look at", A, ""]
   - [haer, "far, remote", A, "→ chaer"]
   - [elchith, "galaxy", N, "Ellanto"]
+  - [cened, "sight, seeing", A, "gerund of cen- (-ed, as cared); adj. after it softens: cened chaer"]
 ---
 
-**Tîrgaud** ("tîr-gaud", watch-device): gaud i anna ammen cenad haer.
+**Tîrgaud** ("tîr-gaud", watch-device): gaud i anna ammen cened chaer.
 
 ## Galileo
 

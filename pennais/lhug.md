@@ -12,6 +12,7 @@ facts:
   - [Tâl, "ú (none)"]
 words:
   - [lhûg, "snake, serpent", A, "pl. lhŷg; also 'dragon'"]
+  - [amlug, dragon, A, "ah + vowel: ah amlug"]
   - [tâl, foot, A, "pen + soft → pen dâl"]
   - [cef, "soil, earth", A, "or + soft → or gef"]
   - [lim, quick, A, ""]

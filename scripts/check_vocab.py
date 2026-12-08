@@ -23,7 +23,7 @@ for path in glob.glob('pennais/*.md'):
         known.update(t.rstrip('-') for t in re.findall(TOKEN, text))
 known |= {'a', 'ah', 'i', 'in', 'o', 'os', 'mi', 'na', 'or', 'trî', 'ab', 'pen', 'sui', 'an', 'egor', 'dae',
           'hí', 'ú', 'ach', 'io', 'nui', 'dín', 'hon', 'sen', 'pi', 'avo', 'lû', 'ilaurui', 'mîn', 'tâd',
-          'neledh', 'canad', 'leben', 'eneg', 'odog', 'toloth', 'neder', 'pae', 'meneg', 'în', 'bc', 'm', 'km'}
+          'neledh', 'canad', 'leben', 'eneg', 'odog', 'toloth', 'neder', 'pae', 'meneg', 'în', 'bc', 'm', 'km', 'cm', 'kg', 'díro', 'van'}  # van: Ludwig van Beethoven  # díro: avo díro, the style guide's own example
 
 UNMUT = [("v", "b"), ("v", "m"), ("dh", "d"), ("'", "g"), ("g", "c"), ("b", "p"), ("d", "t"), ("h", "s"),
          ("ch", "h"), ("n", "d"), ("m", "b"), ("ñ", "g"), ("ph", "p"), ("th", "t"), ("l", "lh"), ("r", "rh"),
@@ -44,6 +44,14 @@ def stems(w):
         out.append(w[:-2])
     if w.endswith('ant'):
         out.append(w[:-3] + 'a')
+    if w.endswith('of'):        # 'we' of A-verbs: istof, cuiof (style guide 10)
+        out.append(w[:-2] + 'a')
+    if w.endswith('if'):        # 'we' of basic verbs: cenif; i-affected stem as 3pl: gerif ~ gerir
+        out += [w[:-2], w[:-1] + 'r']
+    if w.endswith('og') or w.endswith('ol'):   # 'you' of A-verbs: annog, anírog
+        out.append(w[:-2] + 'a')
+    if w.endswith('o'):         # imperative: tiro, nesto
+        out += [w[:-1], w[:-1] + 'a']
     return [x for x in out if x]
 
 
@@ -51,12 +59,13 @@ files = sys.argv[1:] or sorted(f for f in glob.glob('pennais/*.md') if not f.end
 for f in files:
     body = open(f, encoding='utf-8').read().split('---', 2)[2].split('<details')[0]
     body = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body)  # links → their text
+    body = re.sub(r"\*\*([^*\n]+)\*\*", r"\1", body)  # bold first, so its stars do not pair with italics
     body = re.sub(r"\*[^*\n]+\*", " ", body)              # italics: loans, quoted words
     body = re.sub(r"\([^)]*\)", " ", body)                 # bracketed English glosses
     for line in body.split('\n'):
         if line.startswith('|'):
             continue
-        for w in re.findall(r"(?<![\w'])['\w][\wâêîôûŷ']*", line):
+        for w in re.findall(r"(?<![\w'-])['\w][\wâêîôûŷ']*", line):
             if w[0].isupper():
                 continue
             if not any(ok(x) for x in stems(w.lower())):
