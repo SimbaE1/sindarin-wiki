@@ -266,6 +266,7 @@
   - ang
   - angroch
   - gaes
+  - lu-gond
   - magnet
   - magol
   - sereg
@@ -775,6 +776,7 @@
   - glist
   - grand-canyon
   - kepler
+  - lu-gond
   - mediterranean
   - mirybin
   - new-zealand
@@ -1403,6 +1405,7 @@
   note: pl. egil
   pages:
   - amar
+  - lu-gond
   - lungthaes
 - sindarin: egor
   english: or
@@ -1769,6 +1772,7 @@
   pages:
   - ang
   - gaes
+  - lu-gond
 - sindarin: gail
   english: bright
   tag: A
@@ -2000,6 +2004,7 @@
   - gond
   - grand-canyon
   - ithil
+  - lu-gond
   - michelangelo
   - naeag
   - pluto
@@ -2471,6 +2476,7 @@
   pages:
   - genediad
   - in
+  - lu-gond
   - lu
 - sindarin: ind
   english: mind, inner thought
@@ -2519,6 +2525,7 @@
   note: ''
   pages:
   - falf-veleg
+  - lu-gond
   - lu-heleg
 - sindarin: ist
   english: knowledge
@@ -2541,6 +2548,7 @@
   - gelaidh-iaur
   - gonoded
   - kepler
+  - lu-gond
   - naur
   - neptune
   - pythagoras
@@ -2598,6 +2606,7 @@
   tag: E
   note: 'ᴺS. [G.]; a + soft: l unchanged'
   pages:
+  - lu-gond
   - rust
 - sindarin: laer
   english: summer
@@ -2940,6 +2949,7 @@
   - grand-canyon
   - hun
   - ilu
+  - lu-gond
   - lu
   - rhiw
 - sindarin: lû goed
@@ -3359,6 +3369,7 @@
   - aristotle
   - greece
   - hunc
+  - lu-gond
   - lungthaes
   - nen
   - odog-naid
@@ -3398,6 +3409,7 @@
   - gaes
   - iceland
   - london
+  - lu-gond
   - naur
   - tin
 - sindarin: naurorod
@@ -3589,9 +3601,10 @@
 - sindarin: nui
   english: before
   tag: E
-  note: ''
+  note: time only
   pages:
   - bach
+  - lu-gond
   - norn
 - sindarin: nuin
   english: under
@@ -4210,6 +4223,7 @@
   note: S.; r unchanged by soft mutation
   pages:
   - agladvalt
+  - lu-gond
   - rem-amar
   - rust
   - tinc
@@ -4480,8 +4494,9 @@
 - sindarin: teithad
   english: writing
   tag: A
-  note: gerund of teitha-
+  note: 'object: t → d'
   pages:
+  - lu-gond
   - parf
   - pess
   - teithad
@@ -4560,6 +4575,7 @@
   - ereg
   - gaes
   - gond
+  - lu-gond
   - mir
   - nelig
 - sindarin: theinas
@@ -4664,6 +4680,7 @@
   pages:
   - gaes
   - korea
+  - lu-gond
   - malt
   - pant
   - rust
