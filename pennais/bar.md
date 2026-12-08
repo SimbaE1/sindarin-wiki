@@ -26,7 +26,7 @@ words:
 
 ## Saith Bâr
 
-Mi mâr, fend, rem, tobas a banas. Edain gerir mair o gond, o tawar egor o cef.
+Mi mâr, fend, rem, [tobas](../tobas/) a banas. Edain gerir mair o gond, o tawar egor o cef.
 
 ## Mi Mâr
 

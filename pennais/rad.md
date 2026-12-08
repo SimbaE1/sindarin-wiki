@@ -32,7 +32,7 @@ Edain Rome agorer laew raid o gond: os 80 000 km.
 
 ## Noriod
 
-Hí, laew noriod reniar or râd.
+Hí, laew [noriod](../noriod/) reniar or râd.
 
 ## Ianu
 

@@ -27,7 +27,7 @@ Os 20 000 în nui hí, heleg doba laew dŷr: Europe, America Forod.
 
 ## Levain Lû Heleg
 
-Levain velig guiar: Mammoth a Smilodon. Mammoth: annabon iaur.
+Levain velig guiar: Mammoth a Smilodon. Mammoth: [annabon iaur](../annabon-iaur/).
 
 ## Edain a Lû Heleg
 

@@ -35,7 +35,7 @@ Mi enedh Amar, ang vorn. Edain chirir 'er mi 'ond, a gerir ang o ger mi naur.
 
 ## Tân
 
-Tân: adan i gâr naid o ang. Tân ora i ang mi naur. Ang vorn moe. Ennas i dân echad gerf a naid egil.
+[Tân](../tan/): adan i gâr naid o ang. Tân ora i ang mi naur. Ang vorn moe. Ennas i dân echad gerf a naid egil.
 
 ## Gaes
 

@@ -21,7 +21,7 @@ words:
   - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
-**Eiliant** (egor *Ninniach*): crui mi venel, ab ross. *Eiliant* "ianu mi venel".
+**Eiliant** (egor *Ninniach*): crui mi venel, ab ross. *Eiliant* "[ianu](../ianu/) mi venel".
 
 ## Calad a Ross
 

@@ -25,7 +25,7 @@ words:
   - [ista-, to know, E, "past istas (EtyAC; archaic †sint)"]
 ---
 
-**Agladvalt** ("aglad-balt", lightning-force) i valt mi aglad. Aglad i agladvalt mi venel. Tîn: agladvalt vîw.
+**Agladvalt** ("aglad-balt", lightning-force) i valt mi aglad. Aglad i agladvalt mi venel. [Tîn](../tin/): agladvalt vîw.
 
 ## Agladvalt mi Mair
 

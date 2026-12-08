@@ -41,7 +41,7 @@ I ess *randir*: "i renia". Edain genir rendir mi venel: gil i reniar. Toloth ren
 
 ## Cant Amar
 
-Amar corn. Mi enedh Amar, ang vorn. Or i enedh, gond vorn a hiriol. Or i 'ond hiriol, i gef: gond tharn a gef. Mi gef cuiof.
+Amar corn. Mi [enedh Amar](../enedh-amar/), ang vorn. Or i enedh, gond vorn a hiriol. Or i 'ond hiriol, i gef: gond tharn a gef. Mi gef cuiof.
 
 Nen doba hath veleg Amar; dôr i sath egel.
 

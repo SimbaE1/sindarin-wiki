@@ -29,7 +29,7 @@ words:
 
 ## Falf a Laud
 
-Gwae gâr falf. Ithil thâg i 'aearon; i thaes gâr i laud.
+Gwae gâr falf. Ithil thâg i 'aearon; i thaes gâr i [laud](../laud/).
 
 ## Cuil mi 'Aearon
 
@@ -46,6 +46,10 @@ Mi Amar, leben gaearon. Gaearon veleg: Pacific. Pacific doba hath veleg Amar. Le
 ## Cirion
 
 [Cirion](../cirion/) renia or 'aearon.
+
+## Gaearon mi Sindarin
+
+Mi Sindarin: [gwimmaf](../gwimmaf/) (whale), [uil](../uil/) (seaweed), [half](../half/) (seashell), [brass](../brass/) (cliff).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -66,4 +70,7 @@ On Earth there are five oceans. The great ocean: the Pacific. The Pacific covers
 
 ### Sailors
 A [sailor](../cirion/) sails over the ocean.
+
+### The ocean in Sindarin
+In Sindarin: [gwimmaf](../gwimmaf/) (whale), [uil](../uil/) (seaweed), [half](../half/) (seashell), [brass](../brass/) (cliff).
 </details>

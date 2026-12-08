@@ -22,7 +22,7 @@ words:
 
 ## Aglad a Lhôn
 
-Ab aglad, lhôn veleg. Calad dôl lim, ach i lhôn dôl ab lû.
+Ab aglad, [lhôn](../lhon/) veleg. Calad dôl lim, ach i lhôn dôl ab lû.
 
 ## Aglad a 'Elaidh
 

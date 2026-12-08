@@ -37,7 +37,7 @@ Paw: rhond lhaew. Paw dôl o levain dae vîw, i ú-genif.
 
 ## Athae
 
-Athae: salab egor nad i nesta baw. O lû anann, Edain nestar trî halab.
+Athae: [salab](../salab/) egor nad i nesta baw. O lû anann, Edain nestar trî halab.
 
 ## Beriad
 

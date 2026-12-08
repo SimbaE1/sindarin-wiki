@@ -24,7 +24,7 @@ Gwae, nen a lû anann gerir ast o gond.
 
 ## Ast mi Amar
 
-Ast mi falas a vi nôr barch.
+Ast mi [falas](../falas/) a vi nôr barch.
 
 ## Sahara
 

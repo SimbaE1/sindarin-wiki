@@ -17,7 +17,7 @@ words:
   - [annûn, "sunset, west", A, "mi: no change (vowel)"]
 ---
 
-**Aduial** (evening): i lû imbe aur a dhû.
+**Aduial** (evening): i [lû](../lu/) imbe aur a dhû.
 
 ## Annûn
 

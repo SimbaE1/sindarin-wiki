@@ -25,7 +25,7 @@ words:
   - [bâr, house, A, "[mb-] pl. bair; mi + soft → mi mair"]
 ---
 
-**Draug** hû taur. Droeg guiar mi 'waith, a farar levain.
+**Draug** [hû](../hu/) taur. Droeg guiar mi 'waith, a farar levain.
 
 ## Cuil Droeg
 

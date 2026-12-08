@@ -33,11 +33,15 @@ words:
 
 Aewin gerir aedh mi 'elaidh. Hîn aewin delir o ych. Laew aewin linnar.
 
-Mi iavas, laew aewin reniar na Charad; mi ethuil, telir na Forod.
+Mi iavas, laew aewin [reniar](../reniad-aewin/) na Charad; mi ethuil, telir na Forod.
 
 ## Thoron
 
 Thoron aew veleg a thalion. Thoron 'wîl orchal mi venel.
+
+## Aewin mi Sindarin
+
+Mi Sindarin: [alph](../alph/) (swan), [craban](../craban/) (crow), [gwael](../gwael/) (gull), [tavor](../tavor/) (woodpecker), [pess](../pess/) (feather), [och](../och/) (egg).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -51,4 +55,7 @@ In autumn, many birds travel to the South; in spring, they come to the North.
 
 ### The eagle
 The eagle is a great and strong bird. The eagle flies high in the sky.
+
+### Birds in Sindarin
+In Sindarin: [alph](../alph/) (swan), [craban](../craban/) (crow), [gwael](../gwael/) (gull), [tavor](../tavor/) (woodpecker), [pess](../pess/) (feather), [och](../och/) (egg).
 </details>

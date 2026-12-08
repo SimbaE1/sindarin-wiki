@@ -29,7 +29,7 @@ Adan aníra lûr os toloth orith. Hîn anírar lûr and.
 
 ## Ôl
 
-Mi lûr, Edain olthar. Ôl: nad i genif mi lûr.
+Mi lûr, Edain olthar. [Ôl](../ol/): nad i genif mi lûr.
 
 ## Pen Lûr
 

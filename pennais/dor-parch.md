@@ -24,7 +24,7 @@ words:
 
 ## Cuil
 
-Mi nôr barch, cuil dae vîw: lhŷg a 'alas tharn.
+Mi nôr barch, [cuil](../cuil/) dae vîw: lhŷg a 'alas tharn.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

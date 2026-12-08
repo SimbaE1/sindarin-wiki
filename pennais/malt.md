@@ -34,7 +34,7 @@ O lû anann, Edain gerir vîr a bant o malt. Malthen: carnen o malt.
 
 ## Celeb
 
-Celeb tinc nim a 'ail.
+[Celeb](../celeb/) tinc nim a 'ail.
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

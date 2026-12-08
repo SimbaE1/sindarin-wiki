@@ -29,7 +29,7 @@ Edain Mesopotamia deithar mi dîw or gef (cuneiform).
 
 ## Norn
 
-Norn vinui, os 5500 în nui hí, mi Mesopotamia.
+[Norn](../norn/) vinui, os 5500 în nui hí, mi Mesopotamia.
 
 ## Gwanod
 

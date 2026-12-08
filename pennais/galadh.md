@@ -35,7 +35,7 @@ words:
 
 ## Saith Galadh
 
-Mi 'aladh: thond, golf, lais, lyth ah iâf.
+Mi 'aladh: [thond](../thond/), [golf](../golf/), lais, lyth ah iâf.
 
 I thynd degir nen o cef. I lais nebir galad Anor. O nen, gwelu a galad, i lais gerir vath i 'aladh. Se [Anorgared](../anorgared/).
 
@@ -47,7 +47,7 @@ Mi iavas, laew lais dhannar o gelaidh.
 
 ## Galadh mi Sindarin
 
-Mi Sindarin: [brethil](../brethil/) (birch), [ereg](../ereg/) (holly), [neldor](../neldor/) (beech), [alaf](../alaf/) (elm).
+Mi Sindarin: [brethil](../brethil/) (birch), [ereg](../ereg/) (holly), [neldor](../neldor/) (beech), [alaf](../alaf/) (elm), [doron](../doron/) (oak), [thôn](../thon/) (pine), [tathar](../tathar/) (willow), [toss](../toss/) (bush).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
@@ -65,5 +65,5 @@ Trees give us the air that we breathe. Many trees live a thousand years. Many tr
 In autumn, many leaves fall from the trees.
 
 ### Trees in Sindarin
-In Sindarin: [brethil](../brethil/) (birch), [ereg](../ereg/) (holly), [neldor](../neldor/) (beech), [alaf](../alaf/) (elm).
+In Sindarin: [brethil](../brethil/) (birch), [ereg](../ereg/) (holly), [neldor](../neldor/) (beech), [alaf](../alaf/) (elm), [doron](../doron/) (oak), [thôn](../thon/) (pine), [tathar](../tathar/) (willow), [toss](../toss/) (bush).
 </details>

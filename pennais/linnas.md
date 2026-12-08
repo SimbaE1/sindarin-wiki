@@ -53,7 +53,7 @@ O lû anann, Edain linnar. Semp vinui dae iaur: os 40 000 în.
 
 ## Linnas ah Edain
 
-Linnas anna 'lass a nîr.
+Linnas anna 'lass a [nîr](../nir/).
 
 ## Edain o Linnas
 

@@ -30,7 +30,7 @@ Mi Himalaya, mi [Nepal](../nepal/), Everest: i [orod](../orod/) orchal mi Amar (
 
 ## Lû Anann
 
-Aeglir 'ala lû anann: laew meneg în.
+Aeglir 'ala lû anann: laew meneg [în](../in/).
 
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>

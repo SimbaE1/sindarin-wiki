@@ -37,6 +37,10 @@ Lyth cerain, melin, luin a nim.
 
 Edain annar lyth na vellyn.
 
+## Lyth mi Sindarin
+
+Mi Sindarin: [meril](../meril/) (rose), [eirien](../eirien/) (daisy).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -50,4 +54,7 @@ Flowers are red, yellow, blue and white.
 
 ### Flowers and people
 People give flowers to friends.
+
+### Flowers in Sindarin
+In Sindarin: [meril](../meril/) (rose), [eirien](../eirien/) (daisy).
 </details>

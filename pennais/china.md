@@ -22,7 +22,7 @@ words:
 
 ## Tîw China
 
-Edain China deithar mi laew meneg tîw. Têw bân: peth.
+Edain China deithar mi laew meneg tîw. Têw bân: [peth](../peth/).
 
 ## Parf
 

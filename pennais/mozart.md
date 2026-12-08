@@ -23,7 +23,7 @@ words:
 
 ## Hên
 
-Io Mozart hên, Mozart deithant [lind](../lind/).
+Io Mozart [hên](../hen-child/), Mozart deithant [lind](../lind/).
 
 ## Vienna
 

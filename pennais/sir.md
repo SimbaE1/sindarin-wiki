@@ -38,6 +38,10 @@ O lû anann, Edain gerir mair a geraid na hîr. Sîr anna nen, hail a râd.
 
 Mi Europe: [Danube](../danube/), [Rhine](../rhine/), [Volga](../volga/), [Thames](../thames/). Mi Asia: [Ganges](../ganges/), [Yangtze](../yangtze/). Mi America Forod: [Mississippi](../mississippi/).
 
+## Sîr mi Sindarin
+
+Mi Sindarin: [celeth](../celeth/) (stream), [both](../both/) (marsh).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -51,4 +55,7 @@ For a long time, people have made houses and cities by rivers. A river gives wat
 
 ### Great rivers
 In Europe: the [Danube](../danube/), [Rhine](../rhine/), [Volga](../volga/), [Thames](../thames/). In Asia: the [Ganges](../ganges/), [Yangtze](../yangtze/). In North America: the [Mississippi](../mississippi/).
+
+### Rivers in Sindarin
+In Sindarin: [celeth](../celeth/) (stream), [both](../both/) (marsh).
 </details>

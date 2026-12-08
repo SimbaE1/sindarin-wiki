@@ -21,7 +21,7 @@ words:
   - [io, when, N, "Röandil (2024); not N. io 'ago'"]
 ---
 
-**Rhond**: doll, mîf, tâl, hûn a thuiol.
+**Rhond**: doll, mîf, tâl, [hûn](../hun/) a thuiol.
 
 ## Saith Rhond
 
@@ -39,6 +39,10 @@ Rhond aníra vath, nen, 'welu a lûr. Pen nen, rhond fîr ab lû thent.
 
 Io rhond lhaew, athor nesta i rhond.
 
+## Rhond mi Sindarin
+
+Mi Sindarin: [finnel](../finnel/) (hair), [flâd](../flad/) (skin), [iaeth](../iaeth/) (neck), [nelig](../nelig/) (teeth).
+
 <details class="en" markdown="1">
 <summary markdown="span">English translation</summary>
 
@@ -55,4 +59,7 @@ The body needs food, water, air and sleep. Without water, the body dies after a 
 
 ### The doctor
 When the body is sick, a doctor heals the body.
+
+### The body in Sindarin
+In Sindarin: [finnel](../finnel/) (hair), [flâd](../flad/) (skin), [iaeth](../iaeth/) (neck), [nelig](../nelig/) (teeth).
 </details>

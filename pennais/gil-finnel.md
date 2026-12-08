@@ -22,7 +22,7 @@ words:
 
 ## I Finnel
 
-Ir gil finnel dôl na Anor, heleg eria sui fanu: se i finnel.
+Ir gil finnel dôl na Anor, heleg eria sui fanu: se i [finnel](../finnel/).
 
 ## Halley
 

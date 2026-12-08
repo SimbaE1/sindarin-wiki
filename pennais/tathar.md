@@ -17,7 +17,7 @@ words:
   - [danna-, to fall, A, "pl. dannar → dhannar after a noun"]
 ---
 
-**Tathar** galadh i 'ala na hîr egor na lîn.
+**Tathar** galadh i 'ala na hîr egor na [lîn](../lin/).
 
 ## Lais Tathar
 
