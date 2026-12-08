@@ -12,7 +12,6 @@ facts:
   - [Mi, Europe]
 words:
   - [dôr, land, A, "[nd-]; predicate: no mutation"]
-  - [siria-, to flow, A, "→ hiria (after subject)"]
   - [gaear, sea, A, "mi + soft → mi 'Aear"]
   - [caras, city, A, "predicate: no mutation"]
   - [lam, "tongue; language", A, "predicate: no mutation"]
@@ -22,7 +21,7 @@ words:
 
 ## Danube a 'Aear Vorn
 
-[Danube](../danube/) hiria trî Bulgaria na 'Aear Vorn.
+Mi Bulgaria, [Danube](../danube/) a 'Aear Vorn.
 
 ## Sofia
 
@@ -38,7 +37,7 @@ words:
 **Bulgaria**: a land in [Europe](../europe/).
 
 ### The Danube and the Black Sea
-The [Danube](../danube/) flows through Bulgaria to the Black Sea.
+In Bulgaria, the [Danube](../danube/) and the Black Sea.
 
 ### Sofia
 A [city](../caras/) in Bulgaria: Sofia.
